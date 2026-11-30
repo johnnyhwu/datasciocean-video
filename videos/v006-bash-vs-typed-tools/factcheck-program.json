@@ -1,0 +1,9 @@
+{
+ "problems": [],
+ "flagged_for_gate3": [
+  "s1（framing）含 ['更']：那在 Bash 上再加回 typed tools，或自造腳本，會更強嗎？",
+  "d1（framing）含 ['60']：看到這，想把公司的 60 個工具全刪掉換 Bash 嗎？先等等。",
+  "畫面：3. 合規 PTC・隔離 Bash 的數字 ['3'] 不在引用主張的文字裡（交給查核員判斷是否只是寫法不同）"
+ ],
+ "prerequisite_ratio": 0.0
+}

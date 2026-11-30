@@ -1,0 +1,50 @@
+{
+ "video": "v006-bash-vs-typed-tools",
+ "status": "旁白",
+ "cards": [
+  "bash-vs-typed-tools-results",
+  "bash-add-ons-no-detectable-gain",
+  "ptc-batching-vs-reach",
+  "intermediate-results-out-of-context",
+  "baseline-who-built-it"
+ ],
+ "wiki_commit": "83504b2",
+ "approvals": {
+  "1": {
+   "at": "2026-11-27T11:47+08:00",
+   "note": "使用者選 A：好 做 A 然後你有任何大膽的想法都可以試試看"
+  },
+  "2": {
+   "at": "2026-11-27T11:53+08:00",
+   "note": "使用者：按照你的建議開始 以後這站不用問我（採包裝 A 與 6 站 AI 工具工廠大圖）"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-11-27T11:47+08:00",
+   "note": "關卡 1：使用者選 A（Bash vs Typed Tools），開放大膽嘗試提升品質與趣味"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-11-27T11:47+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-11-27T11:53+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-11-27T11:57+08:00",
+   "note": ""
+  },
+  {
+   "status": "旁白",
+   "at": "2026-11-30T19:52+08:00",
+   "note": "查核通過（claims.py problems=[]）且 2 輪分鏡審完成、所有 must 已修完且 layout-board.txt OK；暫停待使用者確認 Gemini TTS 費用"
+  }
+ ],
+ "finished_at": ""
+}

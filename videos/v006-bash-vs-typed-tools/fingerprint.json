@@ -1,0 +1,28 @@
+{
+  "opening_mode": "反差對決先行",
+  "skeleton": [
+    "arena_hook",
+    "intro_five",
+    "workshop_example",
+    "bill_multiplier",
+    "scale_and_fence",
+    "detective_twist",
+    "decision_gate",
+    "recap"
+  ],
+  "visual_devices": [
+    "60 鈕工具牆對決黑色終端機",
+    "500 筆灰箱塞房 vs 門外三道濾網",
+    "9 輪收銀台階梯面積",
+    "±2kg 抖動體重計對照信賴區間",
+    "高圍欄內外觸及範圍",
+    "差距積木拆解偵探牆",
+    "兩道安全決策閘門與 curl 繞道紅燈"
+  ],
+  "title_pattern": "對比疑問式",
+  "mechanism_character": "60 鈕辦事窗口「小窗」與拉管線水管工「小管」",
+  "fixed_lines": [
+    "intro-2",
+    "blog-2"
+  ]
+}
