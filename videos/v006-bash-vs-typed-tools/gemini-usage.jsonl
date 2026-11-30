@@ -86,3 +86,13 @@
 {"time": "2026-11-30T21:45:30", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 23, "out_tok": 197, "usd": 0.001785, "note": "r3"}
 {"time": "2026-11-30T21:45:36", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 24, "out_tok": 187, "usd": 0.001695, "note": "r4"}
 {"time": "2026-11-30T21:45:41", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 18, "out_tok": 106, "usd": 0.000963, "note": "r5"}
+{"time": "2026-12-01T07:22:17", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 22, "out_tok": 140, "usd": 0.001271, "note": "h1"}
+{"time": "2026-12-01T07:22:23", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 18, "out_tok": 134, "usd": 0.001215, "note": "h2"}
+{"time": "2026-12-01T07:22:31", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 23, "out_tok": 187, "usd": 0.001695, "note": "h3"}
+{"time": "2026-12-01T07:22:38", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 30, "out_tok": 186, "usd": 0.001689, "note": "h4"}
+{"time": "2026-12-01T07:22:45", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 29, "out_tok": 180, "usd": 0.001635, "note": "h5"}
+{"time": "2026-12-01T07:22:51", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 21, "out_tok": 141, "usd": 0.00128, "note": "h6"}
+{"time": "2026-12-01T07:22:58", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 19, "out_tok": 143, "usd": 0.001296, "note": "h7"}
+{"time": "2026-12-01T07:23:07", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 16, "out_tok": 131, "usd": 0.001187, "note": "e1"}
+{"time": "2026-12-01T07:23:15", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 22, "out_tok": 163, "usd": 0.001478, "note": "e2"}
+{"time": "2026-12-01T07:23:22", "kind": "tts", "model": "gemini-3.8-flash-tts", "in_tok": 24, "out_tok": 163, "usd": 0.001479, "note": "e3"}
