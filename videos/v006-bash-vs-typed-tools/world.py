@@ -67,11 +67,11 @@ def gold_cards(p, s=1.0, with_label=True):
 # ---------------- 連接路 ----------------
 def road():
     pts = [
-        (S1 + RIGHT * 6.8, S2 + LEFT * 6.8),
-        (S2 + RIGHT * 6.8, S3 + LEFT * 6.8),
-        (S3 + DOWN * 3.6, S4 + UP * 3.6),
-        (S4 + LEFT * 6.8, S5 + RIGHT * 6.8),
-        (S5 + LEFT * 6.8, S6 + RIGHT * 6.8),
+        (S1 + RIGHT * 7.3, S2 + LEFT * 7.3),
+        (S2 + RIGHT * 7.3, S3 + LEFT * 7.3),
+        (S3 + DOWN * 4.2, S4 + UP * 4.2),
+        (S4 + LEFT * 7.3, S5 + RIGHT * 7.3),
+        (S5 + LEFT * 7.3, S6 + RIGHT * 7.3),
     ]
     g = VGroup()
     for a, b in pts:
@@ -180,7 +180,7 @@ def build_s1():
     vs = num("VS", .052, color=MUTED).move_to(c + np.array([0, 0.55, 0]))
     arrow = Arrow(w_score.get_right() + RIGHT * .35, b_score.get_left() + LEFT * .35,
                   color=GOLD, stroke_width=4.5, max_tip_length_to_length_ratio=.12)
-    delta = num("+24.6 pp", .048, color=GOLD).next_to(arrow, UP, buff=.16)
+    delta = num("+24.5 百分點", .044, color=GOLD).next_to(arrow, UP, buff=.16)
     return VGroup(wall, term, w_score, b_score, vs, arrow, delta)
 
 
