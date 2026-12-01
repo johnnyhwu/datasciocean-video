@@ -39,3 +39,6 @@ __pycache__/
 
 # YouTube 上傳的 OAuth 憑證與授權（lib/upload.py）
 secrets/
+
+# Per-repo git worktrees
+.worktrees/
