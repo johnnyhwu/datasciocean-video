@@ -1,0 +1,2156 @@
+{
+ "sentences": {
+  "h1": {
+   "id": "h1",
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "假設情境開場，無事實"
+  },
+  "h2": {
+   "id": "h2",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c3"
+   ],
+   "quote": "Thinking 先生成一長串推理再作答",
+   "verdict": "pass",
+   "note": ""
+  },
+  "h3": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "quote": "Qwen3.5-4B Thinking 每題平均前向時間要 144.9 秒",
+   "verdict": "pass",
+   "note": "第 3 輪：「一個 4B 的 Qwen 模型」「一套影片測驗」是卡上 Qwen3.5-4B／LVBench 的泛稱；Thinking 模式由 h2 交代，畫面標全名",
+   "id": "h3"
+  },
+  "h4": {
+   "id": "h4",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "光是一個選項字母或幾秒的時間戳，長推理模式就得花上百秒寫出",
+   "verdict": "pass",
+   "note": ""
+  },
+  "h5": {
+   "id": "h5",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "quote": "同一批 LVBench 1,549 道影片選擇題…VideoJev-4B",
+   "verdict": "pass",
+   "note": ""
+  },
+  "h6": {
+   "id": "h6",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4",
+    "videojev-candidate-scoring#c1"
+   ],
+   "quote": "VideoJev-4B 只要 1.12 秒；完全不生成答案",
+   "verdict": "pass",
+   "note": "延遲用 Joint 量的限定條件在 t16–t19 完整說出"
+  },
+  "h7": {
+   "id": "h7",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "「快 100 倍以上」是對長推理的 Thinking 模式（129 倍與 100 倍）",
+   "verdict": "pass",
+   "note": "問句框住的事實是「一百多倍」，與 129 倍相符"
+  },
+  "h8": {
+   "id": "h8",
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "p1": {
+   "id": "p1",
+   "tag": "fixed_line",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "intro-1，{主題}=VideoJev 的打分頭"
+  },
+  "p2": {
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "第 5 輪：過場，無事實",
+   "id": "p2"
+  },
+  "p3": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "quote": "影片理解常做兩種結構化的小決定：時間定位是給一句事件描述",
+   "verdict": "pass",
+   "note": "",
+   "id": "p3"
+  },
+  "p4": {
+   "id": "p4",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "quote": "找出它在影片裡的起訖秒",
+   "verdict": "pass",
+   "note": ""
+  },
+  "p5": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2",
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "選擇題是給一道問題，從幾個選項裡挑出一個；一個選項字母",
+   "verdict": "pass",
+   "note": "",
+   "id": "p5"
+  },
+  "p6": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2",
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "這兩種答案都很短；一個選項字母或幾秒的時間戳",
+   "verdict": "pass",
+   "note": "",
+   "id": "p6"
+  },
+  "p7": {
+   "id": "p7",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "quote": "現行的多模態大型語言模型（MLLM）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "p8": {
+   "id": "p8",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "quote": "習慣逐 token 把答案一個字一個字寫出來",
+   "verdict": "pass",
+   "note": ""
+  },
+  "p9": {
+   "id": "p9",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "論文指出逐字生成卡在三個瓶頸",
+   "verdict": "pass",
+   "note": ""
+  },
+  "p10": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "光是一個選項字母…長推理模式就得花上百秒寫出",
+   "verdict": "pass",
+   "note": "第 4 輪：已補回「開著長推理」，與卡上「長推理模式就得花上百秒寫出」一致",
+   "id": "p10"
+  },
+  "p11": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "傳統判別式分類器雖快，卻只能配固定標籤",
+   "verdict": "pass",
+   "note": "",
+   "id": "p11"
+  },
+  "p12": {
+   "tag": "prerequisite",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "第 3 輪：常識（每題選項文字不同）＋插頭插座比喻，沒有夾帶論文說法",
+   "id": "p12"
+  },
+  "p13": {
+   "id": "p13",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "同一支影片常被連問多題",
+   "verdict": "pass",
+   "note": ""
+  },
+  "p14": {
+   "id": "p14",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "quote": "每題都重算整支影片的視覺輸入會不斷重複計算",
+   "verdict": "pass",
+   "note": ""
+  },
+  "p15": {
+   "id": "p15",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "quote": "統一改成對候選打分…完全不生成答案",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s1": {
+   "id": "s1",
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s2": {
+   "id": "s2",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4",
+    "videojev-candidate-scoring#c1"
+   ],
+   "quote": "一次前向讀完整條序列；同一支影片的前綴只算一次",
+   "verdict": "pass",
+   "note": "影片在前（前綴）、候選各有結尾記號、最後 decide，順序與 c4 一致"
+  },
+  "s3": {
+   "id": "s3",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "每個候選結尾的 <|option_end|>",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s4": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "整題最後的 <|decide|>",
+   "verdict": "pass",
+   "note": "",
+   "id": "s4"
+  },
+  "s5": {
+   "id": "s5",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1",
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "模型只做一次前向；一次前向讀完整條序列",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s6": {
+   "id": "s6",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1",
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "完全不生成答案；只從兩個特殊符號的位置讀出隱藏狀態",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s7": {
+   "id": "s7",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "從兩個特殊符號的位置讀出隱藏狀態",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s8": {
+   "id": "s8",
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "比喻：向量≈指針，未夾帶事實"
+  },
+  "s9": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "把兩者各用一組不共用的線性投影投到 512 維",
+   "verdict": "pass",
+   "note": "第 5 輪：「翻譯成同一種語言、放進同一個空間」是投影的比喻；512 維留在畫面，兩扇門呈現兩組投影，沒有超出卡",
+   "id": "s9"
+  },
+  "s10": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "縮成單位向量",
+   "verdict": "pass",
+   "note": "第 3 輪：「剪成一樣長、只比方向」是單位向量的白話說法",
+   "id": "s10"
+  },
+  "s11": {
+   "id": "s11",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "量兩者方向有多接近",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s12": {
+   "id": "s12",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "量兩者方向有多接近（cosine 相似度）",
+   "verdict": "pass",
+   "note": "分數＝10×cos＋b 單調遞增，故「方向越一致分數越高」不超出卡"
+  },
+  "s13": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "乘上固定的 10 再加上單一可學習偏差，就是該候選的分數",
+   "verdict": "pass",
+   "note": "",
+   "id": "s13"
+  },
+  "s14": {
+   "id": "s14",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "quote": "交給同一個共用打分頭算分數",
+   "verdict": "pass",
+   "note": ""
+  },
+  "s15": {
+   "id": "s15",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1",
+    "videojev-candidate-scoring#c8"
+   ],
+   "quote": "同一支影片的前綴只算一次；多題時影片前綴只算一次",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r1": {
+   "id": "r1",
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c2"
+   ],
+   "quote": "分數（logit）是…還沒轉成機率的原始實數",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r2": {
+   "id": "r2",
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c1"
+   ],
+   "quote": "差別在候選之間是否互相競爭",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r3": {
+   "id": "r3",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c6"
+   ],
+   "quote": "因為恰好只有一個正確答案，改用 softmax",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r4": {
+   "id": "r4",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c6"
+   ],
+   "quote": "讓選項機率加總為 1、彼此競爭",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r5": {
+   "id": "r5",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c6"
+   ],
+   "quote": "訓練用 cross-entropy，推論時直接挑機率最高的選項",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r6": {
+   "id": "r6",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2"
+   ],
+   "quote": "把影片切成時間格當候選",
+   "verdict": "pass",
+   "note": "刻意引 soft-iou#c2 而非 candidate#c5，避免需要交代 c5 的 2fps/4fps 限定條件（影片沒講 fps 細節）"
+  },
+  "r7": {
+   "id": "r7",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c3"
+   ],
+   "quote": "事件往往跨越很多格、這些格必須能同時為「是」",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r8": {
+   "id": "r8",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c3"
+   ],
+   "quote": "每格各自用 sigmoid…算機率",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r9": {
+   "id": "r9",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c3"
+   ],
+   "quote": "若用 softmax 會逼各格互相搶機率",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r10": {
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "第 3 輪：轉場問句，無事實",
+   "id": "r10"
+  },
+  "r11": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "quote": "三選項基礎分數 9.00、7.61、7.03",
+   "verdict": "pass",
+   "note": "部落格舉例，旁白有「我們來舉個例子」",
+   "id": "r11"
+  },
+  "r12": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "quote": "softmax 始終是 72.0%、17.9%、10.0%",
+   "verdict": "pass",
+   "note": "第 5 輪：「七成二」＝72.0% 的口語說法；畫面列精確值",
+   "id": "r12"
+  },
+  "r13": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "quote": "把偏差從 0 改成 −8",
+   "verdict": "pass",
+   "note": "第 3 輪：「b 從 0 調成 −8」與卡上原文一致；「等於三個分數一起減 8」是同一件事",
+   "id": "r13"
+  },
+  "r14": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "quote": "softmax 始終是 72.0%、17.9%、10.0%",
+   "verdict": "pass",
+   "note": "第 5 輪：「七成二」＝72.0%",
+   "id": "r14"
+  },
+  "r15": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c1",
+    "softmax-vs-sigmoid-bias-shift#c4"
+   ],
+   "quote": "所有分數同加一個常數對 softmax 毫無影響；分子與分母同乘同一個指數因子會直接約掉",
+   "verdict": "pass",
+   "note": "第 5 輪：「差距不變所以比例不變」是平移不變的正確白話；畫面仍呈現因子約掉",
+   "id": "r15"
+  },
+  "r16": {
+   "tag": "illustration",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "第 5 輪：假設把同組分數當成三個時間格；sigmoid 結果仍是 softmax-vs-sigmoid-bias-shift#c5 的數字，與機制不矛盾。同場 r11 已說「我們來舉個例子」。注意：r19 的 visual 仍寫「越過門檻的選項」，現在語境是時間格，建議改回「格子」",
+   "id": "r16"
+  },
+  "r17": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "quote": "sigmoid 則從 99.99%、99.95%、99.91%（合計約 300%）",
+   "verdict": "pass",
+   "note": "第 5 輪：「接近百分之百」是忠實取整",
+   "id": "r17"
+  },
+  "r18": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "quote": "變成 73.1%、40.4%、27.5%（合計約 141%）",
+   "verdict": "pass",
+   "note": "第 5 輪：「七成多」＝73.1%、「不到三成」＝27.5%，取整不改變意思",
+   "id": "r18"
+  },
+  "r19": {
+   "id": "r19",
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c1"
+   ],
+   "quote": "對各自獨立判斷的 sigmoid 卻等於平移門檻",
+   "verdict": "pass",
+   "note": "第 2 輪：visual 已改成「選項」，數值（73.1% 過 50%，其餘未過）一致"
+  },
+  "r20": {
+   "id": "r20",
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c11"
+   ],
+   "quote": "單一可學習偏差，它只對時間定位的 sigmoid 有作用",
+   "verdict": "pass",
+   "note": ""
+  },
+  "r21": {
+   "id": "r21",
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c11"
+   ],
+   "quote": "對選擇題的 softmax 會直接約掉",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i1": {
+   "id": "i1",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2"
+   ],
+   "quote": "逐格判斷在不在事件裡",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i2": {
+   "id": "i2",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2"
+   ],
+   "quote": "再解碼出一段區間",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i3": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c9"
+   ],
+   "quote": "把機率門檻 τ=0.25 換成 logit 空間的基準…權重大於 0 等價於機率超過門檻",
+   "verdict": "pass",
+   "note": "第 3 輪：畫面拿掉 −1.10 後只講 τ=0.25，忠實。「才算數」是簡化：最大和解碼時，低於門檻的格子夾在中間仍可能被框進去（權重為負但總和仍最大），i4 的「高出門檻最多、連在一起的那一段」有補到，可接受",
+   "id": "i3"
+  },
+  "i4": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c9"
+   ],
+   "quote": "再用 Kadane 演算法線性時間找出總和最大的連續格子，輸出成一段區間",
+   "verdict": "pass",
+   "note": "",
+   "id": "i4"
+  },
+  "i5": {
+   "id": "i5",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c3"
+   ],
+   "quote": "逐格計算二元交叉熵（BCE）扣分再平均",
+   "verdict": "pass",
+   "note": "「最直覺的做法」是敘事評語，不帶事實"
+  },
+  "i6": {
+   "id": "i6",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c3"
+   ],
+   "quote": "二元交叉熵（BCE）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i7": {
+   "id": "i7",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "quote": "逐格扣分加起來不等於整體區間品質",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i8": {
+   "id": "i8",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "quote": "標準答案 4 格時",
+   "verdict": "pass",
+   "note": "部落格舉例，旁白有「我們來舉個例子。假設」"
+  },
+  "i9": {
+   "id": "i9",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "quote": "漏抓 2 格與多抓 2 格",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i10": {
+   "id": "i10",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "quote": "BCE 一樣是 0.54",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i11": {
+   "id": "i11",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2"
+   ],
+   "quote": "評估時間定位用的是 IoU",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i12": {
+   "id": "i12",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2"
+   ],
+   "quote": "預測區間與標準答案的重疊長度除以聯集長度",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i13": {
+   "id": "i13",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "quote": "Hard IoU 卻是 0.50 對 0.67；漏 m 格的 IoU 是 (g−m)/g，多抓 m 格是 g/(g+m)",
+   "verdict": "pass",
+   "note": "代入 g=4、m=2：A=(4−2)/4=0.50、B=4/(4+2)=0.67；第 2 輪畫面已補「代入公式計算」標籤",
+   "calc": {
+    "expr": "4/(4+2)",
+    "result": "0.67"
+   }
+  },
+  "i14": {
+   "id": "i14",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "quote": "BCE 一樣是 0.54…漏抓比多抓更傷 IoU",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i15": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c6"
+   ],
+   "quote": "Hard IoU 不能直接拿來訓練：設門檻是階梯函數",
+   "verdict": "pass",
+   "note": "第 5 輪：「每一格得先切成抓或不抓」是設門檻的白話",
+   "id": "i15"
+  },
+  "i16": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c6",
+    "soft-iou-surrogate-interval-loss#c8"
+   ],
+   "quote": "機率從 0.49 跳到 0.51 沒有平滑的訓練訊號；門檻 0.5 的 Hard IoU",
+   "verdict": "pass",
+   "note": "第 5 輪：有「比方說」交代 0.5 是舉例；0.5 與 0.49→0.51 都在卡上",
+   "id": "i16"
+  },
+  "i17": {
+   "id": "i17",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c4",
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "quote": "Soft IoU 是 IoU 的可微分版；VideoJev 加上 Soft IoU 代理損失",
+   "verdict": "pass",
+   "note": "「換上」在上下文指取代 Hard IoU 當訓練目標，i20 交代是和 BCE 相加，不誤導"
+  },
+  "i18": {
+   "id": "i18",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c4"
+   ],
+   "quote": "分子是交集，只有事件內的格貢獻自己的機率；分母是聯集，事件內的格整格計入",
+   "verdict": "pass",
+   "note": "第 2 輪：已改成事件內格子整格計入聯集，與卡上一致"
+  },
+  "i19": {
+   "id": "i19",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c4"
+   ],
+   "quote": "機率全為 0 或 1 時，它和 Hard IoU 完全相同",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i20": {
+   "id": "i20",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c7",
+    "videojev-candidate-scoring#c12"
+   ],
+   "quote": "在訓練階段二把時間定位損失設為 BCE ＋ 2 × Soft IoU",
+   "verdict": "pass",
+   "note": "第 2 輪：已限定為第二階段，與卡上「訓練階段二」一致；「兩倍」＝權重 2"
+  },
+  "i21": {
+   "id": "i21",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c7"
+   ],
+   "quote": "權重 2 怎麼挑的，論文沒有交代",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i22": {
+   "id": "i22",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "quote": "三個時間定位 benchmark 的平均 mIoU…這組消融是在 VideoJev-4B 上做的",
+   "verdict": "pass",
+   "note": "限定條件 4B 已說出"
+  },
+  "i23": {
+   "id": "i23",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2",
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "quote": "所有題目取平均就是 mIoU；從 60.7（比較對象：只用 BCE/CE 的基線）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "i24": {
+   "id": "i24",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "quote": "升到 65.3（+4.6）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t1": {
+   "id": "t1",
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t2": {
+   "id": "t2",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "論文主打的「快 100 倍以上」是對長推理的 Thinking 模式",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t3": {
+   "id": "t3",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c3"
+   ],
+   "quote": "Instruct 直接輸出答案",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t4": {
+   "id": "t4",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c3"
+   ],
+   "quote": "Thinking 先生成一長串推理再作答",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t5": {
+   "id": "t5",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4",
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "quote": "Qwen3.5-4B Thinking 每題平均前向時間要 144.9 秒，VideoJev-4B 只要 1.12 秒",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t6": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1",
+    "videojev-speedup-vs-thinking#c6",
+    "videojev-speedup-vs-thinking#c3"
+   ],
+   "quote": "（129 倍與 100 倍）；VideoJev 分 4B 密集模型與 35B-A3B 混合專家（MoE）模型兩種規模",
+   "verdict": "pass",
+   "note": "第 5 輪：「大一號的 35B 模型」是 35B-A3B 的簡稱，畫面標全名，可接受；129 卡上原文就有，calc 只作驗算",
+   "calc": {
+    "expr": "144.929/1.123",
+    "result": "129"
+   },
+   "id": "t6"
+  },
+  "t7": {
+   "id": "t7",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "對同樣直接答題的 Instruct",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t8": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1",
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "quote": "選擇題只快 1.2 倍與 1.6 倍；4B 是 VideoJev 1.123 秒、同骨幹 Instruct 1.355 秒",
+   "verdict": "pass",
+   "note": "",
+   "id": "t8"
+  },
+  "t9": {
+   "id": "t9",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "「快 100 倍以上」是對長推理的 Thinking 模式",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t10": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c8"
+   ],
+   "quote": "時間定位快 2.8 到 3.1 倍是比較公平的比較，因為生成時間戳文字本來就比讀分數慢",
+   "verdict": "pass",
+   "note": "",
+   "id": "t10"
+  },
+  "t11": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c7",
+    "videojev-speedup-vs-thinking#c8"
+   ],
+   "quote": "4B 是 VideoJev 0.276 秒對同骨幹 Instruct 0.763 秒（2.8 倍），35B-A3B 是 0.336 秒對 1.054 秒（3.1 倍）",
+   "verdict": "pass",
+   "note": "",
+   "id": "t11"
+  },
+  "t12": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1",
+    "videojev-speedup-vs-thinking#c9",
+    "videojev-speedup-vs-thinking#c10"
+   ],
+   "quote": "VideoJev 準確度全面贏過同骨幹 Instruct",
+   "verdict": "pass",
+   "note": "第 3 輪：「變快並沒有拿準確度去換」只限同骨幹 Instruct，有說出比較對象；對 Thinking 的 −0.6 在 t14 交代",
+   "id": "t12"
+  },
+  "t13": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c9"
+   ],
+   "quote": "時間定位 mIoU 65.3 對 58.6（+6.7），選擇題準確度 74.3 對 66.3（+8.0）",
+   "verdict": "pass",
+   "note": "",
+   "id": "t13"
+  },
+  "t14": {
+   "id": "t14",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c11"
+   ],
+   "quote": "4B 是 74.3 對 74.9（−0.6）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t15": {
+   "id": "t15",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c11"
+   ],
+   "quote": "是唯一落後的地方…Thinking 的代價是上百倍時間",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t16": {
+   "id": "t16",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "限定：這組頭條延遲是用 Joint 量的",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t17": {
+   "id": "t17",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c8"
+   ],
+   "quote": "Joint 把所有題目接在同一個前綴後面…一次前向算完，前提是題目必須事先到齊",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t18": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c8",
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "Cached 先把影片前綴算一次存成快取…適合題目陸續到來；題目陸續出現的 agent 互動情境，實際對應的是 Cached 推論",
+   "verdict": "pass",
+   "note": "",
+   "id": "t18"
+  },
+  "t19": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c8",
+    "videojev-speedup-vs-thinking#c15",
+    "videojev-candidate-scoring#c16"
+   ],
+   "quote": "每來一題就從快取分支出去單獨算；用在題目陸續冒出的 agent，該看的是 Cached 而非 Joint 的數字",
+   "verdict": "pass",
+   "note": "",
+   "id": "t19"
+  },
+  "t20": {
+   "id": "t20",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c14",
+    "videojev-candidate-scoring#c1"
+   ],
+   "quote": "論文所有實驗都在封閉式設定下完成，題目、選項與事件查詢都是事先給好的",
+   "verdict": "pass",
+   "note": ""
+  },
+  "t21": {
+   "id": "t21",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c14"
+   ],
+   "quote": "論文宣稱的 agent 工作流只出現在 Future Work，沒有經過驗證",
+   "verdict": "pass",
+   "note": ""
+  },
+  "z1": {
+   "id": "z1",
+   "tag": "framing",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "z2": {
+   "id": "z2",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c16",
+    "videojev-candidate-scoring#c1"
+   ],
+   "quote": "結構化小決定不必靠逐字生成",
+   "verdict": "pass",
+   "note": "c16 的封閉式設定但書已在 t20 說出"
+  },
+  "z3": {
+   "id": "z3",
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c7"
+   ],
+   "quote": "恰好一個答案（單標籤）用 softmax…每項獨立是或否（多標籤）用 sigmoid",
+   "verdict": "pass",
+   "note": ""
+  },
+  "z4": {
+   "id": "z4",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c11"
+   ],
+   "quote": "時間定位只用逐格 BCE 看不到整段覆蓋，要加上 Soft IoU 這類代理損失",
+   "verdict": "pass",
+   "note": ""
+  },
+  "z5": {
+   "id": "z5",
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c15",
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "讀速度宣稱要先問「對誰比、用哪種模式測」",
+   "verdict": "pass",
+   "note": ""
+  },
+  "z6": {
+   "id": "z6",
+   "tag": "fixed_line",
+   "refs": [],
+   "quote": "",
+   "verdict": "pass",
+   "note": "blog-1"
+  },
+  "i18b": {
+   "id": "i18b",
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c4"
+   ],
+   "quote": "事件外的格計入模型多抓的機率",
+   "verdict": "pass",
+   "note": "第 2 輪新句；畫面事件內整格進桶、事件外機率加進去，與卡一致"
+  },
+  "s4b": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1",
+    "videojev-candidate-scoring#c4"
+   ],
+   "quote": "從候選與決策符號的位置讀出隱藏狀態；整題最後的 <|decide|>",
+   "verdict": "pass",
+   "note": "第 3 輪：新句。「讀完整題、準備做決定的位置」是對決策符號的白話說明，沒有超出卡",
+   "id": "s4b"
+  },
+  "r22": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "quote": "「快 100 倍以上」是對長推理的 Thinking 模式（129 倍與 100 倍）",
+   "verdict": "pass",
+   "note": "第 5 輪：新句，過場句；129 卡上原文就有",
+   "id": "r22"
+  }
+ },
+ "screen": {
+  "THINKING 模式": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Qwen3.5-4B Thinking": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "144.9 秒／題": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "B": {
+   "tag": "illustration",
+   "refs": [],
+   "verdict": "pass",
+   "note": "選項代號，無數字；h4 掉出的答案字母與 s2 的選項標籤"
+  },
+  "A": {
+   "tag": "illustration",
+   "refs": [],
+   "verdict": "pass",
+   "note": "選項代號"
+  },
+  "C": {
+   "tag": "illustration",
+   "refs": [],
+   "verdict": "pass",
+   "note": "選項代號"
+  },
+  "LVBench 1,549 題": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "VideoJev-4B": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1.12 秒／題": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每題平均前向時間": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "快 129 倍？": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "01・答案很短": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "時間定位": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "開始秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "結束秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "選擇題": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "MLLM": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "01 生成太貴": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "02 標籤寫死": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "03 重算影片": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "不寫答案，替候選打分": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "02・替候選打分": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "影片": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "題目": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "<|option_end|>": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "<|decide|>": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "一次前向": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "隱藏狀態": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "打分頭": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "512 維": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "長度 = 1": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": "單位向量的定義"
+  },
+  "cosine 相似度": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "分數 = 10 × cos + b": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "共用打分頭": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "前綴只算一次": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "03・兩種讀法": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "要不要互相競爭？": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "選擇題・softmax": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "加總 = 1": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "cross-entropy": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "時間定位・sigmoid": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "9.00": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "7.61": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "7.03": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "72.0%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "17.9%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "10.0%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "99.99%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "99.95%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "99.91%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "合計約 300%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "73.1%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "40.4%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "27.5%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "合計約 141%": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "平移 = 移動門檻": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c11",
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "04・一整段": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "BCE": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "標準答案 4 格": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "A 漏抓 2 格": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "B 多抓 2 格": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "BCE 0.54": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "IoU": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "重疊 ÷ 聯集": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "2 ÷ 4 = 0.50": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "verdict": "pass",
+   "note": "代入卡上公式 (g−m)/g（g=4、m=2）；第 2 輪：畫面已補「代入公式計算」標籤",
+   "calc": {
+    "expr": "(4-2)/4",
+    "result": "0.50"
+   }
+  },
+  "4 ÷ 6 = 0.67": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c5"
+   ],
+   "verdict": "pass",
+   "note": "代入卡上公式 g/(g+m)（g=4、m=2），6 是算出來的中間值；第 2 輪：畫面已補「代入公式計算」標籤",
+   "calc": {
+    "expr": "4/(4+2)",
+    "result": "0.67"
+   }
+  },
+  "Hard IoU": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0.49 → 0.51": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Soft IoU": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "交集": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "聯集": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "BCE + 2 × Soft IoU": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "權重 2：論文未交代": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "VideoJev-4B 消融": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "3 個時間定位測驗平均 mIoU": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "60.7": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "65.3": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+4.6": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "05・跟誰比？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "快 100 倍以上": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Instruct：直接答": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Thinking：先推理": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "144.9 秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1.12 秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "129×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1",
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "verdict": "pass",
+   "note": "129 卡上原文直接有，calc 只作驗算；不加「代入公式計算」標籤可接受",
+   "calc": {
+    "expr": "144.929/1.123",
+    "result": "129"
+   }
+  },
+  "35B-A3B：100×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1",
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1.2×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "只對 Thinking 成立": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "65.3 vs 58.6": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "74.3 vs 66.3": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "74.3 vs 74.9": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "但書 1：Joint": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "Cached": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "但書 2：封閉式設定": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c14"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "Future Work：未驗證": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "3 句帶走": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "3 是收尾句數，不是事實"
+  },
+  "01 不寫答案，替候選打分": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c16",
+    "videojev-candidate-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "02 softmax 互搶・sigmoid 各自判": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c7"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "+ Soft IoU 對齊整段": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "03 先問跟誰比、怎麼量": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c15"
+   ],
+   "verdict": "pass",
+   "note": "開頭的序號是章節／清單編號，不是事實數字；程式若標成不在卡上可忽略"
+  },
+  "代入公式計算": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "代入計算的規定標籤（i13）"
+  },
+  "+6.7": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+8.0": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "LVBench": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "決策記號": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": "卡上「決策符號」"
+  },
+  "b 有沒有用？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "問句"
+  },
+  "b：0 → −8": {
+   "tag": "card_claim",
+   "refs": [
+    "softmax-vs-sigmoid-bias-shift#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "門檻 0.25": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Instruct 1.355 秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "VideoJev 1.123 秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "35B-A3B：1.6×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1",
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0.763 秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0.276 秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "2.8×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "35B-A3B：3.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "格 1／2／3": {
+   "tag": "illustration",
+   "refs": [],
+   "verdict": "pass",
+   "note": "假設的三個時間格編號，同場 r11 已交代舉例"
+  },
+  "下一站：從格子到一整段": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "過場標題"
+  },
+  "講完就來拆那個 129×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "分界 0.5": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c8",
+    "soft-iou-surrogate-interval-loss#c6"
+   ],
+   "verdict": "pass",
+   "note": "0.5 為舉例分界，i16 旁白有「比方說」"
+  }
+ },
+ "warmup_map": [
+  {
+   "step": "一道選擇題排成序列，候選後貼 <|option_end|>、最後 <|decide|>",
+   "card": "videojev-candidate-scoring#c4",
+   "ok": true
+  },
+  {
+   "step": "一次前向、不生成字，只從記號位置讀隱藏狀態",
+   "card": "videojev-candidate-scoring#c1",
+   "ok": true
+  },
+  {
+   "step": "兩組不共用投影到 512 維、單位向量、cosine、×10＋b",
+   "card": "videojev-candidate-scoring#c4",
+   "ok": true
+  },
+  {
+   "step": "共用打分頭、前綴只算一次",
+   "card": "videojev-candidate-scoring#c1",
+   "ok": true
+  },
+  {
+   "step": "分數 9.00／7.61／7.03 → softmax 72.0／17.9／10.0，整體 −8 不變",
+   "card": "softmax-vs-sigmoid-bias-shift#c5",
+   "ok": true
+  },
+  {
+   "step": "各自過 sigmoid：99.99／99.95／99.91（約 300%）→ 73.1／40.4／27.5（約 141%）",
+   "card": "softmax-vs-sigmoid-bias-shift#c5",
+   "ok": true,
+   "note": "r19 畫面已改「選項」"
+  },
+  {
+   "step": "偏差 b 只對時間定位的 sigmoid 有作用",
+   "card": "softmax-vs-sigmoid-bias-shift#c11",
+   "ok": true
+  },
+  {
+   "step": "門檻 0.25（畫面不再顯示 −1.10），找總和最大的連續格",
+   "card": "soft-iou-surrogate-interval-loss#c9",
+   "ok": true
+  },
+  {
+   "step": "標準答案 4 格：A 漏 2、B 多 2，BCE 都 0.54；IoU 0.50／0.67",
+   "card": "soft-iou-surrogate-interval-loss#c5",
+   "ok": true
+  },
+  {
+   "step": "Hard IoU 是階梯，0.49→0.51 才翻面；斜坡蓋過階梯",
+   "card": "soft-iou-surrogate-interval-loss#c6",
+   "ok": true
+  },
+  {
+   "step": "（腳本 i18）Soft IoU 聯集的組成",
+   "card": "soft-iou-surrogate-interval-loss#c4",
+   "ok": true,
+   "note": "第 2 輪已修正：事件內格子整格計入聯集"
+  }
+ ],
+ "figures": []
+}

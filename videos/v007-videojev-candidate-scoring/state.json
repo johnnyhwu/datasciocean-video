@@ -1,0 +1,49 @@
+{
+ "video": "v007-videojev-candidate-scoring",
+ "status": "旁白",
+ "cards": [
+  "videojev-candidate-scoring",
+  "softmax-vs-sigmoid-bias-shift",
+  "soft-iou-surrogate-interval-loss",
+  "videojev-speedup-vs-thinking"
+ ],
+ "wiki_commit": "c20470b",
+ "approvals": {
+  "1": {
+   "at": "2026-12-01T21:44+08:00",
+   "note": "使用者授權（2026-12-01）：『使用者已授權你自行挑選最具張力的未做過主題…並直接推進（關卡 1 與 2 可自行定案記錄於 state.json）』；Agent 選 VideoJev 四卡"
+  },
+  "2": {
+   "at": "2026-12-01T22:25+08:00",
+   "note": "使用者授權 Agent 自行定案關卡 2；採包裝 A（AI 看影片答一題要 145 秒？）＋ 6 章 Dark Terminal Bento 舞臺"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-01T21:44+08:00",
+   "note": "關卡 1：使用者授權 Agent 自行挑選最具張力的未做過主題（videojev、tasteful-agent 等），Agent 選 VideoJev"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-01T21:44+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-01T22:25+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-01T22:25+08:00",
+   "note": "腳本估算 11.5 分；timeline/fonts 通過"
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-01T22:53+08:00",
+   "note": "查核 4 輪通過、分鏡審 2 輪 must 全修；暫停待使用者確認 Gemini TTS 費用（約 US$0.15 一次、含重錄約 US$0.33）"
+  }
+ ],
+ "finished_at": ""
+}

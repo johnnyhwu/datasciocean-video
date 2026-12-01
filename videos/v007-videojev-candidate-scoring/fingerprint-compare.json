@@ -1,0 +1,1 @@
+{"compared": [["v002-cer-confidence-voting", 0.02], ["v003-prompt-repetition", 0.08], ["v004-claude-code-loop", 0.02], ["v005-llm-verifier", 0.08], ["v006-bash-vs-typed-tools", 0.02]], "threshold": 0.6}
