@@ -1,0 +1,619 @@
+{
+ "sentences": {
+  "h1": {
+   "id": "h1",
+   "tag": "framing",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "h2": {
+   "id": "h2",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c1", "bash-vs-typed-tools-results#c2"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "只給 agent 一個 bash shell，比只給 typed tools，在兩個企業工作 benchmark 上分數反而更高，而且用更少 token；論文〈Is Bash All You Need? An Empirical Study of Tool Interfaces for Enterprise Digital Worker Agents〉（Microsoft、CMU）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "h3": {
+   "id": "h3",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c3", "bash-vs-typed-tools-results#c5"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "論文作者用同一個模型、同一份任務文字、同一份基礎 prompt、同一套停止條件，只改變「agent 能怎麼動手」；測試的模型是 Opus-4.8 與 GPT-5.5",
+   "verdict": "pass",
+   "note": ""
+  },
+  "h4": {
+   "id": "h4",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c7"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "TheAgentCompany／Opus-4.8 的分數 44.9% → 69.4%、每題總 token 945k → 264k、每題成本 1.20 → 0.37 美元",
+   "verdict": "pass",
+   "note": "限定條件（60 工具自製、額外防護）於 c5–c6、f3–f4 補齊；未與公開排行榜比較"
+  },
+  "h5": {
+   "id": "h5",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c6", "bash-vs-typed-tools-results#c7"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "每題總 token 少 19% 到 72%；TheAgentCompany／Opus-4.8 的…每題總 token 945k → 264k",
+   "verdict": "pass",
+   "note": "72% 直接出自 c6 原文"
+  },
+  "h6": {
+   "id": "h6",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c7"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "TheAgentCompany／Opus-4.8 的分數 44.9% → 69.4%、每題總 token 945k → 264k、每題成本 1.20 → 0.37 美元",
+   "verdict": "pass",
+   "note": ""
+  },
+  "h7": {
+   "id": "h7",
+   "tag": "framing",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e1": {
+   "id": "e1",
+   "tag": "fixed_line",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": "符合 fixed-lines.md 頻道介紹模板 2"
+  },
+  "e2": {
+   "id": "e2",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c2", "bash-vs-typed-tools-results#c3"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "論文沒有提出新方法，價值在於把五種介面放進同一個受控設定裡比較；論文作者用同一個模型、同一份任務文字、同一份基礎 prompt、同一套停止條件，只改變「agent 能怎麼動手」",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e3": {
+   "id": "e3",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c3", "bash-vs-typed-tools-results#c5"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "測試的模型是 Opus-4.8 與 GPT-5.5",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e4": {
+   "id": "e4",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c5"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "TheAgentCompany 模擬軟體公司，174 題",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e5": {
+   "id": "e5",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c7", "bash-vs-typed-tools-results#c8"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "Bash − Tool-only 在 TheAgentCompany 是 +24.6 pp（95% 信賴區間 [+20.6, +29.0]）；分數變高，token 和成本變低",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e6": {
+   "id": "e6",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c5"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "APEX-Agents 模擬投資銀行、管理顧問、公司法務的專業分析，480 題",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e7": {
+   "id": "e7",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c8"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "在 APEX-Agents 是 +6.2 pp（[+3.6, +8.7]）；兩個區間都不含 0，代表在這批資料裡，Bash 較好的方向相當穩定",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e8": {
+   "id": "e8",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c7"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "Tool-only 換成 Bash 的四組結果（兩個 benchmark 乘兩個模型）全部同向：分數變高，token 和成本變低",
+   "verdict": "pass",
+   "note": ""
+  },
+  "e8b": {
+   "id": "e8b",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c6"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "Bash 對比只有 typed tools（Tool-only），…每題總 token 少 19% 到 72%",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m1": {
+   "id": "m1",
+   "tag": "framing",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m2": {
+   "id": "m2",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c10"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "agent 拿到 shell 之後，不是一次跑一個指令，而是拿它寫小程式，把多個動作串成一次呼叫",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m3": {
+   "id": "m3",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c2", "bash-vs-typed-tools-results#c4", "bash-vs-typed-tools-results#c11"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "Tool-only（只有 typed tools，每個動作一次獨立呼叫，是基準線）；TheAgentCompany 上，完全相同的重複呼叫在 Tool-only 占 16.2%",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m4": {
+   "id": "m4",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c11", "bash-vs-typed-tools-results#c12"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "TheAgentCompany 上，完全相同的重複呼叫在 Tool-only 占 16.2%，在 Bash 只有 0.3%；APEX-Agents 上，呼叫次數中位數 Bash 7.5 對 Tool-only 13.0",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m5": {
+   "id": "m5",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c11"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "94% 以上的 shell 呼叫是組合式（含 pipe、迴圈、多行等）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m6": {
+   "id": "m6",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c11", "bash-vs-typed-tools-results#c12"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "TheAgentCompany 上，完全相同的重複呼叫在 Tool-only 占 16.2%，在 Bash 只有 0.3%；APEX-Agents 上，呼叫次數中位數 Bash 7.5 對 Tool-only 13.0",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m7": {
+   "id": "m7",
+   "tag": "card_claim",
+   "refs": ["intermediate-results-out-of-context#c1"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "讓大量的中間資料留在模型之外，是最直接的省法（限定：這個機制屬一般知識，不是論文內容，論文只提供 PTC 的 token 拆解表作為旁證）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m8": {
+   "id": "m8",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c4"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "自編例子：找出某個 GitLab 專案裡標題含「bug」的 open issue 標題，假設專案有 500 個 open issue、其中 20 個符合。",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m8b": {
+   "id": "m8b",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c4"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "找出某個 GitLab 專案裡標題含「bug」的 open issue 標題，假設專案有 500 個 open issue、其中 20 個符合。",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m9": {
+   "id": "m9",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c4"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "Tool-only 呼叫 gitlab_list_issues，500 筆 issue 的完整內容全部回到模型的上下文",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m9b": {
+   "id": "m9b",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c6"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "假設每筆完整 issue 約 200 token…Tool-only 首輪後進入上下文的結果是 100,000 token",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m10": {
+   "id": "m10",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c4"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "Bash 用 curl 加 jq 加 grep 的 pipe，只有 20 行標題回到上下文",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m10b": {
+   "id": "m10b",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c4", "intermediate-results-out-of-context#c6"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "Bash 或 PTC 只有 400 token 進上下文",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m11": {
+   "id": "m11",
+   "tag": "card_claim",
+   "refs": ["intermediate-results-out-of-context#c1", "intermediate-results-out-of-context#c2"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "無狀態是指模型本身沒有跨呼叫的記憶，每一輪系統都要把整份上下文重新送給模型，模型才「記得」之前發生了什麼",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m12": {
+   "id": "m12",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c6"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "起始上下文 5,000 token、取得結果之後還要 9 輪",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m12b": {
+   "id": "m12b",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c6"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "Tool-only 首輪後進入上下文的結果是 100,000 token，之後 9 輪合計約 945,000",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m13": {
+   "id": "m13",
+   "tag": "illustration",
+   "refs": ["intermediate-results-out-of-context#c6"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "Bash 或 PTC 只有 400 token 進上下文，之後 9 輪合計約 48,600；差約 19 倍",
+   "verdict": "pass",
+   "note": ""
+  },
+  "m14": {
+   "id": "m14",
+   "tag": "card_claim",
+   "refs": ["intermediate-results-out-of-context#c1", "intermediate-results-out-of-context#c11"],
+   "card": "intermediate-results-out-of-context",
+   "quote": "快取（重複讀取的前綴用較低單價，適合前綴穩定的長對話，只降單價、不減 token 數）",
+   "verdict": "pass",
+   "note": ""
+  },
+  "c1": {
+   "id": "c1",
+   "tag": "framing",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "c2": {
+   "id": "c2",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c13"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "開發階段，有 shell 的 agent 會從 TheAgentCompany 公開 repo 裡的評分腳本直接撈答案，或讀取模擬同事的檔案，而不是真的去跟同事溝通",
+   "verdict": "pass",
+   "note": ""
+  },
+  "c3": {
+   "id": "c3",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c13"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "開發階段，有 shell 的 agent 會從 TheAgentCompany 公開 repo 裡的評分腳本直接撈答案",
+   "verdict": "pass",
+   "note": ""
+  },
+  "c3b": {
+   "id": "c3b",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c13"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "從 TheAgentCompany 公開 repo 裡的評分腳本直接撈答案",
+   "verdict": "pass",
+   "note": ""
+  },
+  "c4": {
+   "id": "c4",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c13"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "或讀取模擬同事的檔案，而不是真的去跟同事溝通",
+   "verdict": "pass",
+   "note": ""
+  },
+  "c5": {
+   "id": "c5",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c13"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "論文作者的對策是封鎖對該 repo 的網路存取、加密同事資訊",
+   "verdict": "pass",
+   "note": ""
+  },
+  "c6": {
+   "id": "c6",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c13"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "所以 Bash 的高分是在額外防護下測出的",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f1": {
+   "id": "f1",
+   "tag": "framing",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f2": {
+   "id": "f2",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c1", "bash-vs-typed-tools-results#c15"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "「Bash 分數較高，而且更省」這個方向，在兩個模型乘兩個 benchmark 共四個設定裡一致，值得當作選型的參考；但幅度（尤其 TheAgentCompany 的 +24.6 pp）不能直接搬到別的系統",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f3": {
+   "id": "f3",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c14", "baseline-who-built-it#c5"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "TheAgentCompany 的 Tool-only 用的是論文作者自製的那組工具，所以 +24.6 pp 混著「typed tools 的限制」與「這組工具做得好不好」，論文沒有拆開",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f4": {
+   "id": "f4",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c5", "baseline-who-built-it#c5"],
+   "card": "baseline-who-built-it",
+   "quote": "Tool-only 的 60 個工具是論文作者自己設計",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f4b": {
+   "id": "f4b",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c14", "baseline-who-built-it#c5"],
+   "card": "baseline-who-built-it",
+   "quote": "相對乾淨的參考是 APEX-Agents，它的 20 個工具是 benchmark 原有的，差距只剩 +6.2 pp",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f5": {
+   "id": "f5",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c8"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "APEX-Agents 有 144 個配對是 Bash 反而輸，整體只是 Bash 贏的題數多於輸的題數",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f6": {
+   "id": "f6",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c8", "bash-add-ons-no-detectable-gain#c14"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "APEX-Agents（960 個配對） | +6.2 pp | [+3.6, +8.7] | 220 / 596 / 144",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f6b": {
+   "id": "f6b",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c8"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "整體只是 Bash 贏的題數多於輸的題數",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f7": {
+   "id": "f7",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c1", "bash-vs-typed-tools-results#c16"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "這篇沒有量測 typed tool 的輸出整理、權限控管、稽核，這些好處不在分數裡，不能視為被否定",
+   "verdict": "pass",
+   "note": ""
+  },
+  "f8": {
+   "id": "f8",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c16"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "Bash 的風險沒有被納入評分：論文建議能隔離任意執行時用 Bash，但隔離的成本與安全事件都沒有量化；這篇沒有量測 typed tool 的輸出整理、權限控管、稽核",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g1": {
+   "id": "g1",
+   "tag": "card_claim",
+   "refs": ["ptc-batching-vs-reach#c18"],
+   "card": "ptc-batching-vs-reach",
+   "quote": "blog 把論文的建議整理成判斷順序：先問合規要求是否只能呼叫核准的固定工具，是就用 PTC；否則再問能不能把任意程式碼執行隔離起來，能就用 Bash",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g2": {
+   "id": "g2",
+   "tag": "card_claim",
+   "refs": ["ptc-batching-vs-reach#c17", "ptc-batching-vs-reach#c18"],
+   "card": "ptc-batching-vs-reach",
+   "quote": "合規要求只能用固定工具目錄，就用 PTC",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g2b": {
+   "id": "g2b",
+   "tag": "card_claim",
+   "refs": ["ptc-batching-vs-reach#c3", "ptc-batching-vs-reach#c5"],
+   "card": "ptc-batching-vs-reach",
+   "quote": "PTC（Programmatic Tool Calling，程式化工具呼叫）是模型寫一小段 Python，程式裡只能呼叫預先定義的 typed tools；它介於兩者之間：保留固定工具目錄，又能 loop、串接、平行批次處理",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g3": {
+   "id": "g3",
+   "tag": "card_claim",
+   "refs": ["ptc-batching-vs-reach#c17", "ptc-batching-vs-reach#c18"],
+   "card": "ptc-batching-vs-reach",
+   "quote": "否則再問能不能把任意程式碼執行隔離起來，能就用 Bash",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g4": {
+   "id": "g4",
+   "tag": "card_claim",
+   "refs": ["ptc-batching-vs-reach#c14", "ptc-batching-vs-reach#c18"],
+   "card": "ptc-batching-vs-reach",
+   "quote": "Bash…安全控管靠隔離環境、檔案系統限制、執行上限；不能隔離的情形論文沒有直接講，退回 Tool-only 是 blog 的推論",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g5": {
+   "id": "g5",
+   "tag": "framing",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g6": {
+   "id": "g6",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c10", "bash-vs-typed-tools-results#c11", "intermediate-results-out-of-context#c1"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "agent 拿到 shell 之後，不是一次跑一個指令，而是拿它寫小程式；TheAgentCompany 上，完全相同的重複呼叫在 Tool-only 占 16.2%，在 Bash 只有 0.3%",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g7": {
+   "id": "g7",
+   "tag": "card_claim",
+   "refs": ["bash-vs-typed-tools-results#c1", "bash-vs-typed-tools-results#c14", "bash-vs-typed-tools-results#c15"],
+   "card": "bash-vs-typed-tools-results",
+   "quote": "APEX-Agents 的 20 個工具是 benchmark 原有的，相對乾淨，但不是完全乾淨",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g8": {
+   "id": "g8",
+   "tag": "card_claim",
+   "refs": ["ptc-batching-vs-reach#c5", "ptc-batching-vs-reach#c18"],
+   "card": "ptc-batching-vs-reach",
+   "quote": "先問合規要求是否只能呼叫核准的固定工具，是就用 PTC；否則再問能不能把任意程式碼執行隔離起來，能就用 Bash",
+   "verdict": "pass",
+   "note": ""
+  },
+  "g9": {
+   "id": "g9",
+   "tag": "fixed_line",
+   "refs": [],
+   "card": "",
+   "quote": "",
+   "verdict": "pass",
+   "note": "符合 fixed-lines.md blog 提示模板 2"
+  }
+ },
+ "screen": {
+  "TOOL-ONLY｜60 個專用函式": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c4", "bash-vs-typed-tools-results#c5"], "verdict": "pass", "note": ""},
+  "MICROSOFT × CMU 實測": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c2"], "verdict": "pass", "note": ""},
+  "Opus-4.8｜同任務": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c3"], "verdict": "pass", "note": ""},
+  "44.9% → 69.4%": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c7"], "verdict": "pass", "note": ""},
+  "945k → 264k (−72%)": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c6", "bash-vs-typed-tools-results#c7"], "verdict": "pass", "note": ""},
+  "$1.20 → $0.37 / 題": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c7"], "verdict": "pass", "note": ""},
+  "同模型・同任務，只換介面": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c3"], "verdict": "pass", "note": ""},
+  "Opus-4.8 / GPT-5.5": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c3"], "verdict": "pass", "note": ""},
+  "TheAgentCompany｜174 題": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c5"], "verdict": "pass", "note": ""},
+  "+24.6 百分點": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c8"], "verdict": "pass", "note": ""},
+  "APEX-Agents｜480 題": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c5"], "verdict": "pass", "note": ""},
+  "+6.2 百分點": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c8"], "verdict": "pass", "note": ""},
+  "四組設定全同向": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c7"], "verdict": "pass", "note": ""},
+  "Token 省 19% ~ 72%": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c6"], "verdict": "pass", "note": ""},
+  "02・關鍵機制": {"tag": "framing", "refs": [], "verdict": "pass", "note": ""},
+  "AI 在拿 Bash 寫小程式": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c10"], "verdict": "pass", "note": ""},
+  "list_files() → read(a) → read(a)": {"tag": "illustration", "refs": ["bash-vs-typed-tools-results#c4", "bash-vs-typed-tools-results#c11"], "verdict": "pass", "note": ""},
+  "重複呼叫 16.2% (軟體公司)": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c11"], "verdict": "pass", "note": ""},
+  "94%+ 組合式呼叫": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c11"], "verdict": "pass", "note": ""},
+  "重複呼叫僅 0.3% (軟體公司)": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c11"], "verdict": "pass", "note": ""},
+  "第二機制：中間資料留腦外": {"tag": "card_claim", "refs": ["intermediate-results-out-of-context#c1"], "verdict": "pass", "note": ""},
+  "舉例：500 筆 issue": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c4"], "verdict": "pass", "note": ""},
+  "目標：20 筆 bug 標題": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c4"], "verdict": "pass", "note": ""},
+  "Tool-only：500 筆全進腦": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c4"], "verdict": "pass", "note": ""},
+  "100,000 token 爆倉": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c6"], "verdict": "pass", "note": ""},
+  "curl | jq | grep": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c4"], "verdict": "pass", "note": ""},
+  "480 筆擋門外 → 只進 400 token": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c4", "intermediate-results-out-of-context#c6"], "verdict": "pass", "note": ""},
+  "無狀態＝每輪整份重讀": {"tag": "card_claim", "refs": ["intermediate-results-out-of-context#c2"], "verdict": "pass", "note": ""},
+  "假設：起始 5,000｜跑 9 輪": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c6"], "verdict": "pass", "note": ""},
+  "9 輪累計：945,000 token": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c6"], "verdict": "pass", "note": ""},
+  "48,600 token（差 19 倍）": {"tag": "illustration", "refs": ["intermediate-results-out-of-context#c6"], "verdict": "pass", "note": ""},
+  "快取只降單價・不減 Token 數": {"tag": "card_claim", "refs": ["intermediate-results-out-of-context#c11"], "verdict": "pass", "note": ""},
+  "03・開發實錄插曲": {"tag": "framing", "refs": [], "verdict": "pass", "note": ""},
+  "[!] SECURITY ALERT": {"tag": "framing", "refs": [], "verdict": "pass", "note": ""},
+  "01 直接上網偷看評分腳本": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c13"], "verdict": "pass", "note": ""},
+  "02 不問同事，直接翻後臺檔案": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c13"], "verdict": "pass", "note": ""},
+  "封鎖 repo 網路 ＋ 加密同事資料": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c13"], "verdict": "pass", "note": ""},
+  "補完防護後才測出高分": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c13"], "verdict": "pass", "note": ""},
+  "04・冷靜濾鏡": {"tag": "framing", "refs": [], "verdict": "pass", "note": ""},
+  "方向可信，幅度別直接搬": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c1"], "verdict": "pass", "note": ""},
+  "01 +24.6 百分點混著自製工具品質": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c14"], "verdict": "pass", "note": ""},
+  "60 個工具＝論文作者自製": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c5", "baseline-who-built-it#c5"], "verdict": "pass", "note": ""},
+  "原生 20 工具：+6.2 百分點較乾淨": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c14", "baseline-who-built-it#c5"], "verdict": "pass", "note": ""},
+  "02 它不是每題都贏": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c8"], "verdict": "pass", "note": ""},
+  "贏 220｜平 596｜輸 144 題": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c8"], "verdict": "pass", "note": ""},
+  "03 沒量到的好處，不等於沒用": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c1"], "verdict": "pass", "note": ""},
+  "未量測：權限・稽核・隔離成本": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c16"], "verdict": "pass", "note": ""},
+  "05・架構選型指南": {"tag": "framing", "refs": [], "verdict": "pass", "note": ""},
+  "YES 強合規 → 選 PTC": {"tag": "card_claim", "refs": ["ptc-batching-vs-reach#c18"], "verdict": "pass", "note": ""},
+  "保住權限與稽核・照樣批次跑": {"tag": "card_claim", "refs": ["ptc-batching-vs-reach#c3", "ptc-batching-vs-reach#c14"], "verdict": "pass", "note": ""},
+  "NO 能沙盒隔離 → 選 Bash": {"tag": "card_claim", "refs": ["ptc-batching-vs-reach#c18"], "verdict": "pass", "note": ""},
+  "做不到隔離 → 別裸奔開 Shell": {"tag": "card_claim", "refs": ["ptc-batching-vs-reach#c14", "ptc-batching-vs-reach#c18"], "verdict": "pass", "note": ""},
+  "這篇論文，帶走 3 句話": {"tag": "framing", "refs": [], "verdict": "pass", "note": ""},
+  "01 Bash 贏在能寫小程式與留腦外": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c10", "intermediate-results-out-of-context#c1"], "verdict": "pass", "note": ""},
+  "02 方向可信，數字別照搬": {"tag": "card_claim", "refs": ["bash-vs-typed-tools-results#c1"], "verdict": "pass", "note": ""},
+  "03 能隔離用 Bash，要合規用 PTC": {"tag": "card_claim", "refs": ["ptc-batching-vs-reach#c18"], "verdict": "pass", "note": ""}
+ },
+ "warmup_map": [
+  {"step": "任務：GitLab 專案 500 筆 issue，找 20 筆標題含 bug 的", "card": "intermediate-results-out-of-context#c4", "ok": true},
+  {"step": "Tool-only：500 筆完整內容（每筆 200 token＝100,000 token）全進上下文", "card": "intermediate-results-out-of-context#c4", "ok": true},
+  {"step": "Bash 用 curl | jq | grep 管線：480 筆雜訊擋門外，進腦只有 400 token", "card": "intermediate-results-out-of-context#c4", "ok": true},
+  {"step": "無狀態每輪重讀：起始 5,000、跑 9 輪，Tool-only 945,000 vs Bash 48,600（差約 19 倍）", "card": "intermediate-results-out-of-context#c6", "ok": true},
+  {"step": "快取只降單價、不減 token 數", "card": "intermediate-results-out-of-context#c11", "ok": true}
+ ],
+ "figures": []
+}

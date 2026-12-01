@@ -1,0 +1,73 @@
+{
+ "video": "v006-bash-vs-typed-tools",
+ "status": "成片",
+ "cards": [
+  "bash-vs-typed-tools-results",
+  "bash-add-ons-no-detectable-gain",
+  "ptc-batching-vs-reach",
+  "intermediate-results-out-of-context",
+  "baseline-who-built-it"
+ ],
+ "wiki_commit": "83504b2",
+ "approvals": {
+  "1": {
+   "at": "2026-11-27T11:47+08:00",
+   "note": "使用者選 A：好 做 A 然後你有任何大膽的想法都可以試試看"
+  },
+  "2": {
+   "at": "2026-11-27T11:53+08:00",
+   "note": "使用者：按照你的建議開始 以後這站不用問我（採包裝 A 與 6 站 AI 工具工廠大圖）"
+  },
+  "3": {
+   "at": "2026-12-01T21:12+08:00",
+   "note": "使用者看完整支 v2 Dark Terminal Bento 成片非常滿意，核准關卡 3 並定案"
+  },
+  "4": {
+   "at": "2026-12-01T21:13+08:00",
+   "note": "定案標題：別再狂寫 AI 工具了！只給一個 Bash 更準又省 72% Token；縮圖 A.png；使用者定案直接上傳並排程"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-11-27T11:47+08:00",
+   "note": "關卡 1：使用者選 A（Bash vs Typed Tools），開放大膽嘗試提升品質與趣味"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-11-27T11:47+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-11-27T11:53+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-11-27T11:57+08:00",
+   "note": ""
+  },
+  {
+   "status": "旁白",
+   "at": "2026-11-30T19:52+08:00",
+   "note": "查核通過（claims.py problems=[]）且 2 輪分鏡審完成、所有 must 已修完且 layout-board.txt OK；暫停待使用者確認 Gemini TTS 費用"
+  },
+  {
+   "status": "動畫",
+   "at": "2026-11-30T21:53+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-11-30T21:55+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-11-30T21:56+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-11-30T21:56+08:00"
+}

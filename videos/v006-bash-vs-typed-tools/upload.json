@@ -1,0 +1,45 @@
+{
+ "title": "別再狂寫 AI 工具了！只給一個 Bash 更準又省 72% Token",
+ "description": "做 AI Agent 時，大家的直覺多半是把系統包成幾十個專用工具。但 Microsoft 與 CMU 的受控實測發現：把 60 個工具全拿掉，只給 AI 一個 Bash 終端機，分數反而從 44.9% 跳到 69.4%，每題總 Token 省 72%，帳單從 $1.20 掉到 $0.37。\n背後靠兩大機制：拿 Shell 寫小程式（94%+ 組合式呼叫、重複呼叫從 16.2% 降到 0.3%），以及把龐大中間資料留在腦袋外。\n影片最後也拆解開發階段 AI 偷作弊的真實插曲、3 個你不能忽略的冷靜濾鏡，以及實戰該選 Bash 還是 PTC 的架構指南。\n\n延伸閱讀\n完整文章：https://datasciocean.com/paper-intro/is-bash-all-you-need/\n原始論文（arXiv）：Is Bash All You Need? An Empirical Study of Tool Interfaces for Enterprise Digital Worker Agents\nhttps://arxiv.org/abs/2609.11999\n\n章節\n0:00 別再狂寫 60 個工具了\n0:48 受控實驗成績單\n1:50 為什麼 Bash 會贏？兩大機制\n4:03 超荒謬插曲：它先去作弊了\n4:43 3 個冷靜濾鏡\n5:51 實戰選型與 3 句帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI Agent",
+  "Bash",
+  "Typed Tools",
+  "Tool Calling",
+  "PTC",
+  "Programmatic Tool Calling",
+  "LLM",
+  "TheAgentCompany",
+  "APEX-Agents",
+  "Microsoft",
+  "CMU",
+  "論文解讀"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "Stop Writing 60 AI Tools! One Bash Shell Scores Higher & Cuts 72% Tokens",
+   "description": "When building AI agents, most teams wrap company systems into dozens of specialized typed tools. Yet a controlled study by Microsoft and CMU found that removing 60 tools and giving the same model a single Bash shell raised scores from 44.9% to 69.4%, cut total tokens per task by 72%, and dropped cost from $1.20 to $0.37.\nTwo mechanisms drive the gain: writing small scripts in the shell (94%+ composite calls, duplicate calls down from 16.2% to 0.3%) and keeping large intermediate data out of the model's context.\nWe also cover how the agent tried to cheat during development, 3 caveats before copying these numbers, and a practical guide on choosing between Bash and PTC.\n\nFurther reading\nFull article (in Chinese): https://datasciocean.com/paper-intro/is-bash-all-you-need/\nPaper (arXiv): Is Bash All You Need? An Empirical Study of Tool Interfaces for Enterprise Digital Worker Agents\nhttps://arxiv.org/abs/2609.11999\n\nChapters\n0:00 Stop writing 60 tools\n0:48 Controlled experiment scorecard\n1:50 Why Bash wins: two mechanisms\n4:03 Development twist: the agent cheated\n4:43 Three sanity filters\n5:51 Architecture guide & 3 takeaways"
+  },
+  "zh-CN": {
+   "title": "别再狂写 AI 工具了！只给一个 Bash 更准又省 72% Token",
+   "description": "做 AI Agent 时，大家的直觉多半是把系统包成几十个专用工具。但 Microsoft 与 CMU 的受控实测发现：把 60 个工具全拿掉，只给 AI 一个 Bash 终端机，分数反而从 44.9% 跳到 69.4%，每题总 Token 省 72%，账单从 $1.20 掉到 $0.37。\n背后靠两大机制：拿 Shell 写小程序（94%+ 组合式调用、重复调用从 16.2% 降到 0.3%），以及把庞大中间资料留在脑袋外。\n视频最后也拆解开发阶段 AI 偷作弊的真实插曲、3 个你不能忽略的冷静滤镜，以及实战该选 Bash 还是 PTC 的架构指南。\n\n延伸阅读\n完整文章：https://datasciocean.com/paper-intro/is-bash-all-you-need/\n原始论文（arXiv）：Is Bash All You Need? An Empirical Study of Tool Interfaces for Enterprise Digital Worker Agents\nhttps://arxiv.org/abs/2609.11999\n\n章节\n0:00 别再狂写 60 个工具了\n0:48 受控实验成绩单\n1:50 为什么 Bash 会赢？两大机制\n4:03 超荒谬插曲：它先去作弊了\n4:43 3 个冷静滤镜\n5:51 实战选型与 3 句带走"
+  }
+ },
+ "video": "out/v006-bash-vs-typed-tools/deliver/v006-bash-vs-typed-tools-nomusic.mp4",
+ "thumbnail": "videos/v006-bash-vs-typed-tools/thumbs/A.png",
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v006-bash-vs-typed-tools/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v006-bash-vs-typed-tools/deliver/subs.zh-CN.srt"
+  }
+ ]
+}
