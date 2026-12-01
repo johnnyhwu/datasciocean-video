@@ -13,43 +13,28 @@ from world import *  # noqa: E402,F401,F403
 
 
 class ThumbA(Scene):
-    """對撞封面（仿 post-agy 01.png）：左珊瑚紅 60 專用函式卡 vs 右霓虹綠 1 個 Bash 終端機卡。"""
+    """極簡對撞封面：60 工具 vs 1 個黑框（手機 2 秒可讀，不重複標題字）。"""
     def construct(self):
         self.add(dark_canvas(C_GREEN, UR * 3.8))
-        # 頂部雙行超高對比大字
-        t1 = Text("別再狂寫 60 個工具了！", font=FONT, font_size=68, weight=BOLD, color=C_WHITE)
-        t2a = Text("只給 ", font=FONT, font_size=68, weight=BOLD, color=C_WHITE)
-        t2b = Text("1 個 Bash", font=FONT, font_size=72, weight=BOLD, color=C_GREEN)
-        t2c = Text(" 省 72% Token", font=FONT, font_size=68, weight=BOLD, color=C_AMBER)
-        t2 = VGroup(t2a, t2b, t2c).arrange(RIGHT, buff=0.14)
-        hdr = VGroup(t1, t2).arrange(DOWN, buff=0.18).move_to(UP * 2.55)
+        # 頂部極簡大字（與標題互補，不重複）
+        ta = Text("60 工具", font=FONT, font_size=84, weight=BOLD, color=C_RED)
+        tv = Text("VS", font=MONO, font_size=62, weight=BOLD, color=C_SUB)
+        tb = Text("1 個黑框", font=FONT, font_size=88, weight=BOLD, color=C_GREEN)
+        hdr = VGroup(ta, tv, tb).arrange(RIGHT, buff=0.38).move_to(UP * 2.65)
 
-        # 左紅卡：TOOL-ONLY (60 專用函式)
-        l_card = bento_card(5.9, 4.15, stroke=C_RED, fill=C_RED_BG, fill_op=0.85, pos=LEFT * 3.35 + DOWN * 1.15, stroke_w=3.2)
-        l_t = Text("TOOL-ONLY", font=MONO, font_size=28, weight=BOLD, color=C_RED).move_to(l_card.get_corner(UL) + np.array([1.25, -0.45, 0]))
-        l_b = pill_badge("60 個專用函式", C_RED, 0.25, 0.038, C_RED, l_card.get_corner(UR) + np.array([-1.45, -0.45, 0]))
-        btns = VGroup(*[
-            RoundedRectangle(corner_radius=0.08, width=2.55, height=0.46).set_fill(CARD_BG, 0.95).set_stroke(CARD_STROKE, 1.8)
-            for _ in range(4)
-        ])
-        b_txts = ["gitlab_list()", "slack_msgs()", "read_chunk()", "+ 57 more..."]
-        b_grp = VGroup()
-        for box, s in zip(btns, b_txts):
-            col = C_RED if s.startswith("+") else C_SUB
-            b_grp.add(VGroup(box, Text(s, font=MONO, font_size=20, color=col).move_to(box)))
-        b_grp.arrange_in_grid(rows=2, cols=2, buff=0.16).move_to(l_card.get_center() + UP * 0.15)
-        l_sc = Text("44.9%", font=MONO, font_size=64, weight=BOLD, color=C_RED).move_to(l_card.get_corner(DL) + np.array([1.55, 0.72, 0]))
-        l_co = Text("$1.20/題", font=MONO, font_size=36, weight=BOLD, color=C_WHITE).move_to(l_card.get_corner(DR) + np.array([-1.35, 0.72, 0]))
+        # 左紅卡：60 專用工具
+        l_card = bento_card(5.85, 4.35, stroke=C_RED, fill=C_RED_BG, fill_op=0.88, pos=LEFT * 3.35 + DOWN * 0.95, stroke_w=3.6)
+        l_t = Text("TOOL-ONLY", font=MONO, font_size=36, weight=BOLD, color=C_RED).move_to(l_card.get_top() + DOWN * 0.65)
+        l_sc = Text("44.9%", font=MONO, font_size=108, weight=BOLD, color=C_RED).move_to(l_card.get_center() + UP * 0.05)
+        l_co = Text("$1.20 / 題", font=MONO, font_size=46, weight=BOLD, color=C_WHITE).move_to(l_card.get_bottom() + UP * 0.72)
 
-        # 右綠卡：BASH ONLY (只給 1 個 Shell)
-        r_card = bento_card(5.9, 4.15, stroke=C_GREEN, fill=C_GREEN_BG, fill_op=0.88, pos=RIGHT * 3.35 + DOWN * 1.15, stroke_w=3.6)
-        r_t = Text("BASH ONLY", font=MONO, font_size=28, weight=BOLD, color=C_GREEN).move_to(r_card.get_corner(UL) + np.array([1.25, -0.45, 0]))
-        r_b = pill_badge("只給 1 個 Shell", C_GREEN, 0.30, 0.038, C_WHITE, r_card.get_corner(UR) + np.array([-1.45, -0.45, 0]))
-        term = terminal_window(["$ grep -rn \"bug\" issues/", "  | jq '.title' | head -20"], w=5.2, h=1.45, pos=r_card.get_center() + UP * 0.18, accent=C_GREEN)
-        r_sc = Text("69.4%", font=MONO, font_size=68, weight=BOLD, color=C_GREEN).move_to(r_card.get_corner(DL) + np.array([1.55, 0.72, 0]))
-        r_co = Text("$0.37/題", font=MONO, font_size=38, weight=BOLD, color=C_AMBER).move_to(r_card.get_corner(DR) + np.array([-1.35, 0.72, 0]))
+        # 右綠卡：只給 1 個 Bash
+        r_card = bento_card(5.85, 4.35, stroke=C_GREEN, fill=C_GREEN_BG, fill_op=0.90, pos=RIGHT * 3.35 + DOWN * 0.95, stroke_w=4.2)
+        r_t = Text(">_ BASH ONLY", font=MONO, font_size=36, weight=BOLD, color=C_GREEN).move_to(r_card.get_top() + DOWN * 0.65)
+        r_sc = Text("69.4%", font=MONO, font_size=114, weight=BOLD, color=C_GREEN).move_to(r_card.get_center() + UP * 0.05)
+        r_co = Text("$0.37 / 題", font=MONO, font_size=48, weight=BOLD, color=C_AMBER).move_to(r_card.get_bottom() + UP * 0.72)
 
-        self.add(hdr, l_card, l_t, l_b, b_grp, l_sc, l_co, r_card, r_t, r_b, term, r_sc, r_co)
+        self.add(hdr, l_card, l_t, l_sc, l_co, r_card, r_t, r_sc, r_co)
 
 
 class ThumbB(Scene):
@@ -76,23 +61,23 @@ class ThumbB(Scene):
 
 
 class ThumbC(Scene):
-    """數字槓桿：9 輪無狀態重讀，Token 差 19 倍！"""
+    """實測數據槓桿：945k → 264k（−72% Token），與標題 100% 一致且標清紅綠雙方。"""
     def construct(self):
         self.add(dark_canvas(C_AMBER, RIGHT * 3.5))
-        t1 = Text("每輪重讀，Token 差 19 倍！", font=FONT, font_size=72, weight=BOLD, color=C_AMBER).move_to(UP * 2.85)
-        card = bento_card(12.2, 4.9, stroke=CARD_STROKE, fill=CARD_BG, fill_op=0.92, pos=DOWN * 0.85, stroke_w=2.8)
-        base_y = -2.85
-        red_bars = VGroup(*[
-            Rectangle(width=.46, height=3.6 * (i + 1) / 9.0).set_fill(C_RED, .92).set_stroke(DARK_BG, 2)
-            .move_to(np.array([-5.1 + i * .52, base_y + 1.8 * (i + 1) / 9.0, 0]))
-            for i in range(9)
-        ])
-        grn_bars = VGroup(*[
-            Rectangle(width=.46, height=.42 * (i + 1) / 9.0 + .14).set_fill(C_GREEN, .95).set_stroke(DARK_BG, 2)
-            .move_to(np.array([1.2 + i * .52, base_y + (.42 * (i + 1) / 9.0 + .14) / 2, 0]))
-            for i in range(9)
-        ])
-        rn = Text("945,000", font=MONO, font_size=46, weight=BOLD, color=C_RED).move_to(np.array([-2.6, 1.05, 0]))
-        gn = Text("48,600", font=MONO, font_size=46, weight=BOLD, color=C_GREEN).move_to(np.array([3.4, -1.75, 0]))
-        x19 = Text("19×", font=MONO, font_size=118, weight=BOLD, color=C_AMBER).move_to(np.array([3.4, 0.05, 0]))
-        self.add(t1, card, red_bars, grn_bars, rn, gn, x19)
+        t1a = Text("只換介面，省 ", font=FONT, font_size=76, weight=BOLD, color=C_WHITE)
+        t1b = Text("72% Token", font=FONT, font_size=82, weight=BOLD, color=C_AMBER)
+        hdr = VGroup(t1a, t1b).arrange(RIGHT, buff=0.14).move_to(UP * 2.80)
+
+        card = bento_card(12.2, 4.95, stroke=CARD_STROKE, fill=CARD_BG, fill_op=0.92, pos=DOWN * 0.85, stroke_w=2.8)
+        base_y = -2.35
+        red_bar = RoundedRectangle(corner_radius=0.14, width=3.2, height=3.15).set_fill(C_RED, .92).set_stroke(C_RED, 2)\
+            .move_to(np.array([-3.0, base_y + 1.575, 0]))
+        grn_bar = RoundedRectangle(corner_radius=0.14, width=3.2, height=0.88).set_fill(C_GREEN, .95).set_stroke(C_GREEN, 2)\
+            .move_to(np.array([3.0, base_y + 0.44, 0]))
+
+        rn = Text("945k", font=MONO, font_size=62, weight=BOLD, color=C_RED).next_to(red_bar, UP, buff=0.20)
+        gn = Text("264k", font=MONO, font_size=62, weight=BOLD, color=C_GREEN).next_to(grn_bar, UP, buff=0.20)
+        rl = Text("60 個專用工具", font=FONT, font_size=36, weight=BOLD, color=C_WHITE).move_to(np.array([-3.0, -2.85, 0]))
+        gl = Text("1 個 Bash Shell", font=FONT, font_size=36, weight=BOLD, color=C_GREEN).move_to(np.array([3.0, -2.85, 0]))
+        d72 = Text("−72%", font=MONO, font_size=118, weight=BOLD, color=C_AMBER).move_to(np.array([3.0, 0.55, 0]))
+        self.add(hdr, card, red_bar, grn_bar, rn, gn, rl, gl, d72)

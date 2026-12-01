@@ -158,7 +158,7 @@ class Sc06(EditorialScene):
         # 左藍卡：YES 選 PTC
         c_ptc = bento_card(5.6, 2.25, stroke=C_BLUE, fill=C_BLUE_BG, fill_op=0.88, pos=np.array([-3.0, -0.55, 0]), stroke_w=2.8)
         p_pill = pill_badge("YES・強合規", C_BLUE, 0.28, 0.038, C_WHITE, c_ptc.get_corner(UL) + np.array([1.45, -0.34, 0]))
-        p_title = B("選 PTC", 0.054, C_BLUE).move_to(c_ptc.get_left() + RIGHT * 1.35 + UP * 0.22)
+        p_title = B("選 PTC（程式化工具呼叫）", 0.044, C_BLUE).move_to(c_ptc.get_left() + RIGHT * 0.40 + UP * 0.22, aligned_edge=LEFT)
         p_sub = T("寫 Python 迴圈，只叫白名單工具\n✓ 保住權限稽核　✓ 照樣批次跑", 0.038, C_WHITE)\
             .move_to(c_ptc.get_center() + DOWN * 0.62)
         ptc_g = VGroup(c_ptc, p_pill, p_title, p_sub)
@@ -190,7 +190,7 @@ class Sc06(EditorialScene):
         self.at(A("g4", 0.08), w_bar.animate.set_fill(opacity=0.88).set_stroke(opacity=1.0), FadeIn(w_t, shift=UP * .12), run_time=.9, sfx="thud", gain=.4)
 
         # ---- 最後 3 句帶走 Bento 複習頁 ----
-        r_badge = chapter_badge("06・30 秒複習", C_GREEN, np.array([-4.7, 2.65, 0]))
+        r_badge = chapter_badge("06・重點複習", C_GREEN, np.array([-4.7, 2.65, 0]))
         r_hdr = hero_header("這篇論文，帶走 3 句話", C_GREEN, np.array([0, 1.98, 0]), frac=0.054)
         recap_cards = VGroup()
         r_specs = [
@@ -209,8 +209,10 @@ class Sc06(EditorialScene):
 
         for cg in recap_cards:
             cg[0].set_opacity(0.22)
-        self.at(A("g5", 0.0), FadeOut(badge, hdr, q_g, ptc_g, bash_g, w_g, run_time=.35),
-                FadeIn(r_badge, r_hdr, recap_cards[0][0], recap_cards[1][0], recap_cards[2][0], shift=DOWN * .15), run_time=.9, sfx="whoosh", gain=.35)
+        self.at(A("g5", 0.0), Succession(
+            FadeOut(badge, hdr, q_g, ptc_g, bash_g, w_g, run_time=.35),
+            FadeIn(r_badge, r_hdr, recap_cards[0][0], recap_cards[1][0], recap_cards[2][0], shift=DOWN * .15, run_time=.45),
+        ), run_time=.85, sfx="whoosh", gain=.35)
         self.at(A("g6", 0.05), recap_cards[0][0].animate.set_fill(opacity=0.92).set_stroke(opacity=1.0), FadeIn(recap_cards[0][1:], shift=RIGHT * .2), run_time=.8, sfx="ding", gain=.4)
         self.at(A("g7", 0.05), recap_cards[1][0].animate.set_fill(opacity=0.92).set_stroke(opacity=1.0), FadeIn(recap_cards[1][1:], shift=RIGHT * .2), run_time=.8, sfx="ding", gain=.4)
         self.at(A("g8", 0.05), recap_cards[2][0].animate.set_fill(opacity=0.92).set_stroke(opacity=1.0), FadeIn(recap_cards[2][1:], shift=RIGHT * .2), run_time=.8, sfx="ding", gain=.4)

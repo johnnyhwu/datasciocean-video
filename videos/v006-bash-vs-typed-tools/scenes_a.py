@@ -241,27 +241,34 @@ class Sc03(EditorialScene):
         dn_card = bento_card(11.6, 1.95, stroke=C_GREEN, fill=C_GREEN_BG, fill_op=0.82, pos=np.array([0, -1.42, 0]), stroke_w=2.8)
         br_d = gray_bricks(np.array([-4.05, -1.42, 0]), rows=4, cols=7)
         sieves = VGroup()
-        for i, fn in enumerate(["curl", "jq", "grep"]):
-            fb = RoundedRectangle(corner_radius=0.10, width=1.15, height=0.98)\
-                .set_fill(CARD_BG2, 1).set_stroke(C_GREEN, 2.6).move_to(np.array([-1.35 + i * 1.35, -1.62, 0]))
-            ft = Text(fn, font=MONO, font_size=24, weight=BOLD, color=C_GREEN).move_to(fb)
-            fg = VGroup(fb, ft)
+        sieve_sub = [("curl", "抓資料"), ("jq", "拆欄位"), ("grep", "篩關鍵字")]
+        for i, (fn, zh) in enumerate(sieve_sub):
+            fb = RoundedRectangle(corner_radius=0.10, width=1.28, height=1.06)\
+                .set_fill(CARD_BG2, 1).set_stroke(C_GREEN, 2.6).move_to(np.array([-1.60 + i * 1.56, -1.60, 0]))
+            ft = Text(fn, font=MONO, font_size=22, weight=BOLD, color=C_GREEN).move_to(fb.get_center() + UP * 0.20)
+            fz = T(zh, 0.038, C_SUB).move_to(fb.get_center() + DOWN * 0.24)
+            fg = VGroup(fb, ft, fz)
             fg.overlap_ok = True
             sieves.add(fg)
-        s_top = T("480 筆雜訊擋在門外", 0.038, C_GREEN).next_to(sieves, UP, buff=.14)
-        rm_ok = bento_card(3.2, 1.20, stroke=C_AMBER, fill=C_AMBER_BG, fill_op=0.92, pos=np.array([3.6, -1.42, 0]), stroke_w=3.0)
+        p_arr1 = Arrow(sieves[0].get_right() + RIGHT * .02, sieves[1].get_left() + LEFT * .02, color=C_GREEN, stroke_width=4, buff=0.02)
+        p_arr2 = Arrow(sieves[1].get_right() + RIGHT * .02, sieves[2].get_left() + LEFT * .02, color=C_GREEN, stroke_width=4, buff=0.02)
+        p_arr0 = Arrow(br_d.get_right() + RIGHT * .10, sieves[0].get_left() + LEFT * .06, color=C_GREEN, stroke_width=4, buff=0.02)
+        p_arrs = VGroup(p_arr0, p_arr1, p_arr2)
+        p_arrs.overlap_ok = True
+        s_top = T("480 筆雜訊擋在門外", 0.038, C_GREEN).next_to(sieves, UP, buff=.12)
+        rm_ok = bento_card(3.1, 1.18, stroke=C_AMBER, fill=C_AMBER_BG, fill_op=0.92, pos=np.array([3.85, -1.52, 0]), stroke_w=3.0)
         rm_ok_t = B("20 筆 bug 標題\n只進 400 token", 0.040, C_AMBER).move_to(rm_ok)
-        arr_d = Arrow(sieves.get_right() + RIGHT * .15, rm_ok.get_left() + LEFT * .15, color=C_AMBER, stroke_width=5)
-        dn_g = VGroup(dn_card, br_d, sieves, s_top, rm_ok, rm_ok_t, arr_d)
+        arr_d = Arrow(sieves[2].get_right() + RIGHT * .08, rm_ok.get_left() + LEFT * .08, color=C_AMBER, stroke_width=5, buff=0.02)
+        dn_g = VGroup(dn_card, br_d, sieves, p_arrs, s_top, rm_ok, rm_ok_t, arr_d)
         dn_g.overlap_ok = True
 
-        self.at(A("m7", 0.0), FadeOut(hdr1, t_grp, b_grp, run_time=.35), FadeIn(hdr2, up_card, dn_card, shift=DOWN * .15), run_time=.9)
+        self.at(A("m7", 0.0), Succession(FadeOut(hdr1, t_grp, b_grp, run_time=.35), FadeIn(hdr2, up_card, dn_card, shift=DOWN * .15, run_time=.45)), run_time=.85)
         self.at(A("m8", 0.05), FadeIn(br_u, br_ul), run_time=.7)
-        self.at(A("m8b", 0.08), FadeIn(br_d, rm_ok, rm_ok_t), run_time=.8, sfx="pop", gain=.35)
+        self.at(A("m8b", 0.08), FadeIn(br_d), run_time=.7, sfx="pop", gain=.35)
         self.at(A("m9", 0.05), GrowArrow(arr_u), FadeIn(rm_bad, rm_bad_t, scale=1.06), run_time=.8, sfx="thud", gain=.4)
         self.at(A("m9b", 0.08), FadeIn(arr_ut), Indicate(rm_bad_t, scale_factor=1.08), run_time=.8)
-        self.at(A("m10", 0.05), LaggedStart(*[FadeIn(sv, shift=UP * .2) for sv in sieves], lag_ratio=.22), run_time=.9, sfx="pop", gain=.4)
-        self.at(A("m10b", 0.05), FadeIn(s_top), GrowArrow(arr_d), Indicate(rm_ok, scale_factor=1.08), run_time=.9, sfx="chime", gain=.5)
+        self.at(A("m10", 0.05), LaggedStart(GrowArrow(p_arr0), FadeIn(sieves[0], shift=UP * .15), GrowArrow(p_arr1), FadeIn(sieves[1], shift=UP * .15), GrowArrow(p_arr2), FadeIn(sieves[2], shift=UP * .15), lag_ratio=.14), run_time=1.0, sfx="pop", gain=.4)
+        self.at(A("m10b", 0.05), FadeIn(s_top), GrowArrow(arr_d), FadeIn(rm_ok, rm_ok_t, scale=1.05), run_time=.9, sfx="chime", gain=.5)
 
         # ---- 機制 2B：無狀態每輪重讀 → 9 輪 19× 階梯 ----
         hdr3 = hero_header("無狀態＝每輪整份重讀，9 輪放大成 19 倍", C_AMBER, np.array([0, 1.98, 0]), frac=0.048)
@@ -283,12 +290,12 @@ class Sc03(EditorialScene):
             for i in range(9)
         ])
         grn_bars.overlap_ok = True
-        g_num = B("48,600", 0.052, C_GREEN).move_to(np.array([3.2, -0.92, 0]))
+        g_num = B("48,600", 0.052, C_GREEN).move_to(np.array([3.2, -0.88, 0]))
         g_sub = T("Bash（9 輪）", 0.038, C_GREEN).move_to(np.array([3.2, -2.18, 0]))
-        x19 = B("19×", 0.088, C_AMBER).move_to(np.array([3.2, 0.05, 0]))
-        cache_p = pill_badge("快取只降單價・不減 Token 數", C_AMBER, 0.22, 0.038, C_AMBER, np.array([3.1, 0.85, 0]))
+        x19 = B("19×", 0.084, C_AMBER).move_to(np.array([3.2, -0.02, 0]))
+        cache_p = pill_badge("快取只降單價・不減 Token 數", C_AMBER, 0.22, 0.038, C_AMBER, np.array([3.1, 0.82, 0]))
 
-        self.at(A("m11", 0.0), FadeOut(hdr2, up_g, dn_g, run_time=.35), FadeIn(hdr3, st_card), run_time=.9)
+        self.at(A("m11", 0.0), Succession(FadeOut(hdr2, up_g, dn_g, run_time=.35), FadeIn(hdr3, st_card, run_time=.45)), run_time=.85)
         self.at(A("m12", 0.05), FadeIn(cond_t, r_sub, g_sub), run_time=.7)
         self.at(A("m12b", 0.05), LaggedStart(*[GrowFromEdge(b, DOWN) for b in red_bars], lag_ratio=.08), Write(r_num), run_time=1.2, sfx="thud", gain=.4)
         self.at(A("m13", 0.05), LaggedStart(*[GrowFromEdge(b, DOWN) for b in grn_bars], lag_ratio=.08), Write(g_num), Write(x19), run_time=1.1, sfx="ding", gain=.45)
