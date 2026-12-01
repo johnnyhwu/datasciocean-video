@@ -39,7 +39,7 @@
 |---|---|
 | `videos/v006-bash-vs-typed-tools/design.md` | 第 8 節：Dark Terminal Editorial × Bento 設計決策、6 章結構與踩坑紀錄 |
 | `videos/v006-bash-vs-typed-tools/world.py` | 預設可直接複用的 Bento 元件庫（`dark_canvas`、`bento_card`、`chapter_badge`、`hero_header`、`pill_badge`、`terminal_window`、`num_badge`、`prog_bar`） |
-| `videos/v006-bash-vs-typed-tools/scenes_a.py`、`scenes_b.py` | 獨立章節舞臺的節奏、漸進點亮、留白與收尾寫法 |
+| `videos/v006-bash-vs-typed-tools/scenes_a.py`、`scenes_b.py` | 獨立章節舞臺的節奏、漸進點亮、留白與收尾寫法（**註**：`v006/board.py` 仍為舊版 v1 大圖分鏡，新片 Bento 分鏡請改參考 `v006/scenes_a.py` 或 `v007/board.py`） |
 | `videos/v006-bash-vs-typed-tools/thumb.py` | 極簡高對比三張候選縮圖（各押不同槓桿） |
 | `videos/v001-rrf-rank-fusion/`（`plan.md`、`review/`、`upload.md`） | 規劃書、關卡審查包、上傳清單格式，以及舊版「一張大圖＋鏡頭平移」參考 |
 
@@ -113,7 +113,9 @@
     2. **成片審**：最多 2 輪，`must` 全部修掉才交。
   - **不放水**：子代理只拿素材包、不拿主代理的解釋；每一輪都換新的子代理；分數和沒修的項目照實寫給使用者。
   - **為什麼**：v003 沒做這一步，使用者看到第 40 秒就得叫 Agent「自己再重新檢查一遍」。v004 只做了成片審，結構問題到那時已經改不動。
-- **派子代理的方式**：`.agents/agents/` 放了三個專用角色（`fact-checker.md`、`visual-checker.md`、`ux-reviewer.md`）。需要派任時，先讀對應檔案，用 `define_subagent` 註冊（依檔案開頭的權限設定 `EnableWriteTools`），再用 `invoke_subagent` 呼叫。
+- **派子代理的方式（雙平台對照）**：`.agents/agents/` 放了三個專用角色（`fact-checker.md`、`visual-checker.md`、`ux-reviewer.md`），兩套平台都必須「獨立開新子代理、只給素材與規格、不洩漏主代理辯解」：
+  - **Antigravity**：先讀取 `.agents/agents/<角色>.md`，用 `define_subagent` 註冊（依檔案開頭權限設定 `EnableWriteTools`），再用 `invoke_subagent` 呼叫。
+  - **Claude Code**：先用 `Read` 讀取 `.agents/agents/<角色>.md` 角色規格檔，再使用 `Agent` 工具派任獨立子代理（把規格檔內容與素材路徑交給子代理執行，不夾帶主代理的設計意圖）。
 - **回饋是感受時，先找原因再改**：「粗糙」「吵」「沒活力」「好醜」這類回饋，先對照範例、量測、逐格看，找出具體原因，再改，並把原因告訴使用者。只調一個參數就重交，通常會再被退。
 - **交東西時說清楚**：這一版改了什麼、和上一版差在哪、哪些沒有經過人眼或人耳確認、要使用者特別看哪個時間點；成片附上開啟指令。
 - **問人時用白話說四件事**：這是什麼、選了會怎樣、代價是什麼、我的建議。

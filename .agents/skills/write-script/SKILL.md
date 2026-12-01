@@ -145,9 +145,9 @@ uv run python lib/checks/fonts.py <id>             # 缺字與簡體字
 到這裡句子還能免費改。旁白合成之後，改一句就要重新合成、重新查核、重渲。結構問題在這裡抓。
 
 1. **寫 `videos/<id>/world.py`**：定義整支片的視覺元件與色彩系統（預設直接複用 v006 Dark Terminal Bento 的 `dark_canvas`、`bento_card`、`chapter_badge`、`hero_header`、`terminal_window` 等元件；若選用一張大圖模式則寫入大圖零件與每場 builder）。動畫會用同一份，不是丟掉的草稿。
-2. **寫 `videos/<id>/board.py`**，繼承 `kit.Board`（用法見 `lib/kit.py` 的 `Board` 說明）。
+2. **寫 `videos/<id>/board.py`**，繼承 `kit.Board`（用法見 `lib/kit.py` 的 `Board` 說明）。**注意**：`v006` 的 `board.py` 仍為舊版 v1 大圖版，新片寫 Bento 獨立章節分鏡請改參考 `v006/scenes_a.py` 或 `v007/board.py`。
    - 每句至少一拍，有事件的句子拍事件發生後的樣子；
-   - 鏡頭用之後動畫真的會用的位置和寬度（Bento 獨立章節舞臺預設 `UP * 0.35, 14.0`）；
+   - 鏡頭用之後動畫真的會用的位置和寬度（Bento 獨立章節舞臺預設 **`UP * 0.95, 14.0`**，避免 `kit.view()` 減去 `MIDY` 後讓上緣出界）；
    - `note` 抄這句的 `visual`。
 3. 渲染並拼圖：
    ```bash

@@ -9,7 +9,7 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 
 - `videos/v006-bash-vs-typed-tools/design.md`（第 8 節）：Dark Terminal Bento 設計決策、6 章架構與實務避坑；
 - `videos/v006-bash-vs-typed-tools/world.py`：預設可直接複用的 Bento 元件庫（`dark_canvas`、`bento_card`、`chapter_badge`、`hero_header`、`pill_badge`、`terminal_window`、`num_badge`、`prog_bar`）；
-- `videos/v006-bash-vs-typed-tools/scenes_a.py`、`scenes_b.py`：獨立章節舞臺、`EditorialScene` 基底類別、低調骨架→漸進點亮、留白消化與片尾寫法；
+- `videos/v006-bash-vs-typed-tools/scenes_a.py`、`scenes_b.py`：獨立章節舞臺、`EditorialScene` 基底類別、低調骨架→漸進點亮、留白消化與片尾寫法（**注意**：`v006` 的 `board.py` 仍為舊版 v1 大圖分鏡，寫新片 Bento 分鏡時請改參考 `v006/scenes_a.py` 或 `v007/board.py`）；
 - `lib/kit.py` 的 `Timed` 類別：`at()`、`cam()`、`finish()`、版面檢查。
 
 若本集選用舊版「一張大圖＋鏡頭平移」模式（例如單一連續管線），則對照 `videos/v005-llm-verifier/` 與 `videos/v001-rrf-rank-fusion/`。
@@ -23,13 +23,14 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 ## 工具
 
 - **ManimCE 0.22.1**（Cairo），透過 `lib/kit.py`。環境見 `docs/setup.md`（從零建立用 `scripts/setup.sh`）。
-- 畫靜態圖（草圖、縮圖）不設 `YTV_VIDEO`：`PYTHONPATH=lib uv run python -m manim -qh -s <檔案> <場景>`。
+- 畫靜態圖（草圖、縮圖）不設 `YTV_VIDEO`：`DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib" PYTHONPATH=lib uv run python -m manim -qh -s <檔案> <場景>`（若 repo 搬過家或在 git worktree 遇到 pycairo 舊 rpath 找不到 `libcairo`，`DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib"` 或指向主 repo 的 `.sysdeps/lib` 可直接解決）。
 - 不混用 ManimGL 的 API。不複製或改作 3b1b/videos 的程式碼。
 - 工具已經定案。想換工具先問使用者。
 
 ## 結構：Dark Terminal Editorial × Bento 獨立章節舞臺（預設）
 
-- **每章獨立潔淨舞臺（v006 標竿）**：5～7 章，每章以 `C0 = ORIGIN`（`cam_set(UP * 0.35, 14.0)`）自成一張高對比深炭黑細網格底（`#090D16`）＋柔和氛圍光暈的 Bento 舞臺，絕不露鄰站殘線。
+- **每章獨立潔淨舞臺（v006 標竿）**：5～7 章，每章以 `C0 = ORIGIN` 自成一張高對比深炭黑細網格底（`#090D16`）＋柔和氛圍光暈的 Bento 舞臺，絕不露鄰站殘線。
+  - **鏡頭偏移（v007 實測修正）**：呼叫 `self.cam_set(UP * 0.95, 14.0)`（**不要用 `UP * 0.35`**）。因為 `lib/kit.py` 的 `view(p)` 會自動減去 `MIDY` 以騰出下方字幕區，若只設 `UP * 0.35` 會導致 Bento 頂部徽章與主標題超出畫面上緣；`UP * 0.95` 可讓頂部與字幕區都穩穩落在安全框內。
   - 頂部安全區放左上 `chapter_badge`（如 `01・受控實驗成績單`）＋高對比粗體 `hero_header`，主視覺區用圓角玻璃 `bento_card`（`#111827`）承載對比卡片、終端機視窗與實體機制道具。
   - **一進場先給低調骨架（opacity 0.20～0.25），講到該區塊才點亮**，保持視覺焦點集中。
   - 背景一律 `bg: "flat"`（搭配 `dark_canvas()` 的 `nocheck = True` 與 `set_z_index(-10)`）。

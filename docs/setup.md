@@ -20,7 +20,11 @@ ManimCE 需要 pycairo，而 pycairo 在 macOS 沒有 wheel，要對 cairo 編�
 ```
 
 - 全部在專案資料夾內：`tools/`、`.mamba/`、`.sysdeps/`、`.venv/`、`.uv-cache/`（都在 `.gitignore`）。刪掉就乾淨。
-- pycairo 編譯時寫入指向 `.sysdeps/lib` 的 rpath，執行時不需要任何環境變數。
+- pycairo 編譯時寫入指向 `.sysdeps/lib` 的 rpath，平常執行不需要環境變數；但如果 repo 搬過位置、或是在新的 git worktree 內共用主 repo 的 `.sysdeps/lib` 而出現 `Library not loaded: .../libcairo.2.dylib` 錯誤，執行 manim 時請加上：
+  ```bash
+  DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib" uv run python -m manim ...
+  ```
+  （若是在獨立 worktree，可指向主 repo 的 `.sysdeps/lib` 路徑）。
 - manim 已列在預設依賴群組（`default-groups = ["render"]`），平常 `uv sync`、`uv run` 就有 manim。
   如果 uv 快取被清掉、要重新編譯 pycairo，請跑 `scripts/setup.sh`，不要直接 `uv sync`（缺少編譯環境變數會失敗）。
 - 沒有 LaTeX：公式用 Text 排（PoC 也是這樣做）。需要 MathTex 時再評估（例如 Typst，manim 0.21 起內建）。
