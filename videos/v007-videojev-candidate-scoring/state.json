@@ -1,6 +1,6 @@
 {
  "video": "v007-videojev-candidate-scoring",
- "status": "旁白",
+ "status": "成片",
  "cards": [
   "videojev-candidate-scoring",
   "softmax-vs-sigmoid-bias-shift",
@@ -43,7 +43,22 @@
    "status": "旁白",
    "at": "2026-12-01T22:53+08:00",
    "note": "查核 4 輪通過、分鏡審 2 輪 must 全修；暫停待使用者確認 Gemini TTS 費用（約 US$0.15 一次、含重錄約 US$0.33）"
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-03T16:15+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-03T16:22+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-12-03T16:24+08:00",
+   "note": ""
   }
  ],
- "finished_at": ""
+ "finished_at": "2026-12-03T16:24+08:00"
 }

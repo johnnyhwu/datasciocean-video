@@ -302,8 +302,8 @@ def seesaw(pos, w=3.4, lbl_l="", lbl_r="", col_l=C_BLUE, col_r=C_PURPLE, tilt=0.
 
 def track_bar(label, ratio, color, pos, w=8.0, h=0.36, val=None, label_w=2.2):
     p = np.array(pos, dtype=float)
-    t = B(label, 0.038, color).move_to(p + LEFT * (w / 2 + label_w / 2))
     lane = RoundedRectangle(corner_radius=h / 2, width=w, height=h).set_fill("#1E293B", 1).set_stroke(width=0).move_to(p)
+    t = B(label, 0.038, color).next_to(lane, LEFT, buff=0.3)  # 靠右貼齊長條：v007 成片回看，標籤壓到長條起點
     fw = max(h, w * ratio)
     bar = RoundedRectangle(corner_radius=h / 2, width=fw, height=h).set_fill(color, 0.9).set_stroke(width=0)\
         .move_to(np.array([lane.get_left()[0] + fw / 2, p[1], 0]))

@@ -881,12 +881,11 @@
    "tag": "card_claim",
    "refs": [
     "videojev-speedup-vs-thinking#c1",
-    "videojev-speedup-vs-thinking#c6",
-    "videojev-speedup-vs-thinking#c3"
+    "videojev-speedup-vs-thinking#c6"
    ],
-   "quote": "（129 倍與 100 倍）；VideoJev 分 4B 密集模型與 35B-A3B 混合專家（MoE）模型兩種規模",
+   "quote": "（Thinking 對 VideoJev 選擇題）129 倍；4B 是 VideoJev 1.123 秒、Thinking 144.929 秒",
    "verdict": "pass",
-   "note": "第 5 輪：「大一號的 35B 模型」是 35B-A3B 的簡稱，畫面標全名，可接受；129 卡上原文就有，calc 只作驗算",
+   "note": "成片審第 1 輪改寫：拿掉旁白裡的 35B 數字（只是補充），保留 129 倍；「聽起來非常驚人」是口語反應不是事實",
    "calc": {
     "expr": "144.929/1.123",
     "result": "129"
@@ -1027,7 +1026,7 @@
    ],
    "quote": "每來一題就從快取分支出去單獨算；用在題目陸續冒出的 agent，該看的是 Cached 而非 Joint 的數字",
    "verdict": "pass",
-   "note": "",
+   "note": "成片審第 1 輪改寫：「該看 Cached，不是頭條那組 Joint」＝卡上「該看的是 Cached 而非 Joint 的數字」",
    "id": "t19"
   },
   "t20": {
@@ -2091,6 +2090,70 @@
    ],
    "verdict": "pass",
    "note": "0.5 為舉例分界，i16 旁白有「比方說」"
+  },
+  "生成太貴": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "VideoJev 1.12 秒": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c6"
+   ],
+   "verdict": "pass",
+   "note": "1.123 秒四捨五入到小數兩位，與全片 1.12 一致"
+  },
+  "4B：1.2×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c1"
+   ],
+   "verdict": "pass",
+   "note": "4B 的 1.2 倍"
+  },
+  "2.8～3.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-speedup-vs-thinking#c7"
+   ],
+   "verdict": "pass",
+   "note": "4B 2.8 倍、35B-A3B 3.1 倍，旁白唸「2.8 到 3.1 倍」"
+  },
+  "標籤寫死": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "重算影片": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "同一種語言": {
+   "tag": "card_claim",
+   "refs": [
+    "videojev-candidate-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "VideoJev-4B 對照實驗": {
+   "tag": "card_claim",
+   "refs": [
+    "soft-iou-surrogate-interval-loss#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
   }
  },
  "warmup_map": [

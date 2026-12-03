@@ -9,7 +9,7 @@
 - 聲音設定在 config/voice.json：{"narrator": {"voice": "voice_…或預設聲音名", "model": "gemini-3.8-flash-tts"}, ...}
 - 快取：檔名 = sha256(唸法稿, 聲音, 模型, 語氣)。內容沒變就不重做（規格 §7.3）。
 - 產出：out/<id>/audio/<句 id>.wav（24 kHz 單聲道，已修剪頭尾靜音）與 out/<id>/audio/report.json（每句時長）。
-- 錯誤：短暫錯誤拉長間隔重試；同一句失敗 3 次就停下回報；碰到每日上限（429 且訊息含 per day / daily）
+- 錯誤：每分鐘上限照 API 給的秒數等待（不算失敗）；短暫錯誤拉長間隔重試；同一句失敗 3 次就停下回報；碰到每日上限（429 且訊息含 per day / daily）
   就存檔停止，下次從同一句接續（規格 §4.3）。
 - 花費：每合成一句（含重骰）在 videos/<id>/gemini-usage.jsonl 記一行；`uv run python lib/gemini.py cost <id>` 看總額。
 - 金鑰：環境變數 GEMINI_API_KEY（可放 .env，程式自動讀；不印出、不寫進任何檔案）。
@@ -21,6 +21,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import sys
 import time
 import wave
@@ -137,15 +138,25 @@ class DailyLimit(Exception):
 
 def synth_retry(client, text, voice, model, style, tries=3, provider="gemini"):
     delay = 5
-    for k in range(tries):
+    k, waits = 0, 0
+    while True:
         try:
             return synth_once(client, text, voice, model, style, provider)
         except Exception as e:  # noqa: BLE001
             msg = str(e)
             if "429" in msg and ("day" in msg.lower() or "daily" in msg.lower()):
                 raise DailyLimit(msg[:200])
+            # 每分鐘請求上限（Tier 1：10 RPM）不是這句的錯：照 API 給的秒數等完再試，不算進失敗次數（v007 實測）
+            if "429" in msg and "per minute" in msg.lower() and waits < 40:
+                m = re.search(r"retry in (\d+(?:\.\d+)?)s", msg)
+                sec = float(m.group(1)) + 2 if m else 30
+                waits += 1
+                print(f"    每分鐘上限，等 {sec:.0f} 秒再試", flush=True)
+                time.sleep(sec)
+                continue
             print(f"    第 {k + 1} 次失敗：{msg[:160]}", flush=True)
-            if k + 1 == tries:
+            k += 1
+            if k == tries:
                 raise
             time.sleep(delay)
             delay *= 3

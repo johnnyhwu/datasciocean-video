@@ -70,16 +70,16 @@ def sc01(k):
         out.append(right)
         if k >= 5:
             rows = VGroup()
-            for i, (L, r) in enumerate(zip("ABC", (0.85, 0.42, 0.3))):
+            for i, (L, r) in enumerate(zip("ABC", (0.42, 0.85, 0.3))):
                 y = 0.40 - 0.46 * i
                 chip = opt_chip(L, C_PURPLE, np.array([1.3, y, 0]), 0.18, 0.46, 0.38)
-                bar = prog_bar(3.9, 0.2, r, C_GREEN if i == 0 else C_DIM, pos=np.array([3.75, y, 0]))
+                bar = prog_bar(3.9, 0.2, r, C_GREEN if i == 1 else C_DIM, pos=np.array([3.75, y, 0]))
                 rows.add(chip, bar)
             rows.overlap_ok = True
             out.append(rows)
             out.append(B("1.12 秒／題", 0.056, C_GREEN).move_to(np.array([2.4, -1.02, 0])))
             out.append(T("每題平均前向時間", 0.038, C_SUB).move_to(np.array([2.4, -1.62, 0])))
-            out.append(pill_badge("一個字都沒寫", C_GREEN, 0.18, 0.038, C_GREEN, np.array([5.05, -1.02, 0])))
+            out.append(pill_badge("一個字都沒寫", C_GREEN, 0.18, 0.038, C_GREEN, np.array([4.85, -1.02, 0])))
     if k >= 7:
         out.append(plumb_at(np.array([5.95, 2.4, 0]), 0.30, curled=True, mood="think"))
     return out
@@ -143,7 +143,7 @@ def sc02(k):
             if k == 7:
                 out.append(T("一個 token、一個 token……", 0.040, C_SUB).move_to(np.array([0, -0.55, 0])))
         else:
-            tabs = [("01 生成太貴", 9), ("02 標籤寫死", 10), ("03 重算影片", 12)]
+            tabs = [("生成太貴", 9), ("標籤寫死", 10), ("重算影片", 12)]
             cur = {9: 0, 10: 1, 11: 1, 12: 2, 13: 2}.get(k, -1)
             for i, (ttl, k0) in enumerate(tabs):
                 on = (i == cur)
@@ -253,9 +253,9 @@ def sc03(k):
     out.append(compass_head(p, 1.75, mood))
     out.append(B("decide（標準方向）", 0.040, C_AMBER).move_to(p + UP * 2.2 + LEFT * 2.0))
     if sid == "s9":
-        for sx, lbl, col in ((-4.55, "候選投影", C_GREEN), (4.55, "decide 投影", C_AMBER)):
+        for sx, lbl, col in ((-4.55, "候選翻譯", C_GREEN), (4.55, "decide 翻譯", C_AMBER)):
             gate = bento_card(2.7, 1.6, col, CARD_BG, 0.95, np.array([sx, 0.45, 0]))
-            g = VGroup(gate, B(lbl, 0.040, col).move_to(np.array([sx, 0.75, 0])), T("→ 512 維", 0.040, C_WHITE).move_to(np.array([sx, 0.2, 0])))
+            g = VGroup(gate, B(lbl, 0.040, col).move_to(np.array([sx, 0.75, 0])), T("→ 同一種語言", 0.040, C_WHITE).move_to(np.array([sx, 0.2, 0])))
             g.overlap_ok = True
             out.append(g)
     if sid == "s10":
@@ -442,7 +442,7 @@ def sc04(k):
 
 
 # ============================ sc05 從格子到一整段 ============================
-SC = [-2.6, -2.2, -1.5, -1.9, -0.5, 0.4, 0.9, 0.3, -0.6, -2.0, -0.9, -2.4]
+SC = [-2.6, -2.2, -1.5, -1.9, -0.5, 0.4, 0.9, 0.3, -1.75, -2.0, -0.9, -2.4]  # 第 8 格壓到門檻下：框內＝唯一連續過門檻的一段（成片審 must）
 
 
 def sc05(k):
@@ -480,8 +480,12 @@ def sc05(k):
                 ruler.overlap_ok = True
                 out.append(ruler)
         if k >= 4:
-            ds = VGroup(*[Square(0.3).set_fill(C_RED, 0.3).set_stroke(C_RED, 1.5).move_to(np.array([cell_x(strip, i), -0.45, 0]))
-                          for i in range(12)])
+            # 扣分方塊依每格錯多少變大小（成片審：一樣大看不出扣分有多有少）
+            def _err(i):
+                p = 1 / (1 + np.exp(-2.0 * (SC[i] + 1.1)))
+                return abs((1.0 if 4 <= i <= 7 else 0.0) - p)
+            ds = VGroup(*[Square(0.12 + 0.42 * _err(i)).set_fill(C_RED, 0.45).set_stroke(C_RED, 1.5)
+                          .move_to(np.array([cell_x(strip, i), -0.45, 0])) for i in range(12)])
             ds.overlap_ok = True
             out.append(ds if k == 4 else dim(ds, 0.3))
         if k >= 5:
@@ -561,6 +565,19 @@ def sc05(k):
             out.append(g if on else dim(g, 0.35))
         flows = VGroup()
         bs = film_strip(8, 0.58, 0.4, np.array([-2.9, 0.2, 0]))
+        # B 的格子分事件內（綠框）／事件外（紅框），對應旁白「事件內整格、事件外多抓的機率」（成片審）
+        marks = VGroup()
+        for c in range(1, 7):
+            inside = 2 <= c <= 5
+            if not inside and k < 18:
+                continue
+            marks.add(Rectangle(width=0.5, height=0.48).set_stroke(C_GREEN if inside else C_RED, 2.5).set_fill(opacity=0)
+                      .move_to(np.array([cell_x(bs, c), 0.2, 0])))
+        marks.add(T("事件內", 0.038, C_GREEN).move_to(np.array([(cell_x(bs, 2) + cell_x(bs, 5)) / 2, -0.4, 0])))
+        if k >= 18:
+            marks.add(T("事件外", 0.038, C_RED).move_to(np.array([cell_x(bs, 6) + 0.25, -0.4, 0])))
+        marks.overlap_ok = True
+        out.append(marks)
         for c in (2, 3, 4, 5):
             flows.add(ArcBetweenPoints(np.array([cell_x(bs, c), 0.45, 0]), np.array([1.75 + 0.15 * (c - 2), 1.75, 0]), angle=-PI / 7)
                       .set_stroke(C_GREEN, 3, 0.75))
@@ -579,13 +596,27 @@ def sc05(k):
     if k >= 20:
         blocks = VGroup(*[pill_badge(t, c, 0.18, 0.046, C_WHITE) for t, c in
                           (("BCE", C_RED), ("+", C_SUB), ("2 ×", C_WHITE), ("Soft IoU", C_GREEN))]).arrange(RIGHT, buff=0.3)
-        blocks.move_to(np.array([-2.6 if k >= 22 else 0, 2.3, 0]))
+        if k < 22:  # i20～i21 只有公式：放大，兩項底下各放一個小圖示說明各自在管什麼（v007 成片回看：原本縮在畫面下緣、上方全空）
+            blocks.scale(1.35).move_to(np.array([0, 1.2, 0]))
+        else:
+            blocks.move_to(np.array([-2.6, 2.3, 0]))
         blocks.overlap_ok = True
         out.append(blocks)
+        if k < 22:
+            bx, sx = blocks[0].get_center()[0], blocks[3].get_center()[0]
+            cells = VGroup(*[Square(0.28).set_stroke(C_RED, 2).set_fill(C_RED, 0.25 if j % 2 else 0.6) for j in range(6)]).arrange(RIGHT, buff=0.08)
+            cells.move_to(np.array([bx, 0.05, 0]))
+            ans = RoundedRectangle(corner_radius=0.1, width=2.0, height=0.3).set_fill(C_SUB, 0.35).set_stroke(width=0).move_to(np.array([sx, 0.22, 0]))
+            pred = RoundedRectangle(corner_radius=0.1, width=1.7, height=0.3).set_fill(C_GREEN, 0.55).set_stroke(width=0).move_to(np.array([sx + 0.3, -0.12, 0]))
+            ic = VGroup(cells, ans, pred)
+            ic.overlap_ok = True
+            out.append(ic)
+            out.append(T("逐格扣分", 0.038, C_RED).move_to(np.array([bx, -0.6, 0])))
+            out.append(T("整段對齊", 0.038, C_GREEN).move_to(np.array([sx, -0.6, 0])))
         if k >= 21:
-            out.append(T("權重 2：論文未交代", 0.038, C_SUB).move_to(np.array([-2.6 if k >= 22 else 0, 1.55, 0])))
+            out.append(T("權重 2：論文未交代", 0.038, C_SUB).move_to(np.array([-2.6, 1.55, 0]) if k >= 22 else np.array([0, -1.4, 0])))
         if k >= 22:
-            out.append(T("VideoJev-4B 消融", 0.038, C_SUB).move_to(np.array([3.3, 2.9, 0])))
+            out.append(T("VideoJev-4B 對照實驗", 0.038, C_SUB).move_to(np.array([3.3, 2.9, 0])))
             out.append(T("3 個時間定位測驗平均 mIoU", 0.038, C_SUB).move_to(np.array([3.3, 2.25, 0])))
             axis_y = -1.75
             vals = [("只用 BCE", 60.7, C_RED, k >= 23), ("加上 Soft IoU", 65.3, C_GREEN, k >= 24)]
@@ -599,7 +630,7 @@ def sc05(k):
                     out.append(B(f"{v}", 0.044, C_WHITE).move_to(np.array([x, axis_y + h / 2, 0])))
             out.append(Line(np.array([1.3, axis_y, 0]), np.array([5.3, axis_y, 0])).set_stroke(C_SUB, 2))
             if k >= 24:
-                out.append(pill_badge("+4.6", C_AMBER, 0.2, 0.050, C_AMBER, np.array([-2.6, -0.6, 0])))
+                out.append(pill_badge("+4.6", C_AMBER, 0.2, 0.050, C_AMBER, np.array([0.5, -0.4, 0])))
     return out
 
 
@@ -613,7 +644,7 @@ def sc06(k):
     if k <= 10:
         claim = pill_badge("論文主打：快 100 倍以上", C_WHITE, 0.10, 0.040, C_WHITE, np.array([3.2, 3.35, 0]))
         out.append(claim)
-        if k >= 8:
+        if k == 8:  # 切到時間定位（沒有 Thinking）就收掉
             out.append(pill_badge("只對 Thinking 成立", C_AMBER, 0.22, 0.040, C_AMBER, np.array([3.2, 2.7, 0])))
         tg = k >= 9
         lanes = [("Thinking：先推理", C_RED), ("Instruct：直接答", C_BLUE), ("VideoJev", C_GREEN)]
@@ -636,7 +667,7 @@ def sc06(k):
             out.append(tb if lane_on else dim(tb, 0.3))
         if tg:
             out.append(B("時間定位", 0.042, C_BLUE).move_to(np.array([-4.6, 2.55, 0])))
-            out.append(pill_badge("2.8×（35B-A3B：3.1×）", C_BLUE, 0.15, 0.040, C_WHITE, np.array([1.3, -0.2, 0])))
+            out.append(pill_badge("2.8～3.1×", C_BLUE, 0.15, 0.040, C_WHITE, np.array([1.3, -0.2, 0])))
             if k == 10:
                 toks = VGroup(*[seq_token(t, C_BLUE, size=16) for t in ("0", ":", "1", "1")]).arrange(RIGHT, buff=0.08)\
                     .move_to(np.array([-1.5, -1.1, 0]))
@@ -650,21 +681,21 @@ def sc06(k):
                             for j in range(4)]).arrange(DOWN, buff=0.06).move_to(np.array([4.6, 1.75, 0]))
             out.append(tail)
         if k >= 5:
-            out.append(dim(pill_badge("129×（35B-A3B：100×）", C_RED, 0.15, 0.040, C_WHITE, np.array([-2.9, 2.45, 0])), 0.3 if k >= 7 else 1.0))
+            out.append(dim(pill_badge("129×", C_RED, 0.15, 0.040, C_WHITE, np.array([-2.9, 2.45, 0])), 0.3 if k >= 7 else 1.0))
         if k >= 7:
-            out.append(pill_badge("1.2×（35B-A3B：1.6×）", C_BLUE, 0.22, 0.050, C_WHITE, np.array([3.4, 0.55, 0])))
+            out.append(pill_badge("4B：1.2×", C_BLUE, 0.22, 0.050, C_WHITE, np.array([-0.7, 2.45, 0])))
         if k >= 6:
             panel = bento_card(9.6, 1.4, C_BLUE, CARD_BG, 0.95, np.array([0.9, -1.4, 0]))
             out.append(panel)
             out.append(T("放大 0～1.5 秒", 0.038, C_SUB).move_to(np.array([4.5, -1.4, 0])))
-            for j, (v, col, s) in enumerate(((1.355, C_BLUE, "Instruct 1.355 秒"), (1.123, C_GREEN, "VideoJev 1.123 秒"))):
+            for j, (v, col, s) in enumerate(((1.355, C_BLUE, "Instruct 1.355 秒"), (1.123, C_GREEN, "VideoJev 1.12 秒"))):
                 y = -1.13 - 0.54 * j
                 w = v / 1.5 * 3.6
                 out.append(Rectangle(width=w, height=0.22).set_fill(col, 0.9).set_stroke(width=0).move_to(np.array([-0.55 + w / 2, y, 0])))
                 out.append(T(s, 0.038, col).move_to(np.array([-2.35, y, 0])))
         return out
     if k <= 14:
-        out.append(T("同骨幹對照（4B）", 0.040, C_SUB).move_to(np.array([-4.3, 2.6, 0])))
+        out.append(T("同一顆底層模型（4B）", 0.040, C_SUB).move_to(np.array([-4.3, 2.6, 0])))
         x0, x1, lo, hi = -3.2, 5.6, 55, 80
 
         def X(v):
@@ -744,8 +775,8 @@ def sc06(k):
         out.append(T("題目・選項・事件", 0.038, C_SUB).move_to(np.array([RX - 1.3, 0.0, 0])))
         out.append(T("事先給好", 0.038, C_SUB).move_to(np.array([RX + 1.35, 1.0, 0])))
     if k >= 20:
-        out.append(pill_badge("agent 工作流", C_WHITE, 0.08, 0.040, C_WHITE, np.array([RX, -0.85, 0])))
-        out.append(big_stamp("Future Work：未驗證", C_RED, np.array([RX, -1.5, 0]), -3, 0.038))
+        out.append(pill_badge("agent 工作流", C_WHITE, 0.08, 0.040, C_WHITE, np.array([RX, -0.7, 0])))
+        out.append(big_stamp("Future Work：未驗證", C_RED, np.array([RX, -1.3, 0]), -3, 0.038))
     return out
 
 
@@ -775,6 +806,7 @@ def sc07(k):
         out.append(g)
     if k >= 5:
         out.append(plumb_at(np.array([6.05, -1.45, 0]), 0.24, mood="happy"))
+        out.append(T("完整文章／在說明欄", 0.038, C_SUB).move_to(np.array([3.9, -1.45, 0])))  # blog 固定句：比回顧小一級、低一點
     return out
 
 
