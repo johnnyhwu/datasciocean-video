@@ -3,7 +3,7 @@
 這個 repo 把 DataSci Ocean 的**觀念卡**（`concept-wiki/`，唯讀 submodule）做成 **3Blue1Brown 風格的繁體中文 YouTube 講解影片**：橫式 16:9、3～15 分鐘、目標每週 1 支。
 
 - **Agent 負責**：選題到成片的所有製作、上傳成私人、發布後追蹤成效。
-- **使用者負責**：四個人審關卡，以及說「定版」（之後由 Agent 排程在上一支影片的 3 天後 09:00 自動公開）。
+- **使用者負責**：四個人審關卡，以及說「定版」（之後由 Agent 排程在上一支影片的 5 天後 09:00 自動公開，自 v008 起）。
 
 **頻道一句話**：用 3～15 分鐘的動畫，把一篇 AI 論文的核心機制講清楚，講給知道 LLM、但不讀論文的人（聰明的外行）。
 
@@ -79,7 +79,7 @@
 | 授權 | 只用允許營利的工具、字型（OFL）、音樂、音效。音樂只用 `assets/music-library.yaml` 記錄的曲子，不自己找、不用 AI 生成；音效要 CC0 或允許營利，記在 `assets/sfx-library.yaml`。不複製 3b1b/videos 的程式碼與素材 |
 | 不進 git | API 金鑰、OAuth 憑證（`secrets/`）、音檔、影片、音樂檔、音效檔、使用者的聲音錄音。**不讀出、不印出 `.env` 和 `secrets/` 的內容**，連遮罩過的也不行；只用程式確認有沒有值 |
 | 人審關卡 | 四個關卡都要使用者核准，用 `state.py approve` 記錄後才能往下走 |
-| 發布與跨平台交接 | **本 repo 只管 YouTube（長片＋衍生 Short），不跨 repo 改部落格，也不碰 IG / Threads API。** Agent 可用 `lib/upload.py`（長片）與 `lib/short_upload.py`（Short）上傳成**私人**並填好欄位。**長片結案條件（使用者 2026-12-04）**：當影片 PR review 完成（使用者確認沒問題／合併 PR）之後，**務必接著完成 `upload.json`、上傳成私人（`--go`）並設定好排程發布時間（`--schedule --go`，長片：上一支後 3 天 09:00；Short：主片公開後 +1 天 09:00），且將上架紀錄（`upload.json`、`upload-result.json`、`state.json`、`publish-receipt.json`）推回 repo，長片任務才算真正結束**。長片與 Short 定版後，只須在本 repo 產出標準交接檔 `videos/<id>/publish-receipt.json`（含長片 `title`、`url`、`duration`、來源 `blog_url`）與 `videos/<id>/short/handoff.json`，**部落格 front matter 回補與 IG Reels / Threads 發布統一交由根目錄主控代理（`distribute` skill）處理** |
+| 發布與跨平台交接 | **本 repo 只管 YouTube（長片＋衍生 Short），不跨 repo 改部落格，也不碰 IG / Threads API。** Agent 可用 `lib/upload.py`（長片）與 `lib/short_upload.py`（Short）上傳成**私人**並填好欄位。**長片結案條件（使用者 2026-12-04）**：當影片 PR review 完成（使用者確認沒問題／合併 PR）之後，**務必接著完成 `upload.json`、上傳成私人（`--go`）並設定好排程發布時間（`--schedule --go`，長片：上一支後 5 天 09:00，自 v008 起；Short：主片公開後 +1 天 09:00），且將上架紀錄（`upload.json`、`upload-result.json`、`state.json`、`publish-receipt.json`）推回 repo，長片任務才算真正結束**。長片與 Short 定版後，只須在本 repo 產出標準交接檔 `videos/<id>/publish-receipt.json`（含長片 `title`、`url`、`duration`、來源 `blog_url`）與 `videos/<id>/short/handoff.json`，**部落格 front matter 回補與 IG Reels / Threads 發布統一交由根目錄主控代理（`distribute` skill）處理** |
 | 花錢 | **Gemini TTS 已獲使用者長期授權（2026-12-02），可直接執行合成不必停等報價確認**（一支 10 分鐘影片約 US$0.14，2027-01-01 起約加倍）；其餘未授權的付費外部 API 仍須先估金額、等使用者同意。完成交付與開 PR 時務必回報實際 TTS 費用與**本機最終 1080p 成片（`-nomusic.mp4`）的完整絕對路徑** |
 | 失敗 | 同一項失敗 3 次（查核改寫 3 輪、場景渲染 3 次、同一句 TTS 3 次）就停下來回報；**不換成投影片式的備援畫面** |
 | 揭露 | 每支影片的「AI use」欄位都要有明確的建議答案；上傳前檢查 C2PA |
