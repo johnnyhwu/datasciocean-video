@@ -1,0 +1,22 @@
+{
+ "video": "out/v006-bash-vs-typed-tools/short/short-yt.mp4",
+ "title": "60 個工具全砍掉、只留 1 個 Bash，AI 分數反而從 44.9% 跳到 69.4%？ #Shorts",
+ "description": "同一個 AI、同一份考題（TheAgentCompany／Opus-4.8），Microsoft 與 CMU 把 60 個專用工具全拿掉、只留一個 Bash，分數反而從 44.9% 跳到 69.4%。\n原本卡在哪？專用工具一次只能叫一個函式，回傳的一大包原始資料全塞進 AI 每一步都要重讀的對話框，來回好多趟、還常常重複叫同一個動作。\n換成 Bash，AI 會現場寫一段小程式，用 pipe 把查詢跟篩選在外面一口氣跑完，只拿回乾淨的答案——完全重複的呼叫從 16.2% 掉到 0.3%。\n但要注意：那 60 個工具是研究團隊自己寫的，工具做得好不好也算在差距裡；換成用考場原生工具的 APEX-Agents，Bash 只領先 6.2 個百分點。\n\n▶ 完整 7 分鐘動畫（該不該換、會踩什麼雷）：\nhttps://youtu.be/oA8rohE9e4E\n\n完整文章：https://datasciocean.com/paper-intro/is-bash-all-you-need/\n原始論文（arXiv）：Is Bash All You Need? An Empirical Study of Tool Interfaces for Enterprise Digital Worker Agents\nhttps://arxiv.org/abs/2609.11999\n\n#Shorts #AIAgent #LLM #Bash #DataSciOcean",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "Shorts",
+  "AI Agent",
+  "Bash",
+  "Typed Tools",
+  "Tool Calling",
+  "LLM",
+  "TheAgentCompany",
+  "Microsoft",
+  "CMU",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "long_video_url": "https://youtu.be/oA8rohE9e4E",
+ "related_video_note": "上傳後請在 YouTube Studio 把「相關影片（Related Video）」設為長片 https://youtu.be/oA8rohE9e4E（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）"
+}
