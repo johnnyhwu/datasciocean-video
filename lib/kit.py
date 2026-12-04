@@ -1271,6 +1271,8 @@ class Timed(MovingCameraScene):
                 if hit:
                     self.problems.append(f"{self.SID} t={self.t:.2f}s 重疊 {hit[0]:.0%}：{self._label(ma)}／{self._label(hit[1])} × {self._label(mb)}／{self._label(hit[2])}")
         self._near_check(sol, frame)
+        self._containment_check([t for t, _ in boxes])
+        self._overlap_abuse_check([t for t, _ in boxes])
         self._fine_check([t for t, _ in boxes])
         self._balance([(t, b) for t, b in boxes if not getattr(t, "chrome", False)])
         # 停留時間
@@ -1319,6 +1321,57 @@ class Timed(MovingCameraScene):
                             break
                     if done:
                         break
+
+    def _overlap_abuse_check(self, tops):
+        """禁止濫用 overlap_ok = True 靜音版面檢查（v007 教訓：world.py 掛了 18 個導致重疊與太近全數漏抓）。"""
+        flagged = [t for t in tops if getattr(t, "overlap_ok", False) and not getattr(t, "chrome", False)]
+        if len(flagged) > 3:
+            if not getattr(self, "_overlap_abuse_reported", False):
+                self._overlap_abuse_reported = True
+                self.problems.append(
+                    f"{self.SID} t={self.t:.2f}s 濫用 overlap_ok（同畫面 {len(flagged)} 個物件，上限 3）："
+                    "請把卡片底框與內部子元素包進同一個 VGroup，不要用 overlap_ok 靜音版面檢查"
+                )
+
+    def _containment_check(self, tops):
+        """容器內距檢查（v007 教訓）：有明確卡片底框的 VGroup，內部文字與子元素不可貼近或超出底框內緣。"""
+        pad = self.LAY.get("card_inner_pad", 0.14)
+        for top in tops:
+            if getattr(top, "bleed_ok", False) or getattr(top, "chrome", False):
+                continue
+            rects = [
+                m for m in top.family_members_with_points()
+                if isinstance(m, (Rectangle, RoundedRectangle))
+                and not getattr(m, "nocheck", False)
+                and m.width >= 2.5 and m.height >= 1.4
+                and (m.get_stroke_opacity() > 0.05 or m.get_fill_opacity() > 0.05)
+            ]
+            if not rects:
+                continue
+            card = max(rects, key=lambda r: r.width * r.height)
+            c0, c1 = card.get_corner(DL)[:2], card.get_corner(UR)[:2]
+            seen = self.__dict__.setdefault("_contain_seen", set())
+            for m in top.family_members_with_points():
+                if m is card or getattr(m, "nocheck", False) or getattr(m, "bleed_ok", False):
+                    continue
+                if not isinstance(m, Text):
+                    continue
+                if m.get_fill_opacity() <= 0.05:
+                    continue
+                m0, m1 = m.get_corner(DL)[:2], m.get_corner(UR)[:2]
+                # 只檢查原本應在卡片內部的文字（中心在卡片內或與卡片有顯著交集）
+                cx, cy = (m0[0] + m1[0]) / 2, (m0[1] + m1[1]) / 2
+                if not (c0[0] - 0.5 <= cx <= c1[0] + 0.5 and c0[1] - 0.5 <= cy <= c1[1] + 0.5):
+                    continue
+                margins = [m0[0] - c0[0], c1[0] - m1[0], m0[1] - c0[1], c1[1] - m1[1]]
+                min_m = min(margins)
+                if min_m < pad:
+                    key = (id(card), id(m))
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    status = "超出卡片框" if min_m < 0 else f"緊貼卡片邊框（僅 {min_m:.2f}，至少 {pad:.2f}）"
+                    self.problems.append(f"{self.SID} t={self.t:.2f}s 容器破版／{status}：{self._label(m)}")
 
     def _fine_check(self, tops):
         pad = self.LAY.get("line_text_pad", 0.06)
