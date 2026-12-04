@@ -1,4 +1,5 @@
 """v007 縮圖：極簡高對比三張候選，各押不同槓桿（只用影片裡出現的元素與數字）。
+定案：ThumbC（羅盤，使用者 2026-12-04；兩輪成片審 4 位審查員有 3 位排第一，A 和 v006 雙卡版型撞）。
 
 渲染指令：
   DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib" PYTHONPATH=lib:videos/v007-videojev-candidate-scoring \

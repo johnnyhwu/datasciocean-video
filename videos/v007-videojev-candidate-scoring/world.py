@@ -62,7 +62,6 @@ def chapter_badge(text, color=C_GREEN, pos=np.array([-4.7, 3.35, 0])):
         .set_fill(color, 0.14).set_stroke(color, 2.0)
     t.move_to(box)
     g = VGroup(box, t).move_to(pos)
-    g.overlap_ok = True
     return g
 
 
@@ -73,7 +72,6 @@ def hero_header(text, color=C_WHITE, pos=np.array([0, 2.7, 0]), frac=0.050):
 def bento_card(w, h, stroke=CARD_STROKE, fill=CARD_BG, fill_op=0.95, pos=ORIGIN, stroke_w=2.4):
     box = RoundedRectangle(corner_radius=0.22, width=w, height=h)\
         .set_fill(fill, fill_op).set_stroke(stroke, stroke_w).move_to(pos)
-    box.overlap_ok = True
     return box
 
 
@@ -83,7 +81,6 @@ def pill_badge(text, color, fill_op=0.22, frac=0.038, txt_col=None, pos=ORIGIN):
         .set_fill(color, fill_op).set_stroke(color, 2.0)
     t.move_to(box)
     g = VGroup(box, t).move_to(pos)
-    g.overlap_ok = True
     return g
 
 
@@ -92,7 +89,7 @@ def terminal_window(lines, w=5.1, h=2.0, pos=ORIGIN, accent=C_GREEN):
         .set_fill(CARD_BG2, 1).set_stroke(accent, 2.0).move_to(pos)
     dots = VGroup(Dot(radius=0.065, color="#FF5F56"), Dot(radius=0.065, color="#FFBD2E"),
                   Dot(radius=0.065, color="#27C93F")).arrange(RIGHT, buff=0.12)\
-        .move_to(box.get_corner(UL) + np.array([0.48, -0.24, 0]))
+        .move_to(box.get_corner(UL) + np.array([0.56, -0.26, 0]))   # 圓點離框 ≥ 0.18
     g = VGroup(box, dots)
     if lines:
         code = VGroup(*[Text(ln, font=MONO, font_size=22, color=accent if i == 0 else C_WHITE)
@@ -101,7 +98,6 @@ def terminal_window(lines, w=5.1, h=2.0, pos=ORIGIN, accent=C_GREEN):
         if code.width > w - 0.55:
             code.scale((w - 0.55) / code.width)
         g.add(code)
-    g.overlap_ok = True
     return g
 
 
@@ -110,7 +106,6 @@ def num_badge(num_str, color=C_AMBER, pos=ORIGIN):
         .set_fill(color, 0.22).set_stroke(color, 2.0).move_to(pos)
     t = B(num_str, 0.038, color).move_to(box)
     g = VGroup(box, t)
-    g.overlap_ok = True
     return g
 
 
@@ -120,7 +115,6 @@ def prog_bar(w, h, ratio, fill_col, bg_col="#1E293B", pos=ORIGIN):
     fg = RoundedRectangle(corner_radius=h / 2, width=fw, height=h).set_fill(fill_col, 0.95).set_stroke(width=0)\
         .move_to(np.array([bg.get_left()[0] + fw / 2, bg.get_y(), 0]))
     g = VGroup(bg, fg)
-    g.overlap_ok = True
     return g
 
 
@@ -146,7 +140,6 @@ def film_strip(n=10, cw=0.55, ch=0.42, pos=ORIGIN, lit=(), lit_col=C_BLUE, base_
             rail.add(band, hs)
     g = VGroup(rail, cells)
     g.cells = cells
-    g.overlap_ok = True
     return g
 
 
@@ -166,7 +159,7 @@ def reason_term(n_lines=6, w=5.2, h=1.9, pos=ORIGIN, accent=C_RED, fill_frac=1.0
     bars = VGroup()
     for i in range(rows):
         lw = rng.uniform(0.45, 0.92) * (w - 0.7)
-        bars.add(RoundedRectangle(corner_radius=0.05, width=lw, height=0.12)
+        bars.add(RoundedRectangle(corner_radius=0.04, width=lw, height=min(0.12, gap * 0.6) if gap else 0.12)
                  .set_fill(C_DIM if dim else C_SUB, 0.75).set_stroke(width=0)
                  .move_to(np.array([x0 + lw / 2, y0 - i * gap, 0])))
     t.add(bars)
@@ -184,7 +177,6 @@ def stopwatch(pos, r=0.36, color=C_RED, frac_angle=0.7):
     sweep = AnnularSector(inner_radius=0, outer_radius=r * 0.85, angle=-TAU * frac_angle, start_angle=PI / 2,
                           arc_center=p).set_fill(color, 0.22).set_stroke(width=0)
     g = VGroup(face, sweep, knob, hand)
-    g.overlap_ok = True
     return g
 
 
@@ -193,7 +185,6 @@ def opt_chip(letter, color=C_PURPLE, pos=ORIGIN, fill_op=0.18, w=0.62, h=0.5):
     box = RoundedRectangle(corner_radius=0.12, width=w, height=h).set_fill(color, fill_op).set_stroke(color, 2)
     t.move_to(box)
     g = VGroup(box, t).move_to(pos)
-    g.overlap_ok = True
     return g
 
 
@@ -203,7 +194,6 @@ def seq_token(text, color, pos=ORIGIN, w=None, fill_op=0.25, mono=True, size=18)
         .set_fill(color, fill_op).set_stroke(color, 2)
     t.move_to(box)
     g = VGroup(box, t).move_to(pos)
-    g.overlap_ok = True
     return g
 
 
@@ -215,7 +205,6 @@ def gray_bar_card(w, pos, color=C_SUB, n=1):
                     .set_fill(color, 0.6).set_stroke(width=0) for i in range(n)]).arrange(DOWN, buff=0.08, aligned_edge=LEFT)
     bars.move_to(p)
     g = VGroup(box, bars)
-    g.overlap_ok = True
     return g
 
 
@@ -239,7 +228,6 @@ def compass_head(pos, r=1.0, mood="neutral", decide_angle=PI / 2):
     hub = Dot(p, radius=0.06 * r, color=C_WHITE)
     g = VGroup(disc, ticks, eyes, dn, hub)
     g.decide = dn
-    g.overlap_ok = True
     return g
 
 
@@ -261,7 +249,6 @@ def pie3(fracs, colors, pos=ORIGIN, r=1.0, labels=None, frac_txt=0.040):
         a0 += ang
     rim = Circle(r).set_stroke(C_WHITE, 2, 0.6).set_fill(opacity=0).move_to(p)
     out = VGroup(g, rim, lbls)
-    out.overlap_ok = True
     return out
 
 
@@ -279,7 +266,6 @@ def gauge(prob, color=C_BLUE, pos=ORIGIN, h=1.8, w=0.5, label=None, thresh=None,
                          dash_length=0.06).set_stroke(thr_col, 2.5))
     if label:
         g.add(B(label, frac_txt, color).next_to(tube, UP, buff=0.12))
-    g.overlap_ok = True
     return g
 
 
@@ -296,7 +282,6 @@ def seesaw(pos, w=3.4, lbl_l="", lbl_r="", col_l=C_BLUE, col_r=C_PURPLE, tilt=0.
         g.add(B(lbl_l, 0.038, col_l).move_to(pl))
     if lbl_r:
         g.add(B(lbl_r, 0.038, col_r).move_to(pr))
-    g.overlap_ok = True
     return g
 
 
@@ -316,7 +301,6 @@ def track_bar(label, ratio, color, pos, w=8.0, h=0.36, val=None, label_w=2.2):
             vt.next_to(bar, RIGHT, buff=0.18)
         g.add(vt)
     g.bar = bar
-    g.overlap_ok = True
     return g
 
 
@@ -326,5 +310,4 @@ def big_stamp(text, color=C_AMBER, pos=ORIGIN, angle=-10, frac=0.044):
         .set_fill(DARK_BG, 0.7).set_stroke(color, 3)
     t.move_to(box)
     g = VGroup(box, t).move_to(pos).rotate(angle * DEGREES)
-    g.overlap_ok = True
     return g

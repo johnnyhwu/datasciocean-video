@@ -65,6 +65,66 @@ def _close(a, b):
     return da < 0.9 and size_ok and text_ok
 
 
+def _hide(m):
+    m = m.copy()
+    for x in m.get_family():
+        x.set_fill(opacity=0).set_stroke(opacity=0)
+    return m
+
+
+class Morph(Animation):
+    """同一張卡（同一組）換內容：組內逐件比對——外觀完全一樣的不動、同位置同類的變形、新的原地淡入、拿掉的淡出，
+    最後換成新的那一組。卡片底框和內容包在同一個 VGroup 之後（v007 版面規範）才需要；
+    ReplacementTransform 會照索引硬配，新加的字會從別的子物件「長」出來。"""
+
+    def __init__(self, old, new, **kw):
+        self.old, self.new = old, new
+        olds = list(old.submobjects)
+        used, pairs = set(), []
+        for m in new.submobjects:
+            s_ = sig(m)
+            o = next((o for o in olds if id(o) not in used and sig(o) == s_), None)
+            if o is None:
+                c = [o for o in olds if id(o) not in used and _close(o, m)]
+                o = min(c, key=lambda o: np.linalg.norm(o.get_center() - m.get_center())) if c else None
+            if o is not None:
+                used.add(id(o))
+                pairs.append((o.copy(), m.copy()))
+            else:
+                pairs.append((_hide(m).shift(DOWN * .12), m.copy()))
+        for o in olds:
+            if id(o) not in used:
+                pairs.append((o.copy(), _hide(o)))
+        proxy, self.parts = VGroup(), []
+        for s, e in pairs:
+            s.align_data(e)
+            p = s.copy()
+            proxy.add(p)
+            self.parts.append((p.get_family(), s.get_family(), e.get_family()))
+        super().__init__(proxy, **kw)
+
+    def _setup_scene(self, scene):
+        scene.remove(self.old)
+        scene.add(self.mobject)
+
+    def interpolate_mobject(self, alpha):
+        a = self.rate_func(alpha)
+        for P_, S_, E_ in self.parts:
+            for pm, sm, em in zip(P_, S_, E_):
+                pm.interpolate(sm, em, a)
+
+    def clean_up_from_scene(self, scene):
+        super().clean_up_from_scene(scene)
+        scene.remove(self.mobject)
+        scene.add(self.new)
+
+
+def _morph(o, m):
+    if type(o) is VGroup and type(m) is VGroup and len(o) and len(m):
+        return Morph(o, m)
+    return ReplacementTransform(o, m)
+
+
 def _enter(m, big=False):
     if isinstance(m, Text) or (isinstance(m, VGroup) and len(m) and all(isinstance(x, Text) for x in m)):
         return FadeIn(m, shift=UP * .15)
@@ -83,11 +143,16 @@ def _find(mobs, cls):
 
 def m_scan(sc, mobs):
     """s5：一道掃描光從序列左端掃到右端，只掃一次。"""
-    bar = Rectangle(width=.25, height=1.5).set_fill(C_GREEN, .45).set_stroke(width=0).move_to(np.array([-6.0, .75, 0]))
+    # 錨在序列列的框上：高度＝框高減上下內距，只在框裡左右移動（v007 第 2 輪成片審：原本凸出框外、沒對齊）
+    rows = [m for m in _find(mobs, RoundedRectangle) if m.width > 8]
+    row = max(rows, key=lambda r: r.width) if rows else None
+    cy, h = (row.get_center()[1], row.height - 0.16) if row else (.75, 1.0)
+    x0, x1 = (row.get_left()[0] + 0.25, row.get_right()[0] - 0.25) if row else (-6.0, 5.75)
+    bar = Rectangle(width=.22, height=h).set_fill(C_GREEN, .40).set_stroke(width=0).move_to(np.array([x0, cy, 0]))
     bar.transient = True
-    bar.overlap_ok = True
+    bar.overlap_ok = True   # 一道掃描光，刻意掃過序列（同畫面唯一一個 overlap_ok）
     sc.add(bar)
-    return [(0.10, [bar.animate.move_to(np.array([5.75, .75, 0]))], 2.2, "whoosh"), (0.75, [FadeOut(bar)], .3, None)]
+    return [(0.10, [bar.animate.move_to(np.array([x1, cy, 0]))], 2.2, "whoosh"), (0.75, [FadeOut(bar)], .3, None)]
 
 
 def m_flash_lines(sc, mobs, col=C_GREEN):
@@ -98,13 +163,27 @@ def m_flash_lines(sc, mobs, col=C_GREEN):
 
 
 def m_cut(sc, mobs):
-    """s10：剪刀沿虛線剪過去。"""
+    """s10：剪刀沿虛線剪過去，三根長短不一的指針虛線以上的部分掉下去，剪完三根一樣長（＝長度 1）。
+    v007 成片審（兩輪都有人點）：原本剪完三根還是不一樣長，和旁白「剪成一樣長」對不上。"""
     lines = [m for m in mobs if isinstance(m, VGroup) and _find([m], DashedLine)]
     if not lines:
         return []
     g = lines[0]
-    sc_ = g[-1]
-    return [(0.25, [sc_.animate.shift(LEFT * 2.3)], 1.2, "scratch")]  # 剪刀剪一刀：用「劃掉」的音效（sfx 沒有 snip）
+    cut, sc_ = g[3], g[4]
+    cy = cut.get_center()[1]
+    shrink, pieces = [], []
+    for nd in list(g[:3]):
+        st, en = nd.get_start(), nd.get_end()
+        if en[1] <= cy + .05:
+            continue
+        piece = Line(np.array([st[0], cy, 0]), en).set_stroke(C_GREEN, 9, 0.9)
+        piece.transient = True
+        piece.nocheck = True
+        sc.add(piece)
+        pieces.append(piece)
+        shrink.append(Transform(nd, needle(st, PI / 2, cy - st[1], C_GREEN, 9)))
+    return [(0.22, [sc_.animate.shift(LEFT * 2.3)], 1.0, "scratch"),
+            (0.45, shrink + [FadeOut(p_, shift=DOWN * .7) for p_ in pieces], .8, None)]
 
 
 def m_stopwatch(sc, mobs):
@@ -156,6 +235,8 @@ TOP_LIM, BOT_LIM = 2.95, -2.1
 def recenter(mobs):
     """把這一拍的內容（不含背景與左上章節徽章）垂直置中到主畫面中心；
     限制在徽章下方、字幕區上方。分鏡只排了位置，前幾拍內容少時會偏上（kit 平衡檢查容許 14%）。"""
+    if any(getattr(m, "fixed_layout", False) for m in mobs):
+        return                      # 這場自己排好垂直位置（sc01）
     body = [m for m in mobs if not getattr(m, "nocheck", False) and m.get_center()[1] < 3.0]
     if not body:
         return
@@ -234,7 +315,7 @@ class BoardScene(Timed):
             # 先退後進（v007 成片回看）：同一拍有東西離場時，離場在前 45% 做完、新物件 40% 才進場，避免新舊兩段字疊在一起
             seq = bool(leave) and bool(rest) and k > 0
             out_rf = (lambda t: smooth(min(1.0, t / .45))) if seq else smooth
-            anims = [FadeOut(o, rate_func=out_rf) for o in leave] + [ReplacementTransform(o, m) for o, m in trans]
+            anims = [FadeOut(o, rate_func=out_rf) for o in leave] + [_morph(o, m) for o, m in trans]
             if k == 0 and prev:
                 anims.insert(0, FadeOut(VGroup(*prev)))
             if rest:

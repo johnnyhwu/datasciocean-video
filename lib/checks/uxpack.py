@@ -20,7 +20,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from paths import ROOT, load_timeline, out_dir, video_dir  # noqa: E402
+from paths import ROOT, ffmpeg, load_timeline, out_dir, video_dir  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("vid")
@@ -68,6 +68,7 @@ else:
         sid = sc["id"]
         mp4 = next(
             (p for p in [
+                O / f"media/{sid}/videos/scenes/1080p30/{sid}.mp4",
                 O / f"media/{sid}/videos/scenes/1080p60/{sid}.mp4",
                 O / f"media/{sid}/videos/scenes/480p30/{sid}.mp4",
             ] if p.exists()),
@@ -75,9 +76,9 @@ else:
         )
         if not mp4:
             continue
-        t_snap = max(1.0, sc["frames"] / 60.0 * 0.75)
+        t_snap = max(1.0, sc["frames"] / T.get("fps", 30) * 0.75)   # 時間軸是 30fps（原本 /60 會截在 37.5%）
         subprocess.run(
-            ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t_snap:.2f}", "-i", str(mp4),
+            [ffmpeg(), "-y", "-loglevel", "error", "-ss", f"{t_snap:.2f}", "-i", str(mp4),
              "-frames:v", "1", str(kf_dir / f"{sid}.png")],
             check=False,
         )
