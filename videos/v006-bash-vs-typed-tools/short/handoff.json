@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "video_id": "v006-bash-vs-typed-tools",
+ "title": "60 個工具全砍掉、只留 1 個 Bash，AI 分數反而從 44.9% 跳到 69.4%？",
+ "mp4_path": "out/v006-bash-vs-typed-tools/short/short-social.mp4",
+ "duration_sec": 57.9,
+ "long_video_url": "https://youtu.be/oA8rohE9e4E",
+ "yt_short_url": "https://youtube.com/shorts/di_cI9zG7Q4",
+ "ig_caption": "60 個工具全拿掉、只留 1 個 Bash，AI 分數反而從 44.9% 跳到 69.4%？\n\n原本卡在哪：專用工具一次只能叫一個函式，回傳的原始資料全塞進 AI 每一步都要重讀的對話框，還常常重複叫同一個動作。\n換成 Bash：AI 現場寫一段小程式，把查詢跟篩選在外面一口氣跑完，只拿回乾淨答案，完全重複的呼叫從 16.2% 掉到 0.3%。\n\n但先別急著刪工具：那 60 個工具是團隊自己寫的、好壞也算在差距裡，換成原生工具的考場只領先 6.2 個百分點。\n\n完整 7 分鐘動畫已上架 YouTube，搜「DataSci Ocean」或看主頁連結！\n\n#AI #LLM #AIAgent #DataSciOcean #機器學習",
+ "threads_text": "把 AI 的 60 個專用工具全拿掉、只留一個 Bash，分數反而從 44.9% 跳到 69.4%。\n\n原因很白話：專用工具一次只能叫一個函式，資料整包塞進對話框；Bash 讓 AI 現場寫小程式在外面篩完，只拿回答案，完全重複的呼叫從 16.2% 掉到 0.3%。\n\n不過那 60 個工具是團隊自己寫的，換成原生工具的考場只領先 6.2 個百分點。完整動畫拆解放留言區 👇",
+ "threads_reply_text": "完整 7 分鐘動畫解說（該不該換、會踩什麼雷）：\nhttps://youtu.be/oA8rohE9e4E",
+ "created_at": "2026-12-04T19:30:00+08:00"
+}
