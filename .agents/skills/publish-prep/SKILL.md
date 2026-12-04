@@ -126,6 +126,21 @@ API 做不到、要使用者在 Studio 手動做的：片尾畫面、自動配�
 
 ## 7. 公開之後（排程時間到了，或使用者自己按了公開）
 
+1. **寫出標準發布回執** `videos/<id>/publish-receipt.json`（供根目錄主控代理統一回補部落格 `youtubeVideos`，本 repo 不跨去改 `johnnyhwu.github.io`）：
+   ```json
+   {
+     "schema_version": 1,
+     "type": "youtube_video",
+     "video_id": "<id>",
+     "title": "<定案標題>",
+     "url": "https://youtu.be/<youtube_id>",
+     "duration": "<MM:SS>",
+     "blog_url": "<cards.py 查到的來源部落格網址>",
+     "published_at": "<ISO8601>"
+   }
+   ```
+2. **接續製作衍生 Short**：照 `.agents/skills/make-short/SKILL.md` 為本長片製作 35–50 秒 9:16 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）並產出 `short/handoff.json`。
+
 `analytics.py --due` 碰到排程時間已過、狀態還沒改的影片會印提醒，照提醒做：
 
 ```bash
