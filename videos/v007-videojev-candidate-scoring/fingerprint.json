@@ -1,0 +1,29 @@
+{
+  "opening_mode": "視覺謎題：寫了 145 秒只為一個字母",
+  "skeleton": [
+    "puzzle_hook",
+    "why_short_answers",
+    "scoring_head_walkthrough",
+    "softmax_vs_sigmoid_experiment",
+    "interval_and_soft_iou",
+    "speed_claim_reality_check",
+    "recap"
+  ],
+  "visual_devices": [
+    "推理條收縮成一個字母",
+    "插不進固定插座的選項插頭",
+    "序列軌道一次掃描光",
+    "指針插進打分頭羅盤量夾角",
+    "softmax 圓餅不動 vs sigmoid 量表水位",
+    "天平持平但重疊尺一高一低",
+    "階梯平台上不動的小球",
+    "賽道放大鏡換對手",
+    "整列火車 vs 快取車庫"
+  ],
+  "title_pattern": "數字謎題疑問式",
+  "mechanism_character": "打分頭小羅盤（有眼睛的圓盤＋金色 decide 指針）",
+  "fixed_lines": [
+    "intro-1",
+    "blog-1"
+  ]
+}
