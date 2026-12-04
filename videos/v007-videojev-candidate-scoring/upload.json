@@ -1,0 +1,45 @@
+{
+ "title": "AI 看影片答一題要 145 秒？VideoJev 一個字都不寫，1.1 秒交卷",
+ "description": "看長影片答一題選擇題，Thinking 模型平均花了 144.9 秒寫出一整頁推理，最後只為了吐出一個字母；但同為 4B 的 VideoJev 一個字都沒寫，1.12 秒就直接交卷。\n這集帶你拆解 VideoJev 的核心機制：把影片、題目與候選排成同一條序列，只做一次前向傳遞，用共用打分頭（cosine × 10 + b）替所有候選直接打分；同一組分數在選擇題走 softmax 互搶、在時間定位走 sigmoid 各自判，並用 Soft IoU 補上整段對齊。\n最後我們也會拆開「快 129 倍」的真相：對 Thinking 確實破百倍，但換成對照 Instruct 模型，選擇題約快 1.2～1.6 倍、時間定位約快 2.8～3.1 倍，並補上實戰必須注意的兩個但書。\n\n延伸閱讀\n完整文章：https://datasciocean.com/paper-intro/videojev/\n原始論文（arXiv）：VideoJev (arXiv:2610.18615)\nhttps://arxiv.org/abs/2610.18615\n\n章節\n0:00 寫了 145 秒，只為一個字母\n0:49 答案很短，卻一個字一個字寫\n2:21 不寫答案，替候選打分\n4:01 同一組分數，兩種讀法\n6:20 從一格一格，到一整段\n9:01 快 129 倍，是跟誰比？\n11:17 三句帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI",
+  "VideoJev",
+  "影片理解",
+  "多模態模型",
+  "VLM",
+  "MLLM",
+  "Softmax",
+  "Sigmoid",
+  "Soft IoU",
+  "LVBench",
+  "Qwen",
+  "論文解讀"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "145s to Answer One Video Question? VideoJev Writes Zero Tokens & Finishes in 1.1s",
+   "description": "On long-video multiple-choice questions, a 4B Thinking model spent an average of 144.9 seconds generating reasoning tokens just to output a single letter. VideoJev-4B wrote zero tokens and finished in 1.12 seconds.\nIn this episode, we break down how VideoJev packs the video, question, and candidates into one sequence, runs a single forward pass, and scores all candidates with a shared scoring head (cosine × 10 + b). The same scores use softmax for multiple-choice and sigmoid for temporal grounding, plus Soft IoU for full-interval alignment.\nFinally, we unpack the 129× speedup claim: it holds against Thinking models, while against Instruct models the speedup is 1.2–1.6× on MCQ and 2.8–3.1× on temporal grounding—plus two practical caveats.\n\nFurther reading\nFull article (in Chinese): https://datasciocean.com/paper-intro/videojev/\nPaper (arXiv): VideoJev (arXiv:2610.18615)\nhttps://arxiv.org/abs/2610.18615\n\nChapters\n0:00 145 seconds for one letter\n0:49 Short answers, generated token by token\n2:21 Don't generate—score candidates directly\n4:01 Same scores, two ways to read them\n6:20 From individual frames to full intervals\n9:01 129x faster—compared to what?\n11:17 Three takeaways"
+  },
+  "zh-CN": {
+   "title": "AI 看视频答一题要 145 秒？VideoJev 一个字都不写，1.1 秒交卷",
+   "description": "看长视频答一题选择题，Thinking 模型平均花了 144.9 秒写出一整页推理，最后只为了吐出一个字母；但同为 4B 的 VideoJev 一个字都没写，1.12 秒就直接交卷。\n这集带你拆解 VideoJev 的核心机制：把视频、题目与候选排成同一条序列，只做一次前向传递，用共用打分头（cosine × 10 + b）替所有候选直接打分；同一组分数在选择题走 softmax 互抢、在时间定位走 sigmoid 各自判，并用 Soft IoU 补上整段对齐。\n最后我们也会拆开「快 129 倍」的真相：对 Thinking 确实破百倍，但换成对照 Instruct 模型，选择题约快 1.2～1.6 倍、时间定位约快 2.8～3.1 倍，并补上实战必须注意的两个但书。\n\n延伸阅读\n完整文章：https://datasciocean.com/paper-intro/videojev/\n原始论文（arXiv）：VideoJev (arXiv:2610.18615)\nhttps://arxiv.org/abs/2610.18615\n\n章节\n0:00 写了 145 秒，只为一个字母\n0:49 答案很短，却一个字一个字写\n2:21 不写答案，替候选打分\n4:01 同一组分数，两种读法\n6:20 从一格一格，到一整段\n9:01 快 129 倍，是跟谁比？\n11:17 三句带走"
+  }
+ },
+ "video": "out/v007-videojev-candidate-scoring/deliver/v007-videojev-candidate-scoring-nomusic.mp4",
+ "thumbnail": "videos/v007-videojev-candidate-scoring/thumbs/C.png",
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v007-videojev-candidate-scoring/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v007-videojev-candidate-scoring/deliver/subs.zh-CN.srt"
+  }
+ ]
+}
