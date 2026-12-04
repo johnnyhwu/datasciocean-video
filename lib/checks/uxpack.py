@@ -61,6 +61,26 @@ else:
     if not list(fs.glob("s*.png")):
         subprocess.run([sys.executable, str(ROOT / "lib/checks/filmstrip.py"), a.vid, "-q", "h"], check=True)
     shutil.copytree(fs, dst / "filmstrip")
+    # 額外匯出每場 1 張全尺寸 1080p 關鍵影格（75% 時間點，通常是資訊最滿的狀態），供 ux-reviewer 做微觀版面品檢
+    kf_dir = dst / "keyframes"
+    kf_dir.mkdir()
+    for sc in T["scenes"]:
+        sid = sc["id"]
+        mp4 = next(
+            (p for p in [
+                O / f"media/{sid}/videos/scenes/1080p60/{sid}.mp4",
+                O / f"media/{sid}/videos/scenes/480p30/{sid}.mp4",
+            ] if p.exists()),
+            None,
+        )
+        if not mp4:
+            continue
+        t_snap = max(1.0, sc["frames"] / 60.0 * 0.75)
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t_snap:.2f}", "-i", str(mp4),
+             "-frames:v", "1", str(kf_dir / f"{sid}.png")],
+            check=False,
+        )
 
 # 3. 縮圖與推薦列
 up = json.loads((V / "upload.json").read_text()) if (V / "upload.json").exists() else {}
