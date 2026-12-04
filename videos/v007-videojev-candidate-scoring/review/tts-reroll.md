@@ -57,3 +57,18 @@ uv run python lib/checks/stt.py v007-videojev-candidate-scoring --only <同上>
 - 腳本裡已沒有任何黑名單語氣詞。重骰後時間軸 735.9 秒（原 764.4 秒）。
 
 **沒有經過人耳確認**：這 16 句的新語氣全部只靠語音辨識；p1、r14 的英文專名唸法請特別聽。
+
+## 第 4 輪：VideoJev 拆開唸（2026-12-04，使用者看新版成片後）
+
+使用者回饋：TTS 把連在一起的「VideoJev」唸得怪怪的，改拆成「Video Jev」。只改唸法稿 `say`，畫面與字幕 `display` 維持「VideoJev」；規則記進 `rules/pronunciation.md`。
+
+```bash
+uv run python lib/tts_gemini.py v007-videojev-candidate-scoring --only h5,p1,p15,r3,i3,i17,t2,t5,t11 --force
+uv run python lib/checks/stt.py v007-videojev-candidate-scoring --only h5,p1,p15,r3,i3,i17,t2,t5,t11
+```
+
+- 9 句一次合成。STT：h5、p1、i3、i17、t5、t11 通過；r3、t2 只有英文專名被拼錯（Qwen、Whisper 都是），放行。
+- p15 兩個模型都把「寫」聽成「結／邪」→ 重骰 1 次後 Qwen 1.000（Whisper 仍是「邪」，判為 Whisper 對這個聲音的誤聽）。
+- 合計 **10 次請求、約 US$0.014**；本片累計 151 次、US$0.204。重骰後時間軸 735.4 秒、22,063 格。
+
+**沒有經過人耳確認**：「Video Jev」拆開後的實際唸法，以及這 9 句的語氣。

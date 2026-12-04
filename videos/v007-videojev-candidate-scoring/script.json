@@ -74,7 +74,7 @@
     {
      "id": "h5",
      "display": "同樣這 1,549 道題，換成一樣是 4B 大小的 VideoJev，",
-     "say": "同樣這一千五百四十九道題，換成一樣是 4B 大小的 VideoJev，",
+     "say": "同樣這一千五百四十九道題，換成一樣是 4B 大小的 Video Jev，",
      "style": "轉折",
      "hold": 0.18,
      "screen": [
@@ -136,7 +136,8 @@
      "screen": [
       "01・答案很短"
      ],
-     "visual": "左上亮起章節膠囊「01・答案很短」，兩張低調 Bento 骨架淡入"
+     "visual": "左上亮起章節膠囊「01・答案很短」，兩張低調 Bento 骨架淡入",
+     "say": "這裡是 DataSci Ocean。這集要講的是 Video Jev 的打分頭。"
     },
     {
      "id": "p2",
@@ -265,7 +266,8 @@
      "screen": [
       "不寫答案，替候選打分"
      ],
-     "visual": "三張瓶頸卡變暗，中央浮出綠色大字「不寫答案，替候選打分」"
+     "visual": "三張瓶頸卡變暗，中央浮出綠色大字「不寫答案，替候選打分」",
+     "say": "Video Jev 的想法很乾脆：不要寫了，改成替每個候選打分數。"
     }
    ]
   },
@@ -479,7 +481,8 @@
      "screen": [
       "選擇題・softmax"
      ],
-     "visual": "左卡點亮「選擇題・softmax」，分數條掉進一個圓餅"
+     "visual": "左卡點亮「選擇題・softmax」，分數條掉進一個圓餅",
+     "say": "選擇題恰好只有一個正確答案，所以 Video Jev 用 softmax，"
     },
     {
      "id": "r4",
@@ -711,7 +714,7 @@
     {
      "id": "i3",
      "display": "VideoJev 先畫一條門檻線：機率超過 0.25 的格子，才算數；",
-     "say": "VideoJev 先畫一條門檻線：機率超過零點二五的格子，才算數；",
+     "say": "Video Jev 先畫一條門檻線：機率超過零點二五的格子，才算數；",
      "style": "清楚",
      "hold": 0.15,
      "screen": [
@@ -858,7 +861,7 @@
     {
      "id": "i17",
      "display": "所以 VideoJev 換上 IoU 的可微分版本，叫 Soft IoU。",
-     "say": "所以 VideoJev 換上 I o U 的可微分版本，叫 Soft I o U。",
+     "say": "所以 Video Jev 換上 I o U 的可微分版本，叫 Soft I o U。",
      "style": "亮起來",
      "hold": 0.2,
      "screen": [
@@ -976,7 +979,7 @@
     {
      "id": "t2",
      "display": "論文主打 VideoJev 快 100 倍以上，這是真的，但要看是跟誰比。",
-     "say": "論文主打 VideoJev 快一百倍以上，這是真的，但要看是跟誰比。",
+     "say": "論文主打 Video Jev 快一百倍以上，這是真的，但要看是跟誰比。",
      "style": "順著接著講",
      "hold": 0.4,
      "screen": [
@@ -1007,7 +1010,7 @@
     {
      "id": "t5",
      "display": "選擇題上，4B 的 Thinking 每題要 144.9 秒，VideoJev 是 1.12 秒，",
-     "say": "選擇題上，4B 的 Thinking 每題要一百四十四點九秒，VideoJev 是一點一二秒，",
+     "say": "選擇題上，4B 的 Thinking 每題要一百四十四點九秒，Video Jev 是一點一二秒，",
      "style": "清楚",
      "hold": 0.15,
      "screen": [
@@ -1079,7 +1082,7 @@
       "2.8～3.1×"
      ],
      "visual": "VideoJev 賽道只讀一下分數條；兩條長條 0.763 秒 vs 0.276 秒，標 2.8×",
-     "say": "而 VideoJev 只要讀分數，這時候它對 Instruct 快了二點八到三點一倍。"
+     "say": "而 Video Jev 只要讀分數，這時候它對 Instruct 快了二點八到三點一倍。"
     },
     {
      "id": "t12",
