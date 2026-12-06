@@ -166,7 +166,9 @@ def plan(vid):
             problems.append(f"找不到檔案：{p.relative_to(ROOT)}")
     if len(spec["title"]) > 100:
         problems.append("標題超過 100 字元")
-    if len(spec["description"].encode()) > 5000:
+    from utm import tag_text_urls
+    description = tag_text_urls(spec["description"], source="youtube", medium="description", campaign=vid)
+    if len(description.encode()) > 5000:
         problems.append("說明欄超過 5000 bytes")
     if thumb.exists() and thumb.stat().st_size > 2 * 1024 * 1024:
         problems.append("縮圖超過 2MB")
@@ -176,12 +178,24 @@ def plan(vid):
     state = json.loads((vd / "state.json").read_text())
     if "3" not in state.get("approvals", {}):
         problems.append("關卡 3 還沒核准")
-    body = {"snippet": {"title": spec["title"], "description": spec["description"], "categoryId": str(spec.get("category_id", 28)),
+    localizations = {}
+    for lang, loc in spec.get("localizations", {}).items():
+        loc_copy = dict(loc)
+        if loc_copy.get("description"):
+            loc_copy["description"] = tag_text_urls(
+                loc_copy["description"],
+                source="youtube",
+                medium="description",
+                campaign=vid,
+                content=f"loc_{lang.lower().replace('-', '_')}",
+            )
+        localizations[lang] = loc_copy
+    body = {"snippet": {"title": spec["title"], "description": description, "categoryId": str(spec.get("category_id", 28)),
                         "defaultLanguage": spec.get("language", "zh-TW"), "defaultAudioLanguage": spec.get("language", "zh-TW"),
                         "tags": spec.get("tags", [])},
             "status": {"privacyStatus": PRIVACY, "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": bool(spec.get("contains_synthetic_media", False)), "embeddable": True},
-            "localizations": spec.get("localizations", {})}
+            "localizations": localizations}
     return spec, video, thumb, caps, body, problems
 
 
