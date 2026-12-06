@@ -1,0 +1,31 @@
+{
+  "opening_mode": "想像情境＋失敗示範：一壓就把 97 條原文壓壞",
+  "skeleton": [
+    "scenario_fail_hook",
+    "decision_table_five_bins",
+    "context_as_file_and_benchmark_discount",
+    "edit_position_cost",
+    "offload_big_results",
+    "discard_history_gamble",
+    "compress_and_handoff_loss",
+    "recap"
+  ],
+  "visual_devices": [
+    "液壓機把整盤方格壓糊",
+    "分揀手臂把方塊丟進五個收納格",
+    "抽屜加指標標籤與 grep 光束",
+    "數獨棋盤鉛筆只改一格 vs 整盤重抄",
+    "販賣機只有幾顆按鈕",
+    "骨牌從被換掉的那張開始全倒",
+    "行李箱過閘門每輪收費",
+    "背包越走越鼓 vs 寫字板＋碎紙機",
+    "碎紙機裡找不回的早期紙條",
+    "交接窗口掉進地縫的發票那一行"
+  ],
+  "title_pattern": "痛點疑問＋選項並列",
+  "mechanism_character": "分揀手臂「小揀」（LED 眼睛，負責當下判斷每塊 context 的去處）",
+  "fixed_lines": [
+    "intro-2",
+    "blog-2"
+  ]
+}

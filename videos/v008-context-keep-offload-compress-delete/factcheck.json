@@ -1,0 +1,2914 @@
+{
+  "sentences": {
+    "h1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "「想像一下」開場情境，「一個小時」為口語情境非數據"
+    },
+    "h2": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h3": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h4": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h5": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h6": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h7": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "轉場＋舉例提示"
+    },
+    "h8": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": "「假設」交代"
+    },
+    "h9": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h10": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h11": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h12": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p1": {
+      "tag": "fixed_line",
+      "refs": [],
+      "verdict": "pass",
+      "note": "intro-2，{主題}=Agent 的 context 管理"
+    },
+    "p2": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "本片來源結構：CLM、Is Bash、SKILL.state、SkillZip 四篇論文＋Anthropic 文章，屬實"
+    },
+    "p3": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p4": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p5": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p6": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": "要原文且不大 → 留；理由「任何改寫都可能失真」為 c3 原文"
+    },
+    "p7": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c2"
+      ],
+      "verdict": "pass",
+      "note": "要原文但很大 → 存檔、context 只留指標"
+    },
+    "p8": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p9": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": "「反過來…不需要原文、只要大意」對應第一問的另一分支；「省空間、失真可以接受」為 c3"
+    },
+    "p10": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p11": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p12": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p13": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p14": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "p14b": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c12"
+      ],
+      "verdict": "pass",
+      "note": "完整說出 c1 限定：依據是論文歸納的失敗原因（c12），整理成表是我們（blog）的整合推論；「我們…反推整理」未把表說成論文原文，無內部用語"
+    },
+    "p16": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c5"
+      ],
+      "verdict": "pass",
+      "note": "c5「這張表也能用來檢查任何一套 harness 缺了哪一格」，未更強"
+    },
+    "p18": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m1": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c12",
+        "context-chunk-keep-offload-compress-delete#c14",
+        "clm-context-as-editable-file#c1"
+      ],
+      "verdict": "pass",
+      "note": "c12 失敗原因之一是沒有原地編輯、c14 選單少了「原地改」；CLM 讓模型想改哪裡就改哪裡（clm#c1）。「其中…這一格」未排除 CLM 也補「從 context 踢掉」（畫面另標「刪」），不構成縮窄或誇大"
+    },
+    "m2": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c14",
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m3": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m4": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c8",
+        "context-chunk-keep-offload-compress-delete#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m5": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": "旁白「回到剛才那 100 條」承接 h7「舉個例子」"
+    },
+    "m6": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m8": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m8b": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m9": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m10": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "m13": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11",
+        "context-chunk-keep-offload-compress-delete#c14",
+        "context-chunk-keep-offload-compress-delete#c6"
+      ],
+      "verdict": "pass",
+      "note": "c11/c14 限定現由以下句子承擔：同團隊自建、題目已明講要刪哪段＝測做不做得到（m15，c13/c14）；操作範圍夠大、非更會判斷該留什麼、論文只拿它點出問題＝動機非主要證據（m18，c11/c13）；GPT-5.4／32K、帶一份 skill（操作說明）＋用量讀數（m19，c11/c14）"
+    },
+    "m15": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c13"
+      ],
+      "verdict": "pass",
+      "note": "「他們自己出的」＝c13「由同一團隊設計」（承接上文論文團隊）；「直接講明要刪哪段」＝c13「指令已經明講要把某段內容從 context 刪掉」"
+    },
+    "m18": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11",
+        "context-chunk-keep-offload-compress-delete#c13"
+      ],
+      "verdict": "pass",
+      "note": "c11 第三條限定完整：「只證明操作範圍夠大，不是管理策略比較聰明」＝「能動手的範圍夠大，不是更會判斷該留什麼」；「在論文裡的角色是動機，不是主要證據」＝「論文也只拿它來點出問題」（「只」交代非主要證據）。與 c13「測做不做得到，不是判斷該留什麼」一致，未更強"
+    },
+    "d1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d2": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c2",
+        "context-edit-cost-by-position#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d3": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d4": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d6": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c4"
+      ],
+      "verdict": "pass",
+      "note": "SCR 限定在 d21-d22 說過"
+    },
+    "d7": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d8": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": "d7「我們舉個例子」已交代"
+    },
+    "d9": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d10": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d11": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": "「再假設」＋正比假設已交代"
+    },
+    "d12": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d13": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d14": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d15": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": "限定（長度為說明而選、理論計算量）在 d16 說出"
+    },
+    "d16": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7",
+        "context-edit-cost-by-position#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d18": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d19": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d21": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c1",
+        "context-edit-cost-by-position#c4"
+      ],
+      "verdict": "pass",
+      "note": "c1 限定：前述成本規則是標準服務（prefix cache 重用）下的情況；「論文另外提了一種做法」＋d22「改了中間，留下來的 token 快取仍能重用」完整交代 SCR 的內容，不必說出 SCR 名稱"
+    },
+    "d22": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c1"
+      ],
+      "verdict": "pass",
+      "note": "c1 限定：改動中間內容之後仍重用所有留下來的 token 的快取；「後面留下來的」是該情境的實際受益部分，未超出卡"
+    },
+    "r1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "r2": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "r3": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c1"
+      ],
+      "verdict": "pass",
+      "note": "快取限定在 r16、小結果直接放在 r19 說過"
+    },
+    "r5": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c3"
+      ],
+      "verdict": "pass",
+      "note": "後半「我們舉個例子」為轉場，把例子歸給我們，可接受"
+    },
+    "r5b": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "r6": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": "「假設」在句內，r5「我們舉個例子」"
+    },
+    "r8": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4",
+        "intermediate-results-out-of-context#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "r9": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "r10": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "「粗估」＋r5「我們舉個例子」交代為舉例；200 token×500 筆=100,000，c6 原文「首輪後進入上下文的結果是 100,000 token」"
+    },
+    "r11": {
+      "tag": "framing",
+      "refs": [
+        "intermediate-results-out-of-context#c5"
+      ],
+      "verdict": "pass",
+      "note": "「每過一關扛著大木箱」比喻工具結果之後每輪都要再讀（c5 大小乘剩餘輪數），未夾帶新事實"
+    },
+    "r12": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "c6 原文 48,600、約 19 倍；驗算 9×(5,000+400)=48,600，945,000/48,600≈19.4"
+    },
+    "r14": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c8",
+        "intermediate-results-out-of-context#c7",
+        "intermediate-results-out-of-context#c3"
+      ],
+      "verdict": "pass",
+      "note": "比較對象（只用 typed tools＝Tool-only）與 PTC（寫程式呼叫工具）已講明"
+    },
+    "r14b": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c9"
+      ],
+      "verdict": "pass",
+      "note": "已改用「論文」，無內部用語"
+    },
+    "r16": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "r18": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c12",
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "r19": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c12",
+        "intermediate-results-out-of-context#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s2": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s3": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s4": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s5": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s6": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s7": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s8": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c7",
+        "skillstate-state-replaces-history#c5"
+      ],
+      "verdict": "pass",
+      "note": "c7：state_patch 把 shelf_42 設成 null、動作 Ship item_12 shelf_42、shelf_43 維持 item_9；c5：沒提到的 key 維持原樣。「清空」是世界層的白話（貨架空了），c5 的精確語意是把 key 從狀態整個刪除，畫面 shelf_42 那格消失已正確呈現，不構成更強說法"
+    },
+    "s11": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c9"
+      ],
+      "verdict": "pass",
+      "note": "「每步算一單位」已帶出簡化限定"
+    },
+    "s11b": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c9",
+        "skillstate-state-replaces-history#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s14": {
+      "tag": "framing",
+      "refs": [
+        "discard-history-relevance-at-the-time#c8",
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": "轉場提問；「不一定」由 s15–s17 的 c9 實測支撐"
+    },
+    "s15": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s16": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s17": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": "c9：標準差放大 7 倍（比較對象 T=10，見 s16）；「時好時壞、越來越難預測」是標準差放大的白話解釋，未超出卡"
+    },
+    "s18": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c4",
+        "discard-history-relevance-at-the-time#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s19": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s20": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s21": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s22": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s23": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s24": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "s25": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c15"
+      ],
+      "verdict": "pass",
+      "note": "以選項呈現，未宣稱較優，符合 blog 推論強度"
+    },
+    "k1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "「最常按的那顆按鈕」為口語渲染，無數據"
+    },
+    "k2": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k3": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": "卡為「第二型糖尿病」，旁白簡稱「糖尿病」不改變意思"
+    },
+    "k5": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c3",
+        "relevance-vs-redundancy-compression#c6",
+        "relevance-vs-redundancy-compression#c9"
+      ],
+      "verdict": "pass",
+      "note": "skill「預先寫好、需要時載入的操作手冊」為前置定義性說明，與 c3（skill 被載入的當下）、c6/c9（SkillZip 瞄準演化型 skill）不衝突"
+    },
+    "k5b": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c3"
+      ],
+      "verdict": "pass",
+      "note": "c3 原意：配合未來任何同類問題、被載入時不知道會被問什麼"
+    },
+    "k7": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k8": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k9": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k10": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k11": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k12": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c4",
+        "subagent-boundary-lossy-handoff#c1"
+      ],
+      "verdict": "pass",
+      "note": "改標 card_claim：每次交接都有損對應 c4/c1"
+    },
+    "k13": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k14": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k15": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k16": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k17": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k18": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c7",
+        "subagent-boundary-lossy-handoff#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k19": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "k20": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c3"
+      ],
+      "verdict": "pass",
+      "note": "限定「仍有三種情況該保留」在 k21"
+    },
+    "k21": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c3"
+      ],
+      "verdict": "pass",
+      "note": "c3 限定：不是全部都要折，文章列了仍該保留 subagent 的情況；旁白未說「三種」也不違反"
+    },
+    "z1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "z2": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "z3": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c13",
+        "intermediate-results-out-of-context#c12"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "z4": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1",
+        "discard-history-relevance-at-the-time#c7",
+        "relevance-vs-redundancy-compression#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "z4b": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "z5": {
+      "tag": "fixed_line",
+      "refs": [],
+      "verdict": "pass",
+      "note": "blog-2 固定句原文"
+    },
+    "m19": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11",
+        "context-chunk-keep-offload-compress-delete#c14",
+        "context-chunk-keep-offload-compress-delete#c7"
+      ],
+      "verdict": "pass",
+      "note": "c11 兩條限定完整：設定為 GPT-5.4、32K 上限；CLM 帶一份 skill（旁白作「操作說明」）且有 harness 提供的用量讀數（「看得到自己用了多少」）。「多拿了」對應 c11「帶有」、clm#c11「另外享有 harness 輔助」，未說對手確定沒有"
+    },
+    "r10a": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "20 token×20 個標題=400，c6 原文「只有 400 token 進上下文」"
+    },
+    "r10b": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "c6 假設（起始 5,000、之後 9 輪）與兩條限定（首輪 5,000 兩邊相同、忽略模型輸出）都說出"
+    },
+    "r14a": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c8",
+        "intermediate-results-out-of-context#c7"
+      ],
+      "verdict": "pass",
+      "note": "TheAgentCompany、未快取輸入 −97.6k→「將近十萬」取整未改意思（未超過）、輸出 +0.2k→「幾乎沒變」同 c7 措辭；比較對象 Tool-only（只用 typed tools）與 PTC 在前句 r14 講明"
+    },
+    "r14c": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c9"
+      ],
+      "verdict": "pass",
+      "note": "c9「可能、未直接驗證」限定完整說出"
+    },
+    "s21b": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": "已點名 SKILL.state 0.88；「保留歷史的對照組」＝Stateful 對照組（保留完整歷史），與限定一致"
+    },
+    "p5b": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": "決策表：要逐字原文 → 再看大小，與 c1 分支一致"
+    },
+    "p15": {
+      "tag": "prerequisite",
+      "refs": [
+        "clm-context-as-editable-file#c2"
+      ],
+      "verdict": "pass",
+      "note": "harness 定義對應 clm#c2「包在模型外面、負責跑 agent 迴圈與組裝每輪 context 的程式」；「你手上的 agent 工具背後都有」屬一般背景，未碰論文數字或比較"
+    },
+    "r11a": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "c6 原文：Tool-only 之後 9 輪合計約 945,000；驗算 9×(5,000+100,000)=945,000"
+    }
+  },
+  "screen": {
+    "context": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "上限": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "75%": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "整段換成摘要": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "100 條搜尋結果": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "#30": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "#31": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "#57": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "97 條要原文": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "全部壓成摘要": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "97 條原文被改寫": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "留": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "存檔": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "壓摘要": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "原地改": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "context-chunk-keep-offload-compress-delete#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "刪": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "之後要原文？": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "有多大？": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "常常小改？": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "grep": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "01・三個問題，五個去處": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "3 句帶走": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": ""
+    },
+    "留：任何改寫都可能失真": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "存檔：無損": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "壓摘要：省空間": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "重寫整盤：又貴又易錯": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "→ results.txt": {
+      "tag": "illustration",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": "通用存檔示意檔名"
+    },
+    "16×16": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "harness": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "組裝 context 的那層程式": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "缺：存檔": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "缺：原地編輯": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "02・把 context 變成一個檔案": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c2"
+      ],
+      "verdict": "pass",
+      "note": "02 為章節編號"
+    },
+    "Context Language Models": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "CLM": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Bash": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "規則定死": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "人設計的選單": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "計分板": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "163 次原地編輯": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "compact_turns()": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "37 次": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "ContextBench": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "只考管理": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "CLM 接近滿分": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "同一團隊設計": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c13"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "做不做得到": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c13"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "≠ 判斷該留什麼": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c13"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "操作範圍夠大": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "≠ 策略更聰明": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "GPT-5.4・上限 32K": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "prefix cache": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "KV cache": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "沿用": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "重算": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "A": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "B": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "C": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "只追加": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c5",
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "B′": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "20,000 tokens": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "改在 18,000": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "重算約 2,000": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "改在 2,000": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "重算約 18,000": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "差 9 倍": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Qwen3.6-27B": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "只追加 1.41": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "改中間 5.74": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "改開頭 10.81": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "×10¹⁴ FLOPs": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "7.7 倍": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "長度為說明而選": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "理論計算量 ≠ 實測延遲／帳單": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "穩定 → 前": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "常變 → 後": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "system prompt・長期筆記": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "已定案摘要": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "最近幾輪": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "04・別整份搬進來": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c12"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "每輪重送": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "每輪再付一次": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "快取：降單價，不減 token": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Is Bash All You Need?": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "typed tools：預先定義好的函式": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "GitLab": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "bug": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "500 個 issue": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "20 個符合": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "500 筆全進來": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "curl | jq | grep": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "20 行標題": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "之後 9 輪": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "≈ 945,000": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "≈ 48,600": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "約 19 倍": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "TheAgentCompany": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "未快取輸入 −97.6k": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "輸出 +0.2k": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "原文：「可能」": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "05・丟掉歷史，是一場賭注": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1"
+      ],
+      "verdict": "pass",
+      "note": "05 為章節編號"
+    },
+    "當下就能判斷相關性？": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "ReAct": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "推理": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "動作": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "觀察": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "SKILL.state": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "任務指令": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "結構化狀態": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "最新觀察": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "推理用完就丟": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "shelf_42: item_12": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "shelf_43: item_9": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "shelf_42: null": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c7",
+        "skillstate-state-replaces-history#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "1+2+…+10 = 55": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "1×10 = 10": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Gemini-3-Flash": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "論文自建的合成環境": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "T=10：0.90": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "T=200：0.74": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "標準差 ×7": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "軟體版本庫 T=25": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "保留歷史 0.94": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "SKILL.state 0.88": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "早期觀察": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "找不回來": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "能 → 只留狀態": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "沒把握 → 保留歷史": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "狀態＋一小段近期歷史": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "06・壓縮與交接，都會掉東西": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c12",
+        "subagent-boundary-lossy-handoff#c4"
+      ],
+      "verdict": "pass",
+      "note": "壓縮會遺漏（c12）、交接有損（subagent#c4）；06 為章節編號"
+    },
+    "LLMLingua": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "有當下問題 → 按相關性刪": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c1",
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "SkillZip": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "skill": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "代數": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "階乘規則": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "沒有當下問題 → 合併重複": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "城市名要 URL encode": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "第 3 輪": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "第 12 輪": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "subagent 邊界 = 有損交接": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "能退嗎？": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6",
+        "subagent-boundary-lossy-handoff#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "發票？": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6",
+        "subagent-boundary-lossy-handoff#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "可退貨": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6",
+        "subagent-boundary-lossy-handoff#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "發票：已開立，需先作廢": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6",
+        "subagent-boundary-lossy-handoff#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "折回單一 loop": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "$ search \"context\"": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "開場情境的示意指令，不涉論文"
+    },
+    "$ read doc_07.md": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "開場情境的示意指令，不涉論文"
+    },
+    "context 用量 22%": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "開場想像情境的量表讀數（h1「想像一下」），非數據、不歸因論文；註：h4 先到 90% 再於 h5 講 75% 觸發，情境 agent 未指明是 Codex 風格，不衝突"
+    },
+    "$ search \"cache\"": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "開場情境的示意指令"
+    },
+    "$ read notes.txt": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "開場情境的示意指令"
+    },
+    "context 用量 90%": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "開場想像情境的量表讀數（h1「想像一下」），非數據、不歸因論文；註：h4 先到 90% 再於 h5 講 75% 觸發，情境 agent 未指明是 Codex 風格，不衝突"
+    },
+    "context 用量 15%": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "開場想像情境的量表讀數（h1「想像一下」），非數據、不歸因論文；註：h4 先到 90% 再於 h5 講 75% 觸發，情境 agent 未指明是 Codex 風格，不衝突"
+    },
+    "模型": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "角色標籤"
+    },
+    "選單": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "壓縮": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "卸載": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "檢索": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "context 檔案": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "$ cat ...": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c8"
+      ],
+      "verdict": "pass",
+      "note": "示意用 Bash 讀 context 檔案，無具體內容，不像論文細節"
+    },
+    "[turn 1] ...": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "context 檔案內逐輪標記的簡化示意（卡上提到檔案帶 [[CTX_TURN …]] 類標記，clm#c15），未宣稱真實格式"
+    },
+    "$ python3 ...": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c8",
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": "「寫一小段程式」；c8 說可用 Bash 或 Python；python3 的 3 是指令名"
+    },
+    "removed #30 #31 #57": {
+      "tag": "illustration",
+      "refs": [
+        "clm-context-as-editable-file#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "sub-agent 1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "計分板的示意列，旁白未宣稱子 agent 數量"
+    },
+    "sub-agent 2": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "計分板的示意列"
+    },
+    "sub-agent 3": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "計分板的示意列"
+    },
+    "次原地編輯": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "def compact_turns():": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": "示意「自己定義輔助函數」，只露函式名"
+    },
+    "次呼叫": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "現有方法": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c6",
+        "context-chunk-keep-offload-compress-delete#c14"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "03・改在哪裡，計算量差好幾倍": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7",
+        "context-edit-cost-by-position#c1"
+      ],
+      "verdict": "pass",
+      "note": "已由「價差」改為「計算量」，符合理論計算量限定；03 為章節編號"
+    },
+    "+": {
+      "tag": "illustration",
+      "refs": [
+        "context-edit-cost-by-position#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "改中間": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "改開頭": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "1.41": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "5.74": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "10.81": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "標題含「bug」": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "list_issues()": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": "卡上為 gitlab_list_issues，示意簡寫"
+    },
+    "起始 5,000": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "→ issues.json": {
+      "tag": "illustration",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1",
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": "存檔後 context 只留指標的示意檔名，與 p7「→ results.txt」同一手法，不歸因論文"
+    },
+    "訂單：item_12": {
+      "tag": "card_claim",
+      "refs": [
+        "skillstate-state-replaces-history#c7"
+      ],
+      "verdict": "pass",
+      "note": "觀察「Customer ordered item_12.」"
+    },
+    "治療": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "病因": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "流行病學": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "糖尿病怎麼治療？": {
+      "tag": "card_claim",
+      "refs": [
+        "relevance-vs-redundancy-compression#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "代數？": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "階乘？": {
+      "tag": "illustration",
+      "refs": [
+        "relevance-vs-redundancy-compression#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "主 agent": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "退貨 agent": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6"
+      ],
+      "verdict": "pass",
+      "note": "k15 起說明為舉例"
+    },
+    "訂單原文": {
+      "tag": "illustration",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "摘要": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "單一 agent loop": {
+      "tag": "card_claim",
+      "refs": [
+        "subagent-boundary-lossy-handoff#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "先問三件事": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "改在後面": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c13"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "大的別整份搬進來": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c12"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "當下能判斷": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1",
+        "relevance-vs-redundancy-compression#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "相關性嗎？": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c1",
+        "relevance-vs-redundancy-compression#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "近期紀錄": {
+      "tag": "card_claim",
+      "refs": [
+        "discard-history-relevance-at-the-time#c15"
+      ],
+      "verdict": "pass",
+      "note": "混合做法的「一小段近期歷史」"
+    },
+    "完整文章／在說明欄": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "z5 固定句的收尾畫面標籤，無事實"
+    },
+    "刪哪段：題目已寫明": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c13"
+      ],
+      "verdict": "pass",
+      "note": "c13 指令已明講要刪哪段"
+    },
+    "能動手的範圍 ✓": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11"
+      ],
+      "verdict": "pass",
+      "note": "c11 限定：操作範圍夠大"
+    },
+    "會判斷該留什麼 ？": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c13",
+        "context-chunk-keep-offload-compress-delete#c11"
+      ],
+      "verdict": "pass",
+      "note": "c13：測的不是判斷該留什麼；以問號呈現未被證明，未說成「做不到」"
+    },
+    "≈ 100,000 token": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "c6 原文 100,000"
+    },
+    "≈ 400 token": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "c6 原文 400"
+    },
+    "起始 5,000・之後 9 輪": {
+      "tag": "illustration",
+      "refs": [
+        "intermediate-results-out-of-context#c6"
+      ],
+      "verdict": "pass",
+      "note": "c6 假設"
+    },
+    "整份": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c2"
+      ],
+      "verdict": "pass",
+      "note": "每輪把整份 context 重新送給模型"
+    },
+    "第 1～3 輪": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "跑道閘門的輪次標籤（第 1/2/3 輪），示意每輪重送，非數據"
+    },
+    "每輪重送一次": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "每一輪都再付一次錢": {
+      "tag": "card_claim",
+      "refs": [
+        "intermediate-results-out-of-context#c1"
+      ],
+      "verdict": "pass",
+      "note": "c1 原文「之後每一輪都要再付一次錢」"
+    },
+    "C 不必重算": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c1",
+        "context-edit-cost-by-position#c4"
+      ],
+      "verdict": "pass",
+      "note": "SCR 情境下：c1 限定「改動中間內容之後仍然重用所有留下來的 token 的快取」，C 屬留下來的 token。疑慮（非擋）：同一限定也寫「減少重新 prefill」而非「完全不必」；若要最保守可改「C 快取可重用」"
+    },
+    "快取照樣重用": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c1"
+      ],
+      "verdict": "pass",
+      "note": "c1 限定：仍然重用所有留下來的 token 的快取"
+    },
+    "同一團隊出的題": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c13"
+      ],
+      "verdict": "pass",
+      "note": "c13「由同一團隊設計」"
+    },
+    "C 還站著": {
+      "tag": "framing",
+      "refs": [
+        "context-edit-cost-by-position#c1"
+      ],
+      "verdict": "pass",
+      "note": "骨牌比喻：論文另提的服務端做法在改中間後，留下來的 token 快取仍可重用（c1 限定）；避免「不必重算」的絕對說法"
+    },
+    "第一輪": {
+      "tag": "framing",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": "閘門＝每一輪重送（r2 機制），只是輪次標號"
+    },
+    "第二輪": {
+      "tag": "framing",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": "閘門＝每一輪重送（r2 機制），只是輪次標號"
+    },
+    "第三輪": {
+      "tag": "framing",
+      "refs": [
+        "intermediate-results-out-of-context#c4"
+      ],
+      "verdict": "pass",
+      "note": "閘門＝每一輪重送（r2 機制），只是輪次標號"
+    },
+    "$ sed -i ...": {
+      "tag": "card_claim",
+      "refs": [
+        "clm-context-as-editable-file#c2"
+      ],
+      "verdict": "pass",
+      "note": "CLM 用 Bash 直接編輯 context 檔（m4 旁白）；指令只示意編輯動作"
+    },
+    "沒變也要重算": {
+      "tag": "card_claim",
+      "refs": [
+        "context-edit-cost-by-position#c1"
+      ],
+      "verdict": "pass",
+      "note": "d10 旁白「就算 C 一個字都沒變」；prefix cache 改前面後面全部重算"
+    },
+    "GPT-5.4・32K・附操作說明＋用量顯示": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c11"
+      ],
+      "verdict": "pass",
+      "note": "c11 兩條限定：GPT-5.4、32K；skill（操作說明）＋harness 用量讀數"
+    },
+    "原文？多大？": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": "c1 前兩個判斷：之後要不要逐字原文、有多大"
+    },
+    "常小改？": {
+      "tag": "card_claim",
+      "refs": [
+        "context-chunk-keep-offload-compress-delete#c1"
+      ],
+      "verdict": "pass",
+      "note": "c1「結構固定、常常只改一小處的，原地編輯」"
+    }
+  },
+  "warmup_map": [
+    {
+      "step": "100 條搜尋結果，#30/#31/#57 沒用，只能全壓 → 97 條原文被改寫；CLM 寫小程式只刪 3 條",
+      "card": "clm-context-as-editable-file#c5",
+      "ok": true
+    },
+    {
+      "step": "三問題五去處與理由",
+      "card": "context-chunk-keep-offload-compress-delete#c1 context-chunk-keep-offload-compress-delete#c3",
+      "ok": true
+    },
+    {
+      "step": "16×16 數獨每回合改一格",
+      "card": "context-chunk-keep-offload-compress-delete#c8 context-chunk-keep-offload-compress-delete#c3",
+      "ok": true
+    },
+    {
+      "step": "只會摘要的 harness 缺存檔與原地編輯",
+      "card": "context-chunk-keep-offload-compress-delete#c5",
+      "ok": true
+    },
+    {
+      "step": "[A B C] 追加 vs 改 B → B′、C 重算",
+      "card": "context-edit-cost-by-position#c5",
+      "ok": true
+    },
+    {
+      "step": "20,000 token，改在 18,000 vs 2,000 → 重算 2,000 vs 18,000、9 倍（正比假設）",
+      "card": "context-edit-cost-by-position#c9",
+      "ok": true
+    },
+    {
+      "step": "GitLab 500 issue／20 符合；200／20 token、之後 9 輪 → 945,000 vs 48,600、約 19 倍",
+      "card": "intermediate-results-out-of-context#c4 intermediate-results-out-of-context#c6",
+      "ok": true
+    },
+    {
+      "step": "倉儲 shelf_42 → null，shelf_43 不動",
+      "card": "skillstate-state-replaces-history#c7 skillstate-state-replaces-history#c5",
+      "ok": true
+    },
+    {
+      "step": "10 步：1+…+10＝55 vs 10",
+      "card": "skillstate-state-replaces-history#c9",
+      "ok": true
+    },
+    {
+      "step": "代數題刪掉階乘規則 → 明天問階乘",
+      "card": "relevance-vs-redundancy-compression#c5",
+      "ok": true
+    },
+    {
+      "step": "URL encode 第 3、12 輪各一次 → 合併",
+      "card": "relevance-vs-redundancy-compression#c8",
+      "ok": true
+    },
+    {
+      "step": "退貨 agent 回「可退貨」，發票需作廢沒傳過來",
+      "card": "subagent-boundary-lossy-handoff#c6 subagent-boundary-lossy-handoff#c7 subagent-boundary-lossy-handoff#c8",
+      "ok": true
+    }
+  ],
+  "figures": []
+}

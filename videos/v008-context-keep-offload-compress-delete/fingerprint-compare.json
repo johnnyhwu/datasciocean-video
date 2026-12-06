@@ -1,0 +1,1 @@
+{"compared": [["v003-prompt-repetition", 0.02], ["v004-claude-code-loop", 0.08], ["v005-llm-verifier", 0.02], ["v006-bash-vs-typed-tools", 0.09], ["v007-videojev-candidate-scoring", 0.02]], "threshold": 0.6}
