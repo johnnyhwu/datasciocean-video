@@ -1,0 +1,7 @@
+{
+  "_draft": "成片審用草稿：只定標題與說明欄前三行；延伸閱讀連結、章節、標籤、三語與其餘欄位在 publish-prep 補齊",
+  "title": "Context 爆了怎麼辦？留、存檔、壓縮還是直接刪",
+  "description": "Agent 跑久了 context 一定會滿；但一滿就整段壓成摘要，可能把之後還要用的原文也一起改寫掉。\n這集用三個問題（之後要原文嗎？有多大？會一直小改嗎？），把一塊 context 分到五個去處：留、存檔、壓摘要、原地改、刪。\n我們也會看到：在一組示範長度下，改 context 開頭比只追加多出約 7.7 倍理論計算量；大結果整份搬進來，代價可差到約 19 倍；以及丟掉歷史、壓縮與交接時各會掉什麼。",
+  "thumbnail": "videos/v008-context-keep-offload-compress-delete/thumbs/A.png",
+  "video": "out/v008-context-keep-offload-compress-delete/deliver/v008-context-keep-offload-compress-delete-nomusic.mp4"
+}

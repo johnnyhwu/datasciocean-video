@@ -1,0 +1,20 @@
+{
+ "_todo": "長片尚未上傳：上傳長片後，把 long_video_url、說明欄的「▶ 完整動畫」連結與 related_video_note 補上真正的網址，再跑 short_upload.py",
+ "video": "out/v008-context-keep-offload-compress-delete/short/short-yt.mp4",
+ "title": "叫 AI 從 500 張問題單找 bug，要讀的量竟然差了 19 倍？ #Shorts",
+ "description": "模型沒有記憶：AI agent 每做一輪，都得把之前的對話和資料整包重讀一遍，這包就叫 context，塞進去的東西每一輪都要再付一次。\n比方說 500 張問題單裡只有 20 張含 bug：現成的查詢工具沒得挑，500 張整包丟回 context，之後每一輪都扛著這個大木箱；讓 AI 寫一小段程式先在外面篩好，只帶回 20 行標題。\n我們粗估再跑 9 輪（每張約 200 token、標題約 20 token、起始 5,000、不算模型輸出，代入公式計算）：整份倒進來約 945,000 token，只帶標題約 48,600，差了約 19 倍。有快取時重讀會便宜一些，但 token 數不變。\n不過，小的、每輪都要對照原文的，還是該留在 context；什麼該留、什麼該搬出去，完整動畫用三個問題講清楚。\n\n▶ 完整 13 分鐘動畫（留、存檔、壓縮還是直接刪）：\n（長片網址待補）\n\n#Shorts #AIAgent #LLM #ContextEngineering #DataSciOcean",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "Shorts",
+  "AI Agent",
+  "Context",
+  "Context Engineering",
+  "LLM",
+  "Token",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "long_video_url": "",
+ "related_video_note": "上傳後請在 YouTube Studio 把「相關影片（Related Video）」設為 v008 長片（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）"
+}

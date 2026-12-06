@@ -1,0 +1,68 @@
+{
+ "video": "v008-context-keep-offload-compress-delete",
+ "status": "成片",
+ "cards": [
+  "context-chunk-keep-offload-compress-delete",
+  "clm-context-as-editable-file",
+  "context-edit-cost-by-position",
+  "intermediate-results-out-of-context",
+  "skillstate-state-replaces-history",
+  "discard-history-relevance-at-the-time",
+  "relevance-vs-redundancy-compression",
+  "subagent-boundary-lossy-handoff"
+ ],
+ "wiki_commit": "fa5d7fa",
+ "approvals": {
+  "1": {
+   "at": "2026-12-04T15:22+08:00",
+   "note": "主控代理（代使用者）2026-12-04 指定主題與建議卡組，並授權一路完成至長片 1080p 成片驗收（不做 Short、不上傳、不 commit）"
+  },
+  "2": {
+   "at": "2026-12-04T15:31+08:00",
+   "note": "主控代理授權一路做到 1080p 成片；Agent 依建議定案包裝 A＋6 章 Dark Terminal Bento（待主控 Review）"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-04T15:22+08:00",
+   "note": "關卡 1：主控代理指派主題「Context 爆了怎麼辦？保留、外移檔案、壓縮還是直接刪？」跨卡合輯"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-04T15:22+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-04T15:31+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-04T15:31+08:00",
+   "note": "腳本估算 13.3 分；timeline/fonts 通過"
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-04T23:20+08:00",
+   "note": ""
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-06T16:57+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-06T17:01+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-12-06T17:01+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-12-06T17:01+08:00"
+}
