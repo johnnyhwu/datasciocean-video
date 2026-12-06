@@ -5,7 +5,7 @@ description: 把觀念卡做成 YouTube 講解影片的總流程。要做新影�
 
 # 做影片：總流程
 
-九個步驟、四個人審關卡，加上發布後的成效追蹤。每一步達到完成條件才能往下走。狀態記在 `videos/<id>/state.json`，用 `lib/state.py` 前進；沒有核准紀錄，它不讓你越過關卡。
+十個步驟、四個人審關卡，加上發布後的成效追蹤。每一步達到完成條件才能往下走。狀態記在 `videos/<id>/state.json`，用 `lib/state.py` 前進；沒有核准紀錄，它不讓你越過關卡。
 
 ## 1. 先看現在在哪
 
@@ -29,7 +29,7 @@ uv run python lib/state.py list
 | 7 | 合成 | `assemble` | 混入品牌音樂與音效、打包 | 響度、長度、格數檢查通過 | — |
 | 8 | 成片 | `assemble`（後半）＋本檔第 4 節 | 成片自檢；先做標題與縮圖草案（`publish-prep` 1、2 節）；**觀眾體驗自審最多 2 輪**；審查包 | 所有程式檢查通過；自審沒有 `must` | **關卡 3** |
 | 9 | 發布準備 | `publish-prep` | 標題、縮圖、三語說明、上傳成私人、寫出 `publish-receipt.json` | 使用者定稿；已上傳成私人 | **關卡 4** → 使用者說定版 → 排程（上一支的 5 天後 09:00） |
-| 10 | 衍生 Short | `make-short` | 針對本長片製作 35–50 秒 9:16 衍生 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）、上傳 YT Short 成私人、產出 `short/handoff.json` | 使用者 review Short OK；`handoff.json` 就緒 | Short 定版排程（主片後 +1 天 09:00）→ **整支影片任務結案**（部落格回補與 IG/Threads 發布交由根目錄主控代理） |
+| 10 | 衍生 Short | `make-short` | 針對本長片製作 45–55 秒（上限 58 秒）9:16 衍生 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）、上傳 YT Short 成私人、產出 `short/handoff.json` | 使用者 review Short OK；`handoff.json` 就緒 | Short 定版排程（主片後 +1 天 09:00）→ **整支影片任務結案**（部落格回補與 IG/Threads 發布交由根目錄主控代理） |
 | — | 已發布 | `retrospective` | 第 7、28 天抓成效；回顧 | — | — |
 
 **順序不能跳。** 三個最貴的教訓：

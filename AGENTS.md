@@ -131,7 +131,7 @@
   - 例子（v004）：審查員兩輪都說「我們認為」太多。這可以自己改寫解決：限定語每段只說一次，後面的句子承接。不該留到成片，再當成「規則要求」丟給使用者。
 - 句子不屬於任何查核標記，或需要卡上沒有的精確數字；
 - 想不出清楚的視覺舞臺或機制道具來把核心技術演透；
-- 要花錢、要上傳、要刪除使用者可能還要的檔案。
+- 未授權的付費外部 API（**Gemini TTS 已獲長期授權，可直接執行並於交付時回報總花費**）、要對外公開發布、或要刪除使用者可能還要的檔案。
 
 ## 要做什麼就讀什麼
 
@@ -152,7 +152,7 @@
 
 ```
 AGENTS.md                 本檔：頻道定位、硬性限制、工作原則
-.agents/skills/           make-video（總流程）＋每步一份 skill；retrospective（成效與回顧）
+.agents/skills/           make-video（總流程）＋每步一份 skill（含 make-short）；retrospective（單片留存復盤與頻道快照）
 .agents/agents/           子代理角色規格：fact-checker（查核員）、visual-checker（視覺檢查員）、ux-reviewer（觀眾體驗審查員）
 .agents/hooks.json        Antigravity 生命週期 hook 設定
 .agents/hooks/            protect_wiki.py：擋寫入 concept-wiki
@@ -160,17 +160,24 @@ concept-wiki/             submodule，唯讀
 config/                   style.json（版面、配色、字幕）、voice.json（TTS 聲音）、zh-cn-terms.yaml
 rules/                    卡格式、語速、固定句、發音、外部規則、研究結論；from-social-media/、from-podcast/ 是寫稿用的參考
 lib/                      kit.py（Manim 工具箱、錘錘、片尾動畫）、cards.py、state.py、tts_gemini.py、timeline.py、
-                          render.py、mix.py、sfx.py、package.py、upload.py、analytics.py、
+                          render.py、mix.py、sfx.py、package.py、upload.py、short_upload.py、analytics.py、
                           checks/（claims、fonts、sheet、seams、frames、filmstrip、stt、fingerprint、uxpack、board）
 assets/                   fonts/（OFL）、brand/logo.png、music-library.yaml 與 sfx-library.yaml（授權紀錄）；
                           music/、sfx/ 的音檔和 voice/ 不進 git
 secrets/                  YouTube 的 OAuth 憑證與授權（不進 git，不讀出）
 videos/<影片 ID>/          一支影片的文字產物：state.json、plan.md、design.md、script.json、factcheck.json、timeline.json、
-                          world.py、board.py（分鏡）、scenes.py、thumb.py、fingerprint.json、review/、upload.md、upload.json、d7.json、d28.json
-out/<影片 ID>/             音檔、渲染、成片（不進 git）
-state/                    inventory.md（題材庫存）、cards.yaml（卡的 waiting／unsuitable 與原因）
+                          world.py、board.py（分鏡）、scenes.py、thumb.py、fingerprint.json、review/、upload.md、upload.json、
+                          publish-receipt.json、short/（含 handoff.json）、d7.json、d28.json
+out/<影片 ID>/             音檔、渲染、成片、short/（不進 git）
+state/                    inventory.md（題材庫存）、cards.yaml、performance.json（跨平台快照供根目錄 analytics 讀取）
 docs/                     給人看的：環境、聲音錄音、YouTube 設定、吉祥物設計
 pre-plan/                 原始規劃書與研究報告（不動）
 ```
+
+## Worktree 環境與治理守則
+
+- **Worktree 並發環境**：在 `.worktrees/<task-slug>` 開工時，須初始化 `concept-wiki/` submodule（`git submodule update --init --remote`），並軟連結主 clone 的 `.env`、`secrets/`、`assets/music/`、`assets/sfx/`；執行 Manim 渲染時須帶 `DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib"`。移除 worktree 前先將 `out/<id>` 歸位回主 clone 並 `rm -f` 軟連結。
+- **跨 Repo 契約與成效分工**：`publish-receipt.json` 與 `short/handoff.json` 契約以根目錄 `docs/contracts.md` 為 SSOT；本 repo 保留 `retrospective`（單片留存對照場景）與 `state/performance.json` 採集，跨平台成效總分析由根目錄 `analytics` skill 執行。
+- **文件同步檢查點**：若本 PR 修改 skill、腳本或跨 repo 交接檔，須於同 PR 同步更新本檔 `AGENTS.md`。
 
 影片 ID 的格式是 `v<三位數>-<主題 slug>`，例如 `v001-rrf-rank-fusion`。
