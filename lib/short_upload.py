@@ -81,7 +81,8 @@ def plan(vid: str) -> tuple[Path, dict, dict, list[str]]:
         problems.append("標題超過 100 字元")
     if "#Shorts" not in title and "#shorts" not in title and "#Shorts" not in spec.get("description", ""):
         problems.append("標題或說明欄建議包含 #Shorts 標籤")
-    desc = spec.get("description", "")
+    from utm import tag_text_urls
+    desc = tag_text_urls(spec.get("description", ""), source="youtube_short", medium="description", campaign=vid)
     if len(desc.encode("utf-8")) > 5000:
         problems.append("說明欄超過 5000 bytes")
     body = {

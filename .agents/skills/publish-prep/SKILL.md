@@ -57,7 +57,7 @@ YTV_VIDEO=<id> PYTHONPATH=lib:videos/<id> uv run python -m manim -qh -s --media_
 
 1. 開頭兩三行：用承諾句改寫的摘要。
 2. 延伸閱讀，依序放：
-   - 我們的文章：`lib/cards.py` 輸出開頭的 `blog=`。
+   - 我們的文章：`lib/cards.py` 輸出開頭的 `blog=`（`lib/upload.py` 上傳時會自動依根目錄 `docs/contracts.md` 契約 6 附加標準 UTM，不需手打 query string；`publish-receipt.json` 的 `blog_url` 仍填乾淨原始網址）。
    - **原始論文**：使用者 2026-11-21：「除了放我的 post link 也可以放原始的 paper 或是 technical blog 的 link」。優先放正式發表版（ACL Anthology、OpenReview、期刊頁），再放 arXiv 摘要頁（`arxiv.org/abs/…`，不放 PDF 直連）。卡上有 arXiv 編號就用它；沒有的話，用卡上的方法全名和發表會議（常在 `sources[].article_title`）上網搜尋。
    - **官方技術部落格**：作者或機構有官方介紹文（例：Google Research、OpenAI 的 blog）才放，沒有就不放。不放第三方的解說文。
    - 只拿網址和標題來確認是同一篇：論文標題、會議要和卡對得上。**不讀它的內容**，影片內容還是只來自觀念卡。關卡 4 的審查包列出這些連結和查證方式，請使用者確認。
