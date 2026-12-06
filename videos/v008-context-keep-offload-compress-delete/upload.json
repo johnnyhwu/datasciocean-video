@@ -1,7 +1,44 @@
 {
-  "_draft": "成片審用草稿：只定標題與說明欄前三行；延伸閱讀連結、章節、標籤、三語與其餘欄位在 publish-prep 補齊",
-  "title": "Context 爆了怎麼辦？留、存檔、壓縮還是直接刪",
-  "description": "Agent 跑久了 context 一定會滿；但一滿就整段壓成摘要，可能把之後還要用的原文也一起改寫掉。\n這集用三個問題（之後要原文嗎？有多大？會一直小改嗎？），把一塊 context 分到五個去處：留、存檔、壓摘要、原地改、刪。\n我們也會看到：在一組示範長度下，改 context 開頭比只追加多出約 7.7 倍理論計算量；大結果整份搬進來，代價可差到約 19 倍；以及丟掉歷史、壓縮與交接時各會掉什麼。",
-  "thumbnail": "videos/v008-context-keep-offload-compress-delete/thumbs/A.png",
-  "video": "out/v008-context-keep-offload-compress-delete/deliver/v008-context-keep-offload-compress-delete-nomusic.mp4"
+ "title": "Context 爆了怎麼辦？留、存檔、壓縮還是直接刪",
+ "description": "Agent 跑久了 context 一定會滿；但一滿就整段壓成摘要，可能把之後還要用的原文也一起改寫掉。\n這集用三個問題（之後要原文嗎？有多大？會一直小改嗎？），把一塊 context 分到五個去處：留、存檔、壓摘要、原地改、刪。\n我們也會看到：在一組示範長度下，改 context 開頭比只追加多出約 7.7 倍理論計算量；大結果整份搬進來，代價可差到約 19 倍；以及丟掉歷史、壓縮與交接時各會掉什麼。\n\n延伸閱讀\n完整綜述文章：https://datasciocean.com/ai-concept/context-management/\nContext Language Models 解析：https://datasciocean.com/paper-intro/context-language-models/\nIs Bash All You Need? 解析：https://datasciocean.com/paper-intro/is-bash-all-you-need/\nSKILL.state 解析：https://datasciocean.com/paper-intro/skill-state/\nSkillZip 解析：https://datasciocean.com/paper-intro/skillzip/\n該不該拆 Subagent？：https://datasciocean.com/ai-concept/subagent-fold/\n\n章節\n0:00 Context 爆了\n1:07 三個問題，五個去處\n2:55 把 context 變成一個檔案\n4:33 改在哪裡，計算量差好幾倍\n6:24 又大又只用一點，別整份搬進來\n8:29 丟掉歷史，是一場賭注\n10:53 壓縮與交接，都會掉東西\n12:58 三句帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI",
+  "AI Agent",
+  "Context Engineering",
+  "Context 管理",
+  "LLM",
+  "KV Cache",
+  "Compaction",
+  "SKILL.state",
+  "SkillZip",
+  "Subagent",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "AI Agent Context Full? Keep, Offload, Compact, Edit, or Delete",
+   "description": "Run an AI agent long enough and its context window fills up. Auto-compacting everything into a summary can rewrite verbatim details you still need.\nIn this episode, we use three questions (need the original? how big? frequent small edits?) to sort every chunk into five places: keep, offload to file, compact, edit in place, or delete.\nWe also unpack why editing near the start costs ~7.7x more theoretical FLOPs than appending in a reference example, why pulling huge intermediate results into context can cost ~19x more, and what breaks when you drop history, compress skills, or hand off across subagents.\n\nFurther reading\nFull synthesis article: https://datasciocean.com/en/ai-concept/context-management/\nContext Language Models: https://datasciocean.com/en/paper-intro/context-language-models/\nIs Bash All You Need?: https://datasciocean.com/en/paper-intro/is-bash-all-you-need/\nSKILL.state: https://datasciocean.com/en/paper-intro/skill-state/\nSkillZip: https://datasciocean.com/en/paper-intro/skillzip/\nSubagent Fold: https://datasciocean.com/en/ai-concept/subagent-fold/\n\nChapters\n0:00 Context is full\n1:07 Three questions, five places\n2:55 Turning context into a file\n4:33 Why edit position multiplies compute\n6:24 Keep large intermediate results out of context\n8:29 Dropping history is a bet\n10:53 Compression and handoffs both lose details\n12:58 Three takeaways"
+  },
+  "zh-CN": {
+   "title": "Context 爆了怎么办？留、存档、压缩还是直接删",
+   "description": "Agent 跑久了 context 一定会满；但一满就整段压成摘要，可能把之后还要用的原文也一起改写掉。\n这集用三个问题（之后要原文吗？有多大？会一直小改吗？），把一块 context 分到五个去处：留、存档、压摘要、原地改、删。\n我们也会看到：在一组示范长度下，改 context 开头比只追加多出约 7.7 倍理论计算量；大结果整份搬进来，代价可差到约 19 倍；以及丢掉历史、压缩与交接时各会掉什么。\n\n延伸阅读\n完整综述文章：https://datasciocean.com/ai-concept/context-management/\nContext Language Models 解析：https://datasciocean.com/paper-intro/context-language-models/\nIs Bash All You Need? 解析：https://datasciocean.com/paper-intro/is-bash-all-you-need/\nSKILL.state 解析：https://datasciocean.com/paper-intro/skill-state/\nSkillZip 解析：https://datasciocean.com/paper-intro/skillzip/\n该不该拆 Subagent？：https://datasciocean.com/ai-concept/subagent-fold/\n\n章节\n0:00 Context 爆了\n1:07 三个问题，五个去处\n2:55 把 context 变成一个文件\n4:33 改在哪里，计算量差好几倍\n6:24 又大又只用一点，别整份搬进来\n8:29 丢掉历史，是一场赌注\n10:53 压缩与交接，都会掉东西\n12:58 三句带走"
+  }
+ },
+ "video": "out/v008-context-keep-offload-compress-delete/deliver/v008-context-keep-offload-compress-delete-nomusic.mp4",
+ "thumbnail": "videos/v008-context-keep-offload-compress-delete/thumbs/A.png",
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v008-context-keep-offload-compress-delete/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v008-context-keep-offload-compress-delete/deliver/subs.zh-CN.srt"
+  }
+ ]
 }
