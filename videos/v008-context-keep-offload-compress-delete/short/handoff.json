@@ -4,11 +4,10 @@
  "title": "叫 AI 從 500 張問題單找 bug，要讀的量竟然差了 19 倍？",
  "mp4_path": "out/v008-context-keep-offload-compress-delete/short/short-social.mp4",
  "duration_sec": 57.3,
- "long_video_url": "",
- "yt_short_url": "",
+ "long_video_url": "https://youtu.be/0D_heUeLSLk",
+ "yt_short_url": "https://youtube.com/shorts/1KtYFxRKbpQ",
  "ig_caption": "叫 AI 從 500 張問題單找 bug，做法不同，要讀的量竟然差了約 19 倍？\n\n關鍵在：模型沒有記憶，每一輪都要把之前的對話和資料（context）整包重讀，塞進去的東西每輪都要再付一次。\n現成工具沒得挑，500 張整包丟回來；讓 AI 寫段小程式先在外面篩好，只帶回 20 行標題。\n我們粗估再跑 9 輪：約 945,000 對 48,600 token。\n\n不過小的、要對照原文的，還是該留著。什麼該留、什麼該搬出去？完整動畫已上架 YouTube，搜「DataSci Ocean」或看主頁連結！\n\n#AI #LLM #AIAgent #DataSciOcean #機器學習",
  "threads_text": "叫 AI 從 500 張問題單找 bug，做法不同，要讀的量可以差約 19 倍。\n\n原因很白話：模型沒有記憶，每一輪都重讀整包 context。500 張整包丟回來，之後每輪都扛著；先在外面篩完、只帶回 20 行標題，我們粗估 9 輪下來是約 945,000 對 48,600 token。\n\n不過小的、要對照原文的還是該留著。完整動畫放留言區 👇",
- "threads_reply_text": "完整 13 分鐘動畫解說（留、存檔、壓縮還是直接刪）：\n（長片網址待補）",
- "created_at": "2026-12-06T20:00:00+08:00",
- "_todo": "長片與 YT Short 上傳後補 long_video_url、yt_short_url、threads_reply_text 網址"
+ "threads_reply_text": "完整 13 分鐘動畫解說（留、存檔、壓縮還是直接刪）：\nhttps://youtu.be/0D_heUeLSLk",
+ "created_at": "2026-12-06T20:00:00+08:00"
 }
