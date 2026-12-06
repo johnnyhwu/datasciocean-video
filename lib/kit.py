@@ -1415,6 +1415,66 @@ class Timed(MovingCameraScene):
                     continue
                 if np.min(np.linalg.norm(pts - c, axis=1)) < r * 0.9:
                     self.problems.append(f"{self.SID} t={self.t:.2f}s 線穿過圓點：{self._label(ln)} 經過 {self._label(d)}")
+        self._line_cross_check(Ln)
+
+    @staticmethod
+    def _seg_intersect(p1, p2, p3, p4):
+        """回傳兩條 2D 線段 (p1,p2) 與 (p3,p4) 的內部交點 (x, y)，無內部交點則回傳 None。"""
+        d1 = p2 - p1
+        d2 = p4 - p3
+        denom = d1[0] * d2[1] - d1[1] * d2[0]
+        if abs(denom) < 1e-8:
+            return None
+        diff = p3 - p1
+        t = (diff[0] * d2[1] - diff[1] * d2[0]) / denom
+        u = (diff[0] * d1[1] - diff[1] * d1[0]) / denom
+        if 0.02 < t < 0.98 and 0.02 < u < 0.98:
+            pt = p1 + t * d1
+            return float(pt[0]), float(pt[1])
+        return None
+
+    def _line_cross_check(self, Ln):
+        """連線交叉偵測（借鏡 Archify resolvedCrossovers）：抓出非同物件且非共享端點的連線交錯，
+        附精確交點座標與修復方向；刻意交叉（如對比 X 線）可於該線設 cross_ok = True。"""
+        if len(Ln) < 2:
+            return
+        samples = []
+        for ln, cr, k in Ln:
+            if cr:
+                continue
+            ends = np.array([ln.get_start()[:2], ln.get_end()[:2]])
+            pts = np.array([ln.point_from_proportion(u) for u in np.linspace(0.06, 0.94, 16)])[:, :2]
+            lo, hi = pts.min(axis=0), pts.max(axis=0)
+            samples.append((ln, k, ends, pts, lo, hi))
+        seen = self.__dict__.setdefault("_cross_seen", set())
+        for i in range(len(samples)):
+            la, ka, ea, pa, loa, hia = samples[i]
+            for j in range(i + 1, len(samples)):
+                lb, kb, eb, pb, lob, hib = samples[j]
+                if ka == kb:
+                    continue
+                if hia[0] < lob[0] or hib[0] < loa[0] or hia[1] < lob[1] or hib[1] < loa[1]:
+                    continue
+                # 跳過共享端點（正常 fan-in / fan-out 匯流或分岔）
+                if any(np.linalg.norm(p - q) < 0.14 for p in ea for q in eb):
+                    continue
+                hit = None
+                for si in range(len(pa) - 1):
+                    for sj in range(len(pb) - 1):
+                        hit = self._seg_intersect(pa[si], pa[si + 1], pb[sj], pb[sj + 1])
+                        if hit is not None:
+                            break
+                    if hit is not None:
+                        break
+                if hit is not None:
+                    key = (min(id(la), id(lb)), max(id(la), id(lb)))
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    self.problems.append(
+                        f"{self.SID} t={self.t:.2f}s 連線交叉 ({hit[0]:.2f}, {hit[1]:.2f})："
+                        f"{self._label(la)} × {self._label(lb)}（建議調整節點位置或改由另一側繞道；刻意交叉請設 cross_ok = True）"
+                    )
 
     def _balance(self, boxes):
         if not boxes or self.t < 0.5:
