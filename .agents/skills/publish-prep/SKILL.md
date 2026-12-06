@@ -115,7 +115,7 @@ uv run python lib/state.py approve <id> 4 --note "定案的標題；使用者的
 已上傳的影片不能換檔案，只能另外上傳一支私人影片。
 1. 先問使用者要不要上傳，這算一次新的上傳。
 2. 把 `upload-result.json` 改名成 `upload-result-old-<舊影片 ID>.json`。
-3. 重跑 `upload_draft.py`：章節時間通常變了。
+3. 重新核對 `upload.json` 內的章節時間戳（對應新成片的 `timeline.json`）。
 4. 照上面第 1～3 步上傳。
 
 舊的私人影片要刪掉的話，請使用者在 Studio 刪：`upload.py` 沒有刪除功能，專案也規定不能用別的方式呼叫 API。刪了之後，在舊紀錄檔加一行 `deleted`。
@@ -124,9 +124,9 @@ uv run python lib/state.py approve <id> 4 --note "定案的標題；使用者的
 
 API 做不到、要使用者在 Studio 手動做的：片尾畫面、自動配音、標題縮圖的 A/B 測試、刪除影片。
 
-## 7. 公開之後（排程時間到了，或使用者自己按了公開）
+## 6.5. 長片上傳排程定案後（立即執行，不必等到公開日）
 
-1. **寫出標準發布回執** `videos/<id>/publish-receipt.json`（供根目錄主控代理統一回補部落格 `youtubeVideos`，本 repo 不跨去改 `johnnyhwu.github.io`）：
+1. **寫出標準發布回執** `videos/<id>/publish-receipt.json`（完整 schema 見根目錄 `docs/contracts.md` 契約 1A，供根目錄 `distribute` skill 回補部落格 `youtubeVideos`，本 repo 絕不跨去改 `johnnyhwu.github.io`）：
    ```json
    {
      "schema_version": 1,
@@ -136,10 +136,13 @@ API 做不到、要使用者在 Studio 手動做的：片尾畫面、自動配�
      "url": "https://youtu.be/<youtube_id>",
      "duration": "<MM:SS>",
      "blog_url": "<cards.py 查到的來源部落格網址>",
+     "lang": "zh-tw",
      "published_at": "<ISO8601>"
    }
    ```
-2. **接續製作衍生 Short**：照 `.agents/skills/make-short/SKILL.md` 為本長片製作 35–50 秒 9:16 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）並產出 `short/handoff.json`。
+2. **接續製作衍生 Short**：照 `.agents/skills/make-short/SKILL.md` 為本長片製作 45–55 秒（上限 58 秒）9:16 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）並產出 `short/handoff.json`。
+
+## 7. 公開之後（排程時間到了，或使用者自己按了公開）
 
 `analytics.py --due` 碰到排程時間已過、狀態還沒改的影片會印提醒，照提醒做：
 
