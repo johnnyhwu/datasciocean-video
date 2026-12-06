@@ -1,200 +1,320 @@
 {
- "fetched_at": "2026-11-21T23:39+08:00",
- "from": "2026-10-22",
- "to": "2026-11-18",
+ "fetched_at": "2026-12-06T19:19+08:00",
+ "from": "2026-11-06",
+ "to": "2026-12-03",
  "channel": {
-  "views": 2171,
-  "estimatedMinutesWatched": 5592,
-  "subscribersGained": 25,
-  "subscribersLost": 8
+  "views": 2058,
+  "estimatedMinutesWatched": 5171,
+  "subscribersGained": 29,
+  "subscribersLost": 6
  },
  "traffic_sources": [
   {
    "source": "SUBSCRIBER",
-   "views": 585
+   "views": 626
   },
   {
    "source": "YT_SEARCH",
-   "views": 566
-  },
-  {
-   "source": "NO_LINK_OTHER",
-   "views": 309
+   "views": 527
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 258
+   "views": 296
+  },
+  {
+   "source": "NO_LINK_OTHER",
+   "views": 198
   },
   {
    "source": "PLAYLIST",
-   "views": 161
+   "views": 192
   },
   {
    "source": "EXT_URL",
-   "views": 147
+   "views": 109
   },
   {
    "source": "YT_CHANNEL",
-   "views": 82
+   "views": 72
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 63
+   "views": 34
   }
  ],
  "top_videos": [
   {
    "video_id": "eJCXFIoOwdw",
-   "views": 1324,
-   "minutes": 2515,
-   "avg_pct": 16.26,
-   "subs": 13,
+   "views": 1265,
+   "minutes": 2561,
+   "avg_pct": 17.73,
+   "subs": 20,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 13553,
+    "ctr": 0.037,
+    "days": 44
+   }
   },
   {
    "video_id": "VFHxKl2G2sM",
-   "views": 213,
-   "minutes": 685,
-   "avg_pct": 25.319999999999997,
-   "subs": 2,
+   "views": 178,
+   "minutes": 641,
+   "avg_pct": 30.39,
+   "subs": 4,
    "ours": null,
-   "reach": null
-  },
-  {
-   "video_id": "w_CjIY2uR1Q",
-   "views": 125,
-   "minutes": 365,
-   "avg_pct": 19.45,
-   "subs": 0,
-   "ours": null,
-   "reach": null
-  },
-  {
-   "video_id": "HTOAi-jne3s",
-   "views": 86,
-   "minutes": 435,
-   "avg_pct": 37.56,
-   "subs": 0,
-   "ours": null,
-   "reach": null
-  },
-  {
-   "video_id": "9ND6-oFY7zA",
-   "views": 63,
-   "minutes": 108,
-   "avg_pct": 19.49,
-   "subs": 0,
-   "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 2359,
+    "ctr": 0.0555,
+    "days": 44
+   }
   },
   {
    "video_id": "K5-6t1pHRwk",
-   "views": 60,
-   "minutes": 91,
-   "avg_pct": 30.94,
+   "views": 96,
+   "minutes": 81,
+   "avg_pct": 22.71,
    "subs": 1,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 1290,
+    "ctr": 0.0326,
+    "days": 44
+   }
   },
   {
-   "video_id": "vVW26HKH7n0",
-   "views": 47,
-   "minutes": 14,
-   "avg_pct": 10.8,
+   "video_id": "HTOAi-jne3s",
+   "views": 95,
+   "minutes": 319,
+   "avg_pct": 27.79,
    "subs": 0,
-   "ours": "v001-rrf-rank-fusion",
-   "reach": null
+   "ours": null,
+   "reach": {
+    "impressions": 1327,
+    "ctr": 0.0467,
+    "days": 44
+   }
   },
   {
    "video_id": "-VH4hu_pIoA",
-   "views": 44,
-   "minutes": 228,
-   "avg_pct": 44.39,
+   "views": 65,
+   "minutes": 260,
+   "avg_pct": 38.19,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 1200,
+    "ctr": 0.0383,
+    "days": 44
+   }
   },
   {
-   "video_id": "k4y9EpZ0m5s",
-   "views": 42,
-   "minutes": 170,
-   "avg_pct": 40.17,
+   "video_id": "w_CjIY2uR1Q",
+   "views": 60,
+   "minutes": 250,
+   "avg_pct": 30.4,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 1179,
+    "ctr": 0.045,
+    "days": 44
+   }
+  },
+  {
+   "video_id": "vVW26HKH7n0",
+   "views": 54,
+   "minutes": 23,
+   "avg_pct": 12.48,
+   "subs": 0,
+   "ours": "v001-rrf-rank-fusion",
+   "reach": {
+    "impressions": 358,
+    "ctr": 0.0363,
+    "days": 18
+   }
+  },
+  {
+   "video_id": "9ND6-oFY7zA",
+   "views": 42,
+   "minutes": 63,
+   "avg_pct": 18.52,
+   "subs": 0,
+   "ours": null,
+   "reach": {
+    "impressions": 792,
+    "ctr": 0.0606,
+    "days": 44
+   }
   },
   {
    "video_id": "jiwEsJ0CdfA",
-   "views": 38,
-   "minutes": 246,
-   "avg_pct": 44.27,
+   "views": 42,
+   "minutes": 310,
+   "avg_pct": 47.18,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 914,
+    "ctr": 0.0361,
+    "days": 44
+   }
   },
   {
    "video_id": "5sIwU7NlJZA",
-   "views": 31,
-   "minutes": 227,
-   "avg_pct": 45.28,
+   "views": 40,
+   "minutes": 214,
+   "avg_pct": 37.4,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 833,
+    "ctr": 0.042,
+    "days": 44
+   }
+  },
+  {
+   "video_id": "k4y9EpZ0m5s",
+   "views": 29,
+   "minutes": 91,
+   "avg_pct": 28.88,
+   "subs": 0,
+   "ours": null,
+   "reach": {
+    "impressions": 761,
+    "ctr": 0.0434,
+    "days": 44
+   }
   },
   {
    "video_id": "sy7jplrAnyc",
-   "views": 27,
-   "minutes": 138,
-   "avg_pct": 42.69,
+   "views": 22,
+   "minutes": 93,
+   "avg_pct": 35.53,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 704,
+    "ctr": 0.0412,
+    "days": 44
+   }
   },
   {
    "video_id": "pIHGZTxtpVk",
-   "views": 26,
-   "minutes": 147,
-   "avg_pct": 33.85,
+   "views": 21,
+   "minutes": 95,
+   "avg_pct": 35.48,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 623,
+    "ctr": 0.0385,
+    "days": 43
+   }
   },
   {
    "video_id": "mxnNAEBXT4U",
-   "views": 20,
-   "minutes": 55,
-   "avg_pct": 35.25,
+   "views": 18,
+   "minutes": 36,
+   "avg_pct": 30.06,
    "subs": 0,
    "ours": null,
-   "reach": null
-  },
-  {
-   "video_id": "3hjVnq1qFjU",
-   "views": 12,
-   "minutes": 116,
-   "avg_pct": 59.27,
-   "subs": 0,
-   "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 500,
+    "ctr": 0.028,
+    "days": 44
+   }
   },
   {
    "video_id": "Dgh1dhsUBZw",
    "views": 11,
-   "minutes": 45,
-   "avg_pct": 51.92,
+   "minutes": 25,
+   "avg_pct": 29.65,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 486,
+    "ctr": 0.0226,
+    "days": 42
+   }
+  },
+  {
+   "video_id": "3hjVnq1qFjU",
+   "views": 10,
+   "minutes": 84,
+   "avg_pct": 57.38999999999999,
+   "subs": 0,
+   "ours": null,
+   "reach": {
+    "impressions": 504,
+    "ctr": 0.0218,
+    "days": 42
+   }
+  },
+  {
+   "video_id": "0R6qYz9VAx8",
+   "views": 3,
+   "minutes": 9,
+   "avg_pct": 99.92,
+   "subs": 0,
+   "ours": "v003-prompt-repetition",
+   "reach": {
+    "impressions": 69,
+    "ctr": 0.0145,
+    "days": 9
+   }
   },
   {
    "video_id": "Vv3bWFj81cU",
-   "views": 2,
+   "views": 3,
    "minutes": 0,
-   "avg_pct": 27.949999999999996,
+   "avg_pct": 22.41,
    "subs": 0,
    "ours": null,
-   "reach": null
+   "reach": {
+    "impressions": 91,
+    "ctr": 0.022,
+    "days": 31
+   }
+  },
+  {
+   "video_id": "LU0D7S_APe4",
+   "views": 1,
+   "minutes": 0,
+   "avg_pct": 0,
+   "subs": 0,
+   "ours": "v005-llm-verifier",
+   "reach": {
+    "impressions": 42,
+    "ctr": 0.0,
+    "days": 5
+   }
+  },
+  {
+   "video_id": "YRKcy7ZuQ7E",
+   "views": 1,
+   "minutes": 0,
+   "avg_pct": 11.83,
+   "subs": 0,
+   "ours": "v002-cer-confidence-voting",
+   "reach": {
+    "impressions": 112,
+    "ctr": 0.0089,
+    "days": 14
+   }
+  },
+  {
+   "video_id": "h4YlnTnbUuI",
+   "views": 1,
+   "minutes": 1,
+   "avg_pct": 20.75,
+   "subs": 0,
+   "ours": "v004-claude-code-loop",
+   "reach": {
+    "impressions": 68,
+    "ctr": 0.0,
+    "days": 8
+   }
   }
  ],
  "ours_lifetime": [
@@ -202,22 +322,117 @@
    "video": "v001-rrf-rank-fusion",
    "title": "RRF 排名融合：一個公式、一個旋鈕、一個盲點",
    "published": "2026-11-16",
-   "days": 3,
-   "views": 47,
-   "estimatedMinutesWatched": 14,
-   "averageViewPercentage": 10.8,
+   "days": 18,
+   "views": 54,
+   "estimatedMinutesWatched": 23,
+   "averageViewPercentage": 12.48,
    "subscribersGained": 0,
    "traffic_sources": {
     "SUBSCRIBER": 36,
+    "NO_LINK_OTHER": 5,
+    "YT_SEARCH": 4,
     "RELATED_VIDEO": 4,
-    "NO_LINK_OTHER": 3,
-    "YT_SEARCH": 3,
-    "YT_OTHER_PAGE": 1
+    "YT_OTHER_PAGE": 2,
+    "EXT_URL": 2,
+    "YT_CHANNEL": 1
    },
    "subs_per_1k_views": 0.0,
-   "reach": null
+   "reach": {
+    "impressions": 358,
+    "ctr": 0.0363,
+    "days": 18
+   }
+  },
+  {
+   "video": "v002-cer-confidence-voting",
+   "title": "同一題問 AI 五次，答案不一樣，該信哪個？｜CER",
+   "published": "2026-11-22",
+   "days": 12,
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewPercentage": 11.83,
+   "subscribersGained": 0,
+   "traffic_sources": {
+    "YT_CHANNEL": 1
+   },
+   "subs_per_1k_views": 0.0,
+   "reach": {
+    "impressions": 112,
+    "ctr": 0.0089,
+    "days": 14
+   }
+  },
+  {
+   "video": "v003-prompt-repetition",
+   "title": "把問題貼兩次，AI 就變準了？｜Prompt Repetition",
+   "published": "2026-11-27",
+   "days": 7,
+   "views": 2,
+   "estimatedMinutesWatched": 9,
+   "averageViewPercentage": 99.92,
+   "subscribersGained": 0,
+   "traffic_sources": {
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 1,
+    "NO_LINK_OTHER": 0
+   },
+   "subs_per_1k_views": 0.0,
+   "reach": {
+    "impressions": 69,
+    "ctr": 0.0145,
+    "days": 9
+   }
+  },
+  {
+   "video": "v004-claude-code-loop",
+   "title": "Claude Code 沒有規劃器？它怎麼自己修 bug",
+   "published": "2026-11-28",
+   "days": 6,
+   "views": 1,
+   "estimatedMinutesWatched": 1,
+   "averageViewPercentage": 20.75,
+   "subscribersGained": 0,
+   "traffic_sources": {
+    "SUBSCRIBER": 1
+   },
+   "subs_per_1k_views": 0.0,
+   "reach": {
+    "impressions": 68,
+    "ctr": 0.0,
+    "days": 8
+   }
+  },
+  {
+   "video": "v005-llm-verifier",
+   "title": "AI 評審：做對和偷吃步，為什麼同分？｜LLM-as-a-Verifier",
+   "published": "2026-12-01",
+   "days": 3,
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "traffic_sources": {},
+   "subs_per_1k_views": null,
+   "reach": {
+    "impressions": 42,
+    "ctr": 0.0,
+    "days": 5
+   }
+  },
+  {
+   "video": "v006-bash-vs-typed-tools",
+   "title": "別再狂寫 AI 工具了！只給一個 Bash 更準又省 72% Token",
+   "published": "2026-12-04",
+   "days": 0,
+   "traffic_sources": {},
+   "subs_per_1k_views": null,
+   "reach": {
+    "impressions": 19,
+    "ctr": 0.0,
+    "days": 2
+   }
   }
  ],
- "reach_note": "reach 報表 0 份",
+ "reach_note": "reach 報表 56 份",
  "_note": "top_videos 的 ours 為空的是頻道轉型前的舊影片（程式教學）。曝光與點閱率來自 Reporting API 的 reach 報表（每天一份，累計）。"
 }
