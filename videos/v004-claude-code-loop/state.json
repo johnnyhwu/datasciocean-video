@@ -1,6 +1,6 @@
 {
  "video": "v004-claude-code-loop",
- "status": "發布準備",
+ "status": "已發布",
  "cards": [
   "claude-code-agentic-loop-and-tools",
   "claude-code-extension-and-context",
@@ -70,7 +70,14 @@
    "status": "發布準備",
    "at": "2026-11-24T06:30+08:00",
    "note": ""
+  },
+  {
+   "status": "已發布",
+   "at": "2026-12-06T19:20+08:00",
+   "note": ""
   }
  ],
- "finished_at": "2026-11-24T06:10+08:00"
+ "finished_at": "2026-11-24T06:10+08:00",
+ "published_at": "2026-11-28T09:00+08:00",
+ "url": "https://youtu.be/h4YlnTnbUuI"
 }
