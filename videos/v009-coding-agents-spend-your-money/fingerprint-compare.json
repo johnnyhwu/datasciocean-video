@@ -1,0 +1,1 @@
+{"compared": [["v004-claude-code-loop", 0.02], ["v005-llm-verifier", 0.08], ["v006-bash-vs-typed-tools", 0.02], ["v007-videojev-candidate-scoring", 0.09], ["v008-context-keep-offload-compress-delete", 0.02]], "threshold": 0.6}
