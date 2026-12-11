@@ -1,0 +1,2123 @@
+{
+ "sentences": {
+  "h1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "開場情境"
+  },
+  "h2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "日常痛點，無具體數據；計費錶為道具"
+  },
+  "h3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h4": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "反差提問"
+  },
+  "h5": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "直覺猜測，非論文結論"
+  },
+  "h6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1",
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": "「最大的一塊」對應 c1「帳單的主角是 cache read」；OpenHands 限定在 a8–a9 口語交代"
+  },
+  "h8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": "153.85 取整為「大約 154」，有「大約」，意思不變；畫面角落保留原值 153.85 : 1"
+  },
+  "h9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h11": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "a1": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "intro-1，{主題}=coding agent 的帳單"
+  },
+  "a2": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": "8 款、500 題人類專家篩過的 GitHub 任務、每題 4 次與 c2 一致；16,000 條軌跡在畫面"
+  },
+  "a6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c3"
+   ],
+   "verdict": "pass",
+   "note": "OpenHands、歷史對話與環境回饋原封往後傳"
+  },
+  "a7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1",
+    "agent-cost-cache-read-dominates#c3"
+   ],
+   "verdict": "pass",
+   "note": "第3輪：c1 結論性限定以口語交代一次（數字建立在 a6/a7 已介紹的 OpenHands 只增不減設計上、換架構不能直接搬）；樹狀搜尋／RAG／多代理三種架構屬列舉細節，放畫面即足夠。旁白未說得比卡更強"
+  },
+  "a10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": "四類 token 與 c4 一致"
+  },
+  "a14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a16": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場＋口頭交代舉例"
+  },
+  "a17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": "部落格舉例，旁白「假設」"
+  },
+  "a18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a20": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a21": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a22": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a23": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a24": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a25": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a26": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c6"
+   ],
+   "verdict": "pass",
+   "note": "部落格推論，語氣與卡同為直述"
+  },
+  "a27": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": "第2輪：已移除「從來不是」全稱，與卡上『帳單主角是 cache read 而不是 output』同強度；框架限定已在 a8–a9 口語交代"
+  },
+  "b1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "b2": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": "第2輪：旁白已交代「只畫出大致的形狀」，畫面『單一軌跡 astropy-7336』『形狀示意』皆有依據"
+  },
+  "b3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": "第2輪：visual 改為四根尖峰高度相近、不暗示哪種動作最貴，符合卡上只列動作類型不排序"
+  },
+  "b8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": "讀大檔、error log 屬工具回傳新內容→input，依卡上定義對應"
+  },
+  "b9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": "建新檔（產生腳本）、總結（agent 推理）→output，依卡上定義對應"
+  },
+  "b10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c10"
+   ],
+   "verdict": "pass",
+   "note": "第2輪：部落格推論，語氣同卡；剪刀剪任一根尖峰，不再綁定 error log 為最高"
+  },
+  "b12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": "五階段、以回合數計；Sonnet 4.5 屬細節規格限定，畫面小字已標"
+  },
+  "b13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": "33.53%→約三分之一，取整不改意思；分母為回合數（b12「改數回合」），Sonnet 4.5 在畫面"
+  },
+  "b14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": "30.37%→三成左右，取整不改意思"
+  },
+  "b15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": "33.53+30.37=63.90，卡上即寫『接近三分之二』"
+  },
+  "c1": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c3"
+   ],
+   "verdict": "pass",
+   "note": "「差好幾倍」由畫面平均 2 倍／極端 30 倍支撐，未超出卡；同模型前提已在 h9 交代"
+  },
+  "c3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c3",
+    "agent-cost-upfront-quote-unreliable#c14"
+   ],
+   "verdict": "pass",
+   "note": "扭蛋比喻見 quote#c14"
+  },
+  "c4": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "c5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": "混合效應迴歸限定在畫面小字"
+  },
+  "c6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": "第2輪：『最貴的兩組，停滯、甚至往下掉』同卡原文；第四根約第三根八成，與原圖右圖形狀一致、未誇大下滑"
+  },
+  "c8": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "交代形狀示意"
+  },
+  "c9": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "c10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c4"
+   ],
+   "verdict": "pass",
+   "note": "部落格推論，用「在我們看來」"
+  },
+  "c12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c14": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場"
+  },
+  "c15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": "第2輪：已刪『非常』，與卡上『檔案操作頻繁』同強度；畫面三款模型名同卡"
+  },
+  "c17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c22": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c23": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "生活比喻提問"
+  },
+  "d2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場"
+  },
+  "d3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": "「0 毫無關係、1 完全一致」為相關係數教科書性質；「顯著但很弱」來自 c4"
+  },
+  "d7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c5"
+   ],
+   "verdict": "pass",
+   "note": "引出 6.7%／11.1% 兩端例外"
+  },
+  "d8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c6"
+   ],
+   "verdict": "pass",
+   "note": "『找不找得到該改的程式碼』是卡上『程式碼定位、搜尋路徑』的簡化，未超出"
+  },
+  "d13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d15": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場提問"
+  },
+  "d16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": "第3輪：「到處翻檔案、跑現有的測試」為 grep/find/cat 與跑現有單元測試的口語化，細項在畫面；主詞為研究"
+  },
+  "d17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": "第3輪：「不能動手改」涵蓋禁止改 source code／建測試／commit（細項在畫面）；「報價單」對應回傳估價 JSON。附專家示範、每模型 3 次屬細節規格型限定，畫面有即可"
+  },
+  "d18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d20": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c11"
+   ],
+   "verdict": "pass",
+   "note": "已口頭交代只畫形狀；對照 fig11 方向正確"
+  },
+  "d22": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d23": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d24": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d25": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d26": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d27": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d28": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": "第3輪：分母口語說出（估價成本÷任務成本）；「有的只要 5%」＝GPT-5.2，模型名與 32% 在畫面"
+  },
+  "d29": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9",
+    "agent-cost-upfront-quote-unreliable#c10"
+   ],
+   "verdict": "pass",
+   "note": "第3輪：「兩倍多」對應 Sonnet 3.7 229%、Sonnet 4 209%，皆 >200%，取整正確；後半為 c10 評價原意"
+  },
+  "d31": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c14",
+    "agent-cost-high-spend-failure-signal#c3"
+   ],
+   "verdict": "pass",
+   "note": "扭蛋比喻出自 c14"
+  },
+  "d32": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e1": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e2": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c11",
+    "agent-cost-high-spend-failure-signal#c13",
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": "三招共同結論性限定：我們推導的設計、非論文實測，旁白口語交代"
+  },
+  "e4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c12"
+   ],
+   "verdict": "pass",
+   "note": "部落格舉例，旁白『舉個例子』"
+  },
+  "e9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": "traceback 相似度 > 90%（連 3 回合）與 8 美元預算上限，畫面已標並寫「例如」"
+  },
+  "e16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e20": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e21": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e22": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e23": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e24": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c16"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e26": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e27": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": "「一半以上」＝大於 50%；門檻式的「才讓」是 c17 允許條件的自然讀法"
+  },
+  "e28": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": "「不到兩成」＝低於 20%，寫法不同、意思相同"
+  },
+  "f1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "收尾轉場"
+  },
+  "f2": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c5",
+    "agent-cost-high-spend-failure-signal#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c1",
+    "agent-cost-upfront-quote-unreliable#c11"
+   ],
+   "verdict": "pass",
+   "note": "第2輪：『偏低』只套在模型上，符合卡上『幾乎所有模型都穩定地估太低』；回顧句省略『幾乎所有』屬可接受的摘要，前段 d 場已完整交代"
+  },
+  "f6": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "blog-1"
+  },
+  "f5b": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15",
+    "agent-cost-upfront-quote-unreliable#c10"
+   ],
+   "verdict": "pass",
+   "note": "新句：部落格判斷『精確前置定價做不到，改做動態預算控制／設定止損金額』與『估價比施工還貴不如直接開工』的口語回顧，未加新事實"
+  },
+  "b15b": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場預告；與 c11「階段轉換時（Explore→動手改 code）做 Context GC」一致，無新事實"
+  },
+  "e16b": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": "對應限定「閾值是起點而不是定論，要用自己的軌跡資料校準」"
+  },
+  "h7b": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": "cache read 定義同 c4「每一輪重新讀取已快取的歷史」"
+  }
+ },
+ "screen": {
+  "output": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "沒快取的 input": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "cache creation": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "cache read": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "單價最便宜": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "output 單價 ≈ cache read × 80": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "input : output = 153.85 : 1": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "數字不能直接搬": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "樹狀搜尋": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "RAG 式記憶": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "多代理協作": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "同模型・同一題・跑 4 次": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "平均 2 倍": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "極端 30 倍": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "8 款模型": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "500 題": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "SWE-bench Verified": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "OpenHands": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每題 ×4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "16,000 條軌跡": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "只增不減（append-only）": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "單輪程式推理": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "× 3500": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "多輪程式對話": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "× 1200": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "回顧 1 字 = 1 元": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": "部落格舉例，同場 a16/a17 旁白已說『舉個例子』『假設』"
+  },
+  "寫 1 字 = 80 元": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": "部落格舉例，同場 a16/a17 旁白已說『舉個例子』『假設』"
+  },
+  "15 萬字": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": "部落格舉例，同場 a16/a17 旁白已說『舉個例子』『假設』"
+  },
+  "15 萬元": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": "部落格舉例，同場 a16/a17 旁白已說『舉個例子』『假設』"
+  },
+  "500 字 × 80 元 = 4 萬元": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c7"
+   ],
+   "verdict": "pass",
+   "note": "部落格舉例，同場 a16/a17 旁白已說『舉個例子』『假設』"
+  },
+  "二次方成長": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "單一軌跡 astropy-7336": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "cache read 基線": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "讀大檔": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "建新檔": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "error log": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "總結": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "形狀示意": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "形狀示意標註"
+  },
+  "可預測・可迴避": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Claude Sonnet 4.5 的軌跡": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Fix 33.53%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Explore 30.37%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Setup 9.98%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Validate 16.59%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Closeout 9.53%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "≈ 2/3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "MinCost": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "LowerCost": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "UpperCost": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "MaxCost": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "混合效應迴歸，控制題目與模型": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "重複 view／modify ↑": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "鬼打牆": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "精準型": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5・GPT-5.2": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "冗餘型": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Qwen3-Coder・Kimi-K2・Claude Sonnet 4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "50% 重複": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "故障訊號": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "< 15 分": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "15 分～1 小時": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "> 1 小時": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Kendall τb = 0.32": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "95% 信賴區間 0.25～0.38": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "滿分 1": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": "相關係數上限為 1，教科書知識"
+  },
+  "6.7%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "11.1%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "改個名字": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "grep / find / cat ✓": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "跑現有測試 ✓": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "改 code ✗": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "建測試 ✗": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "commit ✗": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "附專家估價示範": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每模型各預測 3 次": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "最佳 0.39（Sonnet 4.5 output）": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "完美校準": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "估價成本 ÷ 任務成本": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.2 5%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Sonnet 4.5 32%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Sonnet 3.7 229%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Sonnet 4 209%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "估價比施工還貴": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "我們的設計": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c11",
+    "agent-cost-high-spend-failure-signal#c13",
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": "結論性限定標註"
+  },
+  "① Context 垃圾回收": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "150k": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c12"
+   ],
+   "verdict": "pass",
+   "note": "旁白 e8『舉個例子』"
+  },
+  "15k": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c12"
+   ],
+   "verdict": "pass",
+   "note": "旁白 e8『舉個例子』"
+  },
+  "可讀回": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "② 動作感知熔斷器": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "5 回合內同檔 > 80%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "測試未過": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "連 3 回合 traceback 相似 > 90%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "預算上限 例如 $8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "一頁總結": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "③ 風險分級＋動態預算": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15",
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.2 約 5%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "低": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "中": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "高": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "> 50%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "< 20%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "寫 1 個": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": "153.85 : 1 的 1"
+  },
+  "先讀約 154 個": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c1"
+   ],
+   "verdict": "pass",
+   "note": "153.85 取整，帶「約」"
+  },
+  "總和＝二次方成長": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "一半是重看重改": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": "50% 對同一檔案重複查看或修改"
+  },
+  "8 行裡 4 行（50%）": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c10"
+   ],
+   "verdict": "pass",
+   "note": "以捲軸 8 行標 4 行視覺化 50% 比例，非新數據"
+  },
+  "0＝毫無關係": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": "相關係數 0 的教科書意義"
+  },
+  "1＝完全一致": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": "相關係數 1 的教科書意義"
+  },
+  "最佳：Sonnet 4.5（output token）": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c1"
+   ],
+   "verdict": "pass",
+   "note": "最佳 0.39 為 Sonnet 4.5 output token 預測"
+  },
+  "實際一路超過報價": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c1",
+    "agent-cost-upfront-quote-unreliable#c11"
+   ],
+   "verdict": "pass",
+   "note": "系統性低估；不顯示金額"
+  },
+  "施工 100%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": "分母＝實際任務成本（100%）"
+  },
+  "5 回合裡 > 80% 碰同檔": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-high-spend-failure-signal#c13"
+   ],
+   "verdict": "pass",
+   "note": "測試未過條件另有畫面字"
+  },
+  "先派 GPT-5.2 偵察": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "估價開銷約 5%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c15",
+    "agent-cost-upfront-quote-unreliable#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "剩一半以上：整個 repo grep": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "剩不到兩成：只看局部": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-upfront-quote-unreliable#c17"
+   ],
+   "verdict": "pass",
+   "note": "低於 20%"
+  },
+  "cache read＝每輪重讀舊內容": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "500 題 SWE-bench Verified": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "一次真實執行": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-cost-cache-read-dominates#c9"
+   ],
+   "verdict": "pass",
+   "note": "c9 單一軌跡（astropy-7336）為實際執行軌跡"
+  }
+ },
+ "warmup_map": [
+  {
+   "step": "帳單四行",
+   "card": "agent-cost-cache-read-dominates#c4",
+   "ok": true
+  },
+  {
+   "step": "output 單價 ×80；cache read 最大；153.85:1",
+   "card": "agent-cost-cache-read-dominates#c1",
+   "ok": true
+  },
+  {
+   "step": "天平：回顧 1 元×15 萬字=15 萬元 vs 寫 500 字×80=4 萬元",
+   "card": "agent-cost-cache-read-dominates#c7",
+   "ok": true
+  },
+  {
+   "step": "雪球：回饋疊進下一輪→二次方",
+   "card": "agent-cost-cache-read-dominates#c6",
+   "ok": true
+  },
+  {
+   "step": "單一軌跡基線＋四根尖峰",
+   "card": "agent-cost-cache-read-dominates#c9",
+   "ok": false,
+   "note": "把 error log 畫成最高尖峰為卡上沒有的細節（b7）；旁白需交代形狀示意（b2）"
+  },
+  {
+   "step": "五階段色帶（加總 100.00）",
+   "card": "agent-cost-cache-read-dominates#c8",
+   "ok": true
+  },
+  {
+   "step": "扭蛋 4 次：平均 2 倍、極端 30 倍",
+   "card": "agent-cost-high-spend-failure-signal#c3",
+   "ok": true
+  },
+  {
+   "step": "四組成功率柱子：升→持平→下滑",
+   "card": "agent-cost-high-spend-failure-signal#c1",
+   "ok": true
+  },
+  {
+   "step": "同一檔案腳印圈",
+   "card": "agent-cost-high-spend-failure-signal#c1 / c4",
+   "ok": true
+  },
+  {
+   "step": "精準型 vs 冗餘型（50%）",
+   "card": "agent-cost-high-spend-failure-signal#c10",
+   "ok": true
+  },
+  {
+   "step": "人類難度三級、0.32、6.7%／11.1% 反例",
+   "card": "agent-cost-upfront-quote-unreliable#c4 / c5",
+   "ok": true
+  },
+  {
+   "step": "改名小便利貼牽出十幾個檔案",
+   "card": "agent-cost-upfront-quote-unreliable#c6",
+   "ok": true
+  },
+  {
+   "step": "估價員工具與禁止章、JSON 報價",
+   "card": "agent-cost-upfront-quote-unreliable#c3",
+   "ok": true
+  },
+  {
+   "step": "預測 vs 實際：最佳 0.39，點在對角線下方；理想路徑 vs 實際路徑",
+   "card": "agent-cost-upfront-quote-unreliable#c1 / c11 / c12",
+   "ok": true
+  },
+  {
+   "step": "估價成本÷任務成本 5%／32%／229%／209%",
+   "card": "agent-cost-upfront-quote-unreliable#c9 / c10",
+   "ok": true
+  },
+  {
+   "step": "Context GC 150k→15k、可讀回冰箱",
+   "card": "agent-cost-cache-read-dominates#c11 / c12 / c13",
+   "ok": true
+  },
+  {
+   "step": "熔斷三保險絲＋8 美元＋一頁總結",
+   "card": "agent-cost-high-spend-failure-signal#c13 / c14",
+   "ok": true
+  },
+  {
+   "step": "紅黃綠風險燈＋油表 >50% / <20%",
+   "card": "agent-cost-upfront-quote-unreliable#c15 / c16 / c17",
+   "ok": true
+  }
+ ],
+ "figures": [
+  {
+   "figure": "concept-wiki/wiki/figures/coding-agents-spend-your-money/fig3-accuracy-vs-cost.png（右圖）",
+   "sentences": [
+    "c5",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "ok": true,
+   "note": "方向正確：原圖 MinCost 為基準 0，LowerCost 最高、UpperCost 略低、MaxCost 再降。提醒動畫：①第一根（MinCost）要明顯最矮；②第三根不可高於第二根；③MaxCost 只是比第三根矮一截（原圖約 8 成），c7 visual『長到一半就停』若畫成一半高度會誇大下滑，建議稍矮即可。不標任何數字。｜第2輪：c7 visual 已改為第四根約第三根八成，OK"
+  },
+  {
+   "figure": "單一軌跡尖峰圖（無原圖，依 cache#c9 文字）",
+   "sentences": [
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9",
+    "b11"
+   ],
+   "ok": true,
+   "note": "第2輪：基線穩定上升＋四根動作尖峰（讀大檔、建新檔、error log、總結）高度相近不排序，符合 c9；b2 旁白已交代只畫形狀；無數字"
+  },
+  {
+   "figure": "concept-wiki/wiki/figures/coding-agents-spend-your-money/fig11-underestimation.png",
+   "sentences": [
+    "d20"
+   ],
+   "ok": true,
+   "note": "方向正確：點群落在對角線（完美校準）下方＝低估；旁白已交代只畫形狀，不標數字"
+  }
+ ]
+}

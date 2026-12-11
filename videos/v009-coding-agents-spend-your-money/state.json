@@ -1,0 +1,58 @@
+{
+ "video": "v009-coding-agents-spend-your-money",
+ "status": "合成",
+ "cards": [
+  "agent-cost-cache-read-dominates",
+  "agent-cost-high-spend-failure-signal",
+  "agent-cost-upfront-quote-unreliable"
+ ],
+ "wiki_commit": "12b3ce3",
+ "approvals": {
+  "1": {
+   "at": "2026-12-06T22:34+08:00",
+   "note": "使用者 2026-12-06 直接指定選題：agent-cost-cache-read-dominates、agent-cost-high-spend-failure-signal、agent-cost-upfront-quote-unreliable 三卡合輯，v006 v2 Bento 路線"
+  },
+  "2": {
+   "at": "2026-12-07T03:16+08:00",
+   "note": "使用者 2026-12-07：核准關卡 2，選包裝 A、保留第 05 章、同意先預測再揭曉開場與 3 處示意圖"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-06T22:34+08:00",
+   "note": "關卡 1：使用者 2026-12-06 指定以 concept-wiki 最新 3 張 agent-cost 觀念卡啟動 16:9 長片（之後做 Short，先不上傳）"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-06T22:34+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-07T03:16+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-07T03:21+08:00",
+   "note": ""
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-07T08:52+08:00",
+   "note": ""
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-08T16:43+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-08T16:43+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": ""
+}

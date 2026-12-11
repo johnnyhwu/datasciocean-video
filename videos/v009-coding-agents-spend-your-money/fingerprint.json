@@ -1,0 +1,29 @@
+{
+  "opening_mode": "先預測再揭曉：蓋住的帳單哪一行最大",
+  "skeleton": [
+    "predict_reveal_hook",
+    "cheapest_line_biggest_bill",
+    "predictable_cost_spikes",
+    "more_spend_not_better",
+    "upfront_quote_unreliable",
+    "run_time_controls",
+    "recap"
+  ],
+  "visual_devices": [
+    "收據機吐出被貼紙蓋住的帳單",
+    "天平 15 萬枚小藍幣對 500 枚大紅幣",
+    "雪球滾下坡每回合沾一層新雪",
+    "收據紙帶畫出心電圖尖峰",
+    "扭蛋機掉出長短懸殊的收據",
+    "檔案樹上越踩越深的腳印圈",
+    "難度貼紙與數線反例點",
+    "估價員頭盔與 JSON 報價單、理想路徑對實際路徑",
+    "電箱保險絲跳閘與油表探照燈"
+  ],
+  "title_pattern": "疑問＋反差否定",
+  "mechanism_character": "計費錶「小計」（計程車錶造型，數字視窗上兩顆 LED 眼睛）",
+  "fixed_lines": [
+    "intro-1",
+    "blog-1"
+  ]
+}
