@@ -1,0 +1,45 @@
+{
+ "title": "Coding Agent 的錢花去哪？最貴的不是寫 code",
+ "description": "叫 coding agent 修一個 bug，帳單上最大的一塊，不是單價大約貴 80 倍的 output（模型寫出來的程式碼），而是單價最便宜的 cache read：agent 每一輪都把讀過的舊內容從快取再讀一遍，模型每寫出 1 個 token，就要先讀進大約 154 個。\n這集用動畫拆開帳單：為什麼最便宜的變成最貴的、帳單上的尖峰從哪來、同一題跑四次花費能差到 30 倍（極端情況），以及花越多為什麼不代表做越好。\n最後我們也會看到：人和模型都沒辦法事先準確估價，模型還穩定地估太低；與其等報價，不如邊跑邊管。\n\n延伸閱讀\n完整文章：https://datasciocean.com/paper-intro/coding-agents-spend-your-money/\n原始論文（arXiv）：How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks\nhttps://arxiv.org/abs/2604.22750\n\n章節\n0:00 帳單哪一行最大\n1:10 最便宜的，變成最貴的\n3:18 帳單上的尖峰，猜得到\n4:42 花越多，不代表做越好\n6:29 為什麼沒辦法先報價\n9:14 算不準，就邊跑邊管\n11:52 三句帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI",
+  "AI Agent",
+  "Coding Agent",
+  "LLM",
+  "Token",
+  "Token 成本",
+  "Cache Read",
+  "Prompt Caching",
+  "SWE-bench",
+  "OpenHands",
+  "論文解讀",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "Where Does a Coding Agent's Money Go? It's Not Writing Code",
+   "description": "Ask a coding agent to fix a bug, and the biggest chunk of the bill isn't output (the code the model writes), which costs about 80x more per token. It's cache read, the cheapest item: every turn, the agent re-reads what it has already seen from the cache, so for every 1 token the model writes, it first reads in about 154.\nIn this episode, we take the bill apart with animation: why the cheapest item becomes the most expensive, where the spikes on the bill come from, how four runs of the same task can differ in cost by up to 30x (in extreme cases), and why spending more doesn't mean doing better.\nFinally, we'll see that neither people nor models can accurately estimate the cost in advance, and models consistently underestimate it; instead of waiting for a quote, manage it as it runs.\n\nFurther reading\nFull article (in Chinese): https://datasciocean.com/paper-intro/coding-agents-spend-your-money/\nPaper (arXiv): How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks\nhttps://arxiv.org/abs/2604.22750\n\nChapters\n0:00 Which line on the bill is biggest\n1:10 The cheapest becomes the most expensive\n3:18 The spikes on the bill are predictable\n4:42 Spending more doesn't mean doing better\n6:29 Why you can't get a quote up front\n9:14 Can't estimate it? Manage it as it runs\n11:52 Three takeaways"
+  },
+  "zh-CN": {
+   "title": "Coding Agent 的钱花去哪？最贵的不是写 code",
+   "description": "叫 coding agent 修一个 bug，账单上最大的一块，不是单价大约贵 80 倍的 output（模型写出来的代码），而是单价最便宜的 cache read：agent 每一轮都把读过的旧内容从缓存再读一遍，模型每写出 1 个 token，就要先读进大约 154 个。\n这集用动画拆开账单：为什么最便宜的变成最贵的、账单上的尖峰从哪来、同一题跑四次花费能差到 30 倍（极端情况），以及花越多为什么不代表做越好。\n最后我们也会看到：人和模型都没办法事先准确估价，模型还稳定地估太低；与其等报价，不如边跑边管。\n\n延伸阅读\n完整文章：https://datasciocean.com/paper-intro/coding-agents-spend-your-money/\n原始论文（arXiv）：How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks\nhttps://arxiv.org/abs/2604.22750\n\n章节\n0:00 账单哪一行最大\n1:10 最便宜的，变成最贵的\n3:18 账单上的尖峰，猜得到\n4:42 花越多，不代表做越好\n6:29 为什么没办法先报价\n9:14 算不准，就边跑边管\n11:52 三句带走"
+  }
+ },
+ "video": "out/v009-coding-agents-spend-your-money/deliver/v009-coding-agents-spend-your-money-nomusic.mp4",
+ "thumbnail": "videos/v009-coding-agents-spend-your-money/thumbs/A.png",
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v009-coding-agents-spend-your-money/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v009-coding-agents-spend-your-money/deliver/subs.zh-CN.srt"
+  }
+ ]
+}
