@@ -1,7 +1,7 @@
 {
  "video": "out/v009-coding-agents-spend-your-money/short/short-yt.mp4",
  "title": "叫 AI 修 bug，帳單最大一塊竟然不是寫 code？ #Shorts",
- "description": "叫 AI agent 修一個 bug，帳單上最大的一塊，不是單價最貴、比 cache read 貴約 80 倍的 output（模型寫出來的程式碼），而是單價最便宜的 cache read。\n原因很白話：agent 每做一輪，都要把之前的對話從快取整包再讀一遍，回合越多，要重讀的越長。\n我們來舉個例子：假設回顧一個字 1 元、寫一個字 80 元，回顧 15 萬字就花掉 15 萬，寫出 500 字程式碼才 4 萬——便宜的回顧反而贏了，因為它每一輪都在重複。\n在只增不減（append-only）的設計下（OpenHands），每寫 1 個 token，要先讀進約 154 個（input : output ≈ 153.85 : 1）。\n而且同一題跑四次，花費能差到 30 倍（極端情況），最貴的那幾次，成功率也沒比較高。錢到底燒在哪、又該怎麼管？完整動畫用三個問題講清楚。\n\n▶ 完整 12 分鐘動畫（Coding Agent 的錢花去哪？）：\n（長片上傳後補網址）\n\n#Shorts #AIAgent #CodingAgent #LLM #Token #DataSciOcean",
+ "description": "叫 AI agent 修一個 bug，帳單上最大的一塊，不是單價最貴、比 cache read 貴約 80 倍的 output（模型寫出來的程式碼），而是單價最便宜的 cache read。\n原因很白話：agent 每做一輪，都要把之前的對話從快取整包再讀一遍，回合越多，要重讀的越長。\n我們來舉個例子：假設回顧一個字 1 元、寫一個字 80 元，回顧 15 萬字就花掉 15 萬，寫出 500 字程式碼才 4 萬——便宜的回顧反而贏了，因為它每一輪都在重複。\n在只增不減（append-only）的設計下（OpenHands），每寫 1 個 token，要先讀進約 154 個（input : output ≈ 153.85 : 1）。\n而且同一題跑四次，花費能差到 30 倍（極端情況），最貴的那幾次，成功率也沒比較高。錢到底燒在哪、又該怎麼管？完整動畫用三個問題講清楚。\n\n▶ 完整 12 分鐘動畫（Coding Agent 的錢花去哪？）：\nhttps://youtu.be/5I4C5Tsczdc\n\n#Shorts #AIAgent #CodingAgent #LLM #Token #DataSciOcean",
  "language": "zh-TW",
  "category_id": 28,
  "tags": [
@@ -14,6 +14,6 @@
   "DataSci Ocean"
  ],
  "contains_synthetic_media": false,
- "long_video_url": "",
- "related_video_note": "上傳後請在 YouTube Studio 把「相關影片（Related Video）」設為 v009 長片（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）；long_video_url 與說明欄網址待長片上傳後補上"
+ "long_video_url": "https://youtu.be/5I4C5Tsczdc",
+ "related_video_note": "上傳後請在 YouTube Studio 把「相關影片（Related Video）」設為 v009 長片 https://youtu.be/5I4C5Tsczdc（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）"
 }
