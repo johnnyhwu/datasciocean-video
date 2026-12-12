@@ -34,6 +34,10 @@ MIN_LEAD_H = 24                   # 排程至少在 24 小時之後，留時間�
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
 SECRET = ROOT / "secrets/youtube_client_secret.json"
 TOKEN = ROOT / "secrets/youtube_token.json"
+# 永久防呆（使用者 2026-12-12，v009 曾誤傳到個人頻道）：長片與 Short 只能上傳到這個頻道。
+# service() 每次取得授權都會核對；不符就刪掉錯誤的 token 並中止，short_upload.py 也走同一個 service()。
+EXPECTED_CHANNEL_ID = "UCKzu0kgUsffUddIORpQFGtQ"
+EXPECTED_CHANNEL_NAME = "DataSci Ocean"
 
 
 def service():
@@ -50,11 +54,29 @@ def service():
         except Exception:
             creds = None                      # 測試狀態的授權 7 天過期：重新走一次授權
     if not creds or not creds.valid:
-        print("瀏覽器會開啟 Google 授權頁，請選擇頻道所屬的帳號並按同意。")
+        print(f"瀏覽器會開啟 Google 授權頁，請選擇「{EXPECTED_CHANNEL_NAME}」品牌帳戶並按同意。")
         creds = InstalledAppFlow.from_client_secrets_file(str(SECRET), SCOPES).run_local_server(port=0)
         TOKEN.write_text(creds.to_json())
         TOKEN.chmod(0o600)
-    return build("youtube", "v3", credentials=creds)
+    yt = build("youtube", "v3", credentials=creds)
+    check_channel(yt)
+    return yt
+
+
+def check_channel(yt):
+    """確認授權到的是 DataSci Ocean 頻道；不是就刪掉錯誤的 token 並中止，避免影片傳錯頻道。"""
+    items = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
+    got = [(c["id"], c["snippet"]["title"]) for c in items]
+    if any(cid == EXPECTED_CHANNEL_ID for cid, _ in got):
+        return
+    TOKEN.unlink(missing_ok=True)
+    actual = "、".join(f"「{t}」（{cid}）" for cid, t in got) or "（這個帳號底下沒有任何頻道）"
+    sys.exit(
+        "授權的 YouTube 頻道不對，已中止，沒有上傳或修改任何影片。\n"
+        f"  實際授權到的頻道：{actual}\n"
+        f"  必須是的頻道：「{EXPECTED_CHANNEL_NAME}」（{EXPECTED_CHANNEL_ID}）\n"
+        f"已刪除錯誤的授權檔 {TOKEN.relative_to(ROOT)}。請重跑同一個指令，在 Google 授權頁選擇「{EXPECTED_CHANNEL_NAME}」品牌帳戶（不是個人頻道）。"
+    )
 
 
 def taken_slots(skip):
