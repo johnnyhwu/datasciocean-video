@@ -1,0 +1,19 @@
+{
+ "video": "out/v010-always-on-agent-sleeps/short/short-yt.mp4",
+ "title": "主管三天後才按同意，AI 會不會再退一次款？ #Shorts",
+ "description": "AI 代理想退款，送出審批卡，主管卻三天後才按同意。\n這三天裡，客人等不及打給客服，錢早就被真人退掉了：訂單從 Day 1 的 paid、版本 v3，變成 Day 2 的 refunded、版本 v4。\nDay 4 同意一到，代理要是照樣去退，同一筆錢就退了兩次。這叫 TOCTOU：檢查和動手的時間點，脫節了。\n我們推出來的解法：送審時記下預期是 v3，後端對不上就回 409；代理醒來先被提醒過了 72 小時，自己重查。\n其實總共有四道防線，還有記憶過期、亂開口這些坑，完整動畫一次講清楚。\n\n▶ 完整 13 分鐘動畫（24 小時待命的 AI Agent，其實一直在睡覺？）：\nhttps://youtu.be/87eIsXwvh4I\n\n#Shorts #AIAgent #AlwaysOnAgent #LLM #TOCTOU #DataSciOcean",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "Shorts",
+  "AI Agent",
+  "Always-on Agent",
+  "LLM",
+  "TOCTOU",
+  "AI 資安",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "long_video_url": "https://youtu.be/87eIsXwvh4I",
+ "related_video_note": "上傳後請在 YouTube Studio 把「相關影片（Related Video）」設為 v010 長片 https://youtu.be/87eIsXwvh4I（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）"
+}

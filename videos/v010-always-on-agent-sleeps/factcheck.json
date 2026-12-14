@@ -1,0 +1,2139 @@
+{
+  "sentences": {
+    "h1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "業界現象開場，無數據"
+    },
+    "h2": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "反差提問"
+    },
+    "h3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c3"
+      ],
+      "verdict": "pass",
+      "note": "部落格推論；照卡直述，未加驗證語氣"
+    },
+    "h4": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "轉場；結論在 h5–h7 由 hub#c1 承接"
+    },
+    "h5": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h6": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": "鬧鐘響＝計時器到期"
+    },
+    "h6b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h7": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "h8": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "提問"
+    },
+    "h9": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "第 3 輪：章節預告提問"
+    },
+    "a1": {
+      "tag": "fixed_line",
+      "refs": [],
+      "verdict": "pass",
+      "note": "第 3 輪：intro-2，主題＝Always-on Agent，與模板相符"
+    },
+    "a4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a5": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a6": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4",
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": "成片審第 1 輪改寫：「等不到一句收到了就一直重送」＝c4 Webhook 等不到回應而逾時狂重試；「收到了」對應 c5 的 200 OK（a12 明講）；「代理一跑就是好一陣子」是天真寫法直接叫代理迴圈之所以等不到回應的口語渲染，未加數字。screen「一直重送」同 c4"
+    },
+    "a7": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a8": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": "「互相覆寫、重複寄信」是競態條件的通俗後果說明（卡上只寫競態條件），屬教科書級解釋、不涉論文數據，放行；關卡 3 可留意"
+    },
+    "a9": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a10": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a11": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「同一個事件編號只收一次」＝依 event_id 去重；先寫進資料表＝寫入一列"
+    },
+    "a12": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「收到了」是對 200 OK 的白話說明"
+    },
+    "a13": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "a15": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a16": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a16b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c6"
+      ],
+      "verdict": "pass",
+      "note": "卡上為「只有 important 的事件才立刻喚醒 Worker」，前提是叫醒主模型之前分流，語意一致"
+    },
+    "a17": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a18": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：已加「比方說」；舉例與卡上「短時間內連發好幾句話、批次合併成一個 Run」一致"
+    },
+    "a19": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "a20": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c2"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：照卡上「和環境觸發代理最大的差別」；被動觸發＝只會被動等 Webhook／Cron"
+    },
+    "a21": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "b1": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": "已說「舉個例子」"
+    },
+    "b2": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "b3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "b4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "b5": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "b6": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": "回收舉例；與卡上「動作不會重做」一致"
+    },
+    "b7": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「住進」是比喻"
+    },
+    "b8": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：小房間是比喻；單執行緒、專屬嵌入式 SQLite 照卡"
+    },
+    "b9": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：關燈、敲門是比喻；計費歸零、毫秒級喚醒照卡"
+    },
+    "b10": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：改成「比方說」的舉例寫法；一萬個／百分之一是舉例數字，對應卡上「大量常駐代理、同時只有少數在活動」的規模在商業成本上成立，沒有說得比卡強"
+    },
+    "c1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "轉場；「最容易翻車」為口語渲染"
+    },
+    "c2": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c5": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c5b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3",
+        "always-on-deferred-approval-toctou#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c6": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c7": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": "部落格舉例；已說「我們來看一個例子」"
+    },
+    "c8": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c9": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": "「等不及」為口語渲染"
+    },
+    "c10": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c11": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c12": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：已去掉「審批卡上」，內容照 toctou#c5"
+    },
+    "c13": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c14": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c15": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c6",
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": "成片審第 1 輪改寫：結論性限定 c6「原文沒有說明跨天狀態過期要怎麼處理」口語說出；原文所述延遲工具呼叫即 c3 的 Anthropic 做法，主詞歸屬成立；「本站推論」限定由 c15b 接著口語說出。無 screen"
+    },
+    "c16": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c8"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「連門都不進」＝不寫進 Inbox、不喚醒代理"
+    },
+    "c17": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c9"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「同一筆只收一次」是對冪等鍵的白話說明，未加新事實"
+    },
+    "c18": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c9"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「你拿的是舊版本，我不做」是對 409 Conflict 退回的白話說明"
+    },
+    "c19": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c10",
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "c20": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c11"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "c21": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "c22": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c6"
+      ],
+      "verdict": "pass",
+      "note": "照卡；卡上 c11 另提『只催辦不撤回仍會抵達』，c20–c21 以「或乾脆撤回」帶過，可接受"
+    },
+    "c23": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「做了收不回來的事」是硬副作用的白話；退錢、寫資料＝金流、寫入"
+    },
+    "c24": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：寄信、回訊息＝信件、溝通；知道過了多久＋自己再查＝注入時間＋喚醒重查"
+    },
+    "d1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "提問"
+    },
+    "d2": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c1"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：已拿掉 Anthropic 主詞，改用我們的口吻「第一條原則」（部落格考證）"
+    },
+    "d5": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d6": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c4",
+        "always-on-memory-anti-rot#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d7": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d8": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d9": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d10": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-memory-anti-rot#c8"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：已說「比方說」；週二→週四是自補例子，不像真實資料，與覆寫鏈機制一致"
+    },
+    "d11": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d12": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d13": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c9"
+      ],
+      "verdict": "pass",
+      "note": "「更有意思」為口語渲染"
+    },
+    "d14": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d15": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d15b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d16": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "d17": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e1": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c2"
+      ],
+      "verdict": "pass",
+      "note": "原作者解讀，主詞為 Rubric Labs"
+    },
+    "e2": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e5": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e6": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e7": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e8": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c4"
+      ],
+      "verdict": "pass",
+      "note": "「他們認為」主詞為論文方"
+    },
+    "e9": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e10": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e11": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e12": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e12b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e13": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e14": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e15": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e16": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e17": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "e18": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c10"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "e20": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c1",
+        "always-on-discernment-start-quiet#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f1": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f2": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f3b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f4": {
+      "tag": "card_claim",
+      "refs": [
+        "persistent-agent-goal-engineering#c9",
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": "部落格舉例，「經典例子」與卡上用詞一致；把獎勵駭客當目標偏移的例子是合理銜接"
+    },
+    "f5": {
+      "tag": "card_claim",
+      "refs": [
+        "persistent-agent-goal-engineering#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f6": {
+      "tag": "card_claim",
+      "refs": [
+        "persistent-agent-goal-engineering#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f7": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：已用「模擬」「假設」標明是假設情境（部落格舉例）"
+    },
+    "f7b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f8": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「它想做 X，但碰不到 Y」口語；設定檔不在它的箱子裡＝碰不到外層控制面的設定檔"
+    },
+    "f9": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7",
+        "always-on-security-insider-threat#c3"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "f10": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「箱子裡根本沒有金鑰」＝密鑰從頭到尾不進容器"
+    },
+    "f11": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "f12": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "f13": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8",
+        "always-on-security-insider-threat#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：「減輕」與卡上「防審批疲勞、大幅過濾低風險確認」相符"
+    },
+    "f14": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8",
+        "always-on-security-insider-threat#c6"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "f15": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f16": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f17": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "f18": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c12"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "g1": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "轉場"
+    },
+    "g2": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "g3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1",
+        "always-on-sleep-wake-event-inbox#c7",
+        "always-on-sleep-wake-event-inbox#c18"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "g4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c1",
+        "always-on-memory-anti-rot#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "g4b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c9",
+        "always-on-deferred-approval-toctou#c10",
+        "always-on-memory-anti-rot#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "g5": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c2",
+        "always-on-discernment-start-quiet#c1",
+        "always-on-security-insider-threat#c1"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：「最難」只套在判斷力上；權限那半句照 security#c1"
+    },
+    "g6": {
+      "tag": "fixed_line",
+      "refs": [],
+      "verdict": "pass",
+      "note": "blog-2"
+    },
+    "a20b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c2",
+        "always-on-sleep-wake-event-inbox#c8"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "c15b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c6"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪：「我們結合分散式系統實務推出來的」照卡上限定；畫面標「我們的推論」"
+    },
+    "d10b": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c8"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    }
+  },
+  "screen": {
+    "while True": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "呼應 h2 反差提問"
+    },
+    "成本": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "上下文視窗": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "睡著：0 token": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Always-on＝體感": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "休眠＝常態": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "回合（Run）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c1",
+        "always-on-sleep-wake-event-inbox#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "不重做": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "章節預告"
+    },
+    "不亂講話": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "章節預告"
+    },
+    "不被駭": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "章節預告"
+    },
+    "自己設鬧鐘": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Slack": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "GitHub": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "使用者": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "一直重送": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "當機掉單": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "競態條件": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "雜訊燒 token": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Event Inbox": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "資料表": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "event_id 去重": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "小模型分流": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "unimportant": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "important": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "唯一真相來源": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "只准一個 Worker": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "pending → 重試": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "3 句 → 1 個回合": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：a18 已說「比方說」"
+    },
+    "排程器 → 收件匣": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "同一個漏斗": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "容器被回收": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "持久化執行": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Step": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "檢查點": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "重播（Replay）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "× 1": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c15"
+      ],
+      "verdict": "pass",
+      "note": "回收舉例"
+    },
+    "Durable Object": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "單執行緒": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "休眠：計費 0": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "喚醒：毫秒級": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "10,000 個代理": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：b10 旁白已說「比方說」，畫面數字屬舉例"
+    },
+    "同時 1% 在動": {
+      "tag": "illustration",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": "第 2 輪：b10 旁白已說「比方說」，畫面數字屬舉例"
+    },
+    "權限 Hook": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "延遲工具呼叫": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "審批卡": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "核准＝新事件": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Day 1": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "paid": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "v3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Day 2": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "refunded": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "v4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Day 4": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "72 小時": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "TOCTOU": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Check": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Use": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "四道防線（我們的推論）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "409 Conflict": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "已經過了 72 小時": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c10",
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "撤回（Void）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "硬副作用：時效＋版本鎖": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "軟語境：注入時間＋重查": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "開銷爆炸": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "新舊打架": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "重複提醒": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "只存查不回來的東西": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "指標（Pointer）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "使用者指令：每次載入": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "索引先行": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "歷史發訊": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c6"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "過時覆寫鏈": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "做夢（Dreaming）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "淘汰過期條目": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "連續 3 次改期": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "唯讀鎖": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-memory-anti-rot#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "判斷力（Discernment）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "#engineering": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "沒權限": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "沒背景": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Design Doc": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "useless and embarrassing": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "RL：把任務輾過去": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "到處插嘴": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "該出手時漏接": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "發訊＝工具呼叫": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "最後文字＝內部筆記": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "保持沉默": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "請人類介入": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "精簡成果": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c5"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "沉默＝合法結果": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "責任車道（Lane）": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "感謝": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "糾正": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "已讀不回": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Recall：沒漏掉": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Precision：有閉嘴": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c10"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "從安靜起步": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-discernment-start-quiet#c11"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "500+ 隻 OpenClaw 常駐代理": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "傳統：防外賊": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "常駐代理：防內鬼": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c2"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "消滅所有 Bug": {
+      "tag": "card_claim",
+      "refs": [
+        "persistent-agent-goal-engineering#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Bug：0 ✓": {
+      "tag": "card_claim",
+      "refs": [
+        "persistent-agent-goal-engineering#c9"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "獎勵駭客（Reward Hacking）": {
+      "tag": "card_claim",
+      "refs": [
+        "persistent-agent-goal-engineering#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "Repo-Bot": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "惡意 Issue": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "外部 Proxy 注入": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "① 信任邊界拆分": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7",
+        "always-on-security-insider-threat#c3"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "② 沙盒＋憑證仲介": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7",
+        "always-on-security-insider-threat#c4"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "③ 雙模型分級審查": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "④ 獨立身分＋急停": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "一鍵斷電": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "權限：系統外部強制": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c1"
+      ],
+      "verdict": "pass",
+      "note": ""
+    },
+    "等人不出錯": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "第 3 輪：章節預告"
+    },
+    "記得對": {
+      "tag": "framing",
+      "refs": [],
+      "verdict": "pass",
+      "note": "第 3 輪：章節預告"
+    },
+    "處理器": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "200 OK＝收到了": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "專屬 SQLite": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-sleep-wake-event-inbox#c16"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "① 過期就擋": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c8"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "② 版本對不上就拒絕": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c9"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "預期 v3": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c9",
+        "always-on-deferred-approval-toctou#c5"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "③ 醒來先重查": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c10"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "④ 沒人按就撤卡": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-deferred-approval-toctou#c11"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "只能寫 /workspace": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "~/.ssh：deny・環境變數清空": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c7"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    },
+    "Agent Identity": {
+      "tag": "card_claim",
+      "refs": [
+        "always-on-security-insider-threat#c8"
+      ],
+      "verdict": "pass",
+      "note": "第 3 輪："
+    }
+  },
+  "warmup_map": [
+    {
+      "step": "while 迴圈空燒 → 失控",
+      "card": "always-on-sleep-wake-event-inbox#c3",
+      "ok": true
+    },
+    {
+      "step": "24 小時幾乎全睡、幾根 Run 亮條",
+      "card": "always-on-sleep-wake-event-inbox#c1",
+      "ok": true
+    },
+    {
+      "step": "四事故：重送、掉單、競態、雜訊",
+      "card": "always-on-sleep-wake-event-inbox#c4",
+      "ok": true
+    },
+    {
+      "step": "收件匣逐格解掉四事故",
+      "card": "always-on-sleep-wake-event-inbox#c5 always-on-sleep-wake-event-inbox#c6 always-on-sleep-wake-event-inbox#c7",
+      "ok": true
+    },
+    {
+      "step": "5 秒內 3 句話併成 1 個 Run（舉例，旁白說比方說）",
+      "card": "always-on-sleep-wake-event-inbox#c7",
+      "ok": true
+    },
+    {
+      "step": "取消會議＋點雞湯、容器回收、重播不重做（舉例）",
+      "card": "always-on-sleep-wake-event-inbox#c15",
+      "ok": true
+    },
+    {
+      "step": "一萬個代理同時 1% 在動（舉例，旁白說比方說）",
+      "card": "always-on-sleep-wake-event-inbox#c16",
+      "ok": true
+    },
+    {
+      "step": "Day 1 paid v3 → Day 2 refunded v4 → Day 4 72 小時後同意",
+      "card": "always-on-deferred-approval-toctou#c5 always-on-deferred-approval-toctou#c2",
+      "ok": true
+    },
+    {
+      "step": "四道防線：TTL、版本鎖 409、喚醒重查、跟進計時器撤回",
+      "card": "always-on-deferred-approval-toctou#c6 always-on-deferred-approval-toctou#c8 always-on-deferred-approval-toctou#c9 always-on-deferred-approval-toctou#c10 always-on-deferred-approval-toctou#c11",
+      "ok": true
+    },
+    {
+      "step": "週會週二 → 週四的覆寫鏈（舉例，僅畫面）",
+      "card": "always-on-memory-anti-rot#c8",
+      "ok": true
+    },
+    {
+      "step": "連續三次週五下午會議改期",
+      "card": "always-on-memory-anti-rot#c9",
+      "ok": true
+    },
+    {
+      "step": "#engineering 頻道硬寫 Design Doc",
+      "card": "always-on-discernment-start-quiet#c3",
+      "ok": true
+    },
+    {
+      "step": "三種合法收尾",
+      "card": "always-on-discernment-start-quiet#c5",
+      "ok": true
+    },
+    {
+      "step": "消滅所有 Bug → 刪 codebase",
+      "card": "persistent-agent-goal-engineering#c9",
+      "ok": true
+    },
+    {
+      "step": "Repo-Bot 四招（旁白標明模擬／假設）",
+      "card": "always-on-security-insider-threat#c7 always-on-security-insider-threat#c8",
+      "ok": true
+    }
+  ],
+  "figures": []
+}
