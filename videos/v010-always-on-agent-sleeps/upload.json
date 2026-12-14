@@ -1,0 +1,45 @@
+{
+ "title": "24 小時待命的 AI Agent，其實一直在睡覺？",
+ "description": "號稱 24 小時待命的 Always-on Agent，其實絕大部分時間都在休眠、不花任何 token；只有事件抵達或自己設的鬧鐘響了，才醒來做完一輪，然後馬上睡回去。\n這集用動畫拆開常駐代理的工程：所有事件先進收件匣、一次只讓一個 Worker 醒來；當機了不重做、睡著不花錢；主管三天後才按同意時，怎麼避免拿著過期的前提動手；記憶怎麼不放著爛；為什麼最難的是懂得閉嘴；以及資安為什麼要從防外賊轉向防內鬼。\n\n延伸閱讀\n完整文章：https://datasciocean.com/ai-concept/always-on-agents/\n\n章節\n0:00 它其實在睡覺\n0:55 一個收件匣，一次只醒一個\n2:59 當機不重做，睡著不花錢\n4:07 主管三天後才按同意\n6:53 記憶不能放著爛\n8:50 最難的是懂得閉嘴\n10:41 要防的是內鬼\n12:48 三句帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI",
+  "AI Agent",
+  "Always-on Agent",
+  "常駐代理",
+  "LLM",
+  "Event Inbox",
+  "Durable Execution",
+  "TOCTOU",
+  "Prompt Injection",
+  "AI 資安",
+  "Agent 記憶",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "The 24/7 AI Agent Is Actually Asleep Most of the Time?",
+   "description": "The Always-on Agent that's supposedly on call 24/7 actually spends most of its time asleep, using zero tokens; it only wakes up when an event arrives or an alarm it set for itself goes off, finishes one run, and goes right back to sleep.\nIn this episode, we take apart the engineering behind always-on agents with animation: every event goes into an inbox first, and only one Worker wakes up at a time; no redoing work after a crash, no cost while asleep; how to avoid acting on stale assumptions when a manager approves three days later; how to keep memory from rotting; why the hardest part is knowing when to stay quiet; and why security has to shift from guarding against outsiders to guarding against insiders.\n\nFurther reading\nFull article (in Chinese): https://datasciocean.com/ai-concept/always-on-agents/\n\nChapters\n0:00 It's actually asleep\n0:55 One inbox, one worker awake at a time\n2:58 No redoing after a crash, no cost while asleep\n4:06 The manager approves three days later\n6:52 Memory can't be left to rot\n8:49 The hardest part is knowing when to stay quiet\n10:40 Guard against the insider\n12:47 Three takeaways"
+  },
+  "zh-CN": {
+   "title": "24 小时待命的 AI Agent，其实一直在睡觉？",
+   "description": "号称 24 小时待命的 Always-on Agent，其实绝大部分时间都在休眠、不花任何 token；只有事件抵达或自己设的闹钟响了，才醒来做完一轮，然后马上睡回去。\n这集用动画拆开常驻代理的工程：所有事件先进收件匣、一次只让一个 Worker 醒来；当机了不重做、睡着不花钱；主管三天后才按同意时，怎么避免拿着过期的前提动手；记忆怎么不放着烂；为什么最难的是懂得闭嘴；以及资安为什么要从防外贼转向防内鬼。\n\n延伸阅读\n完整文章：https://datasciocean.com/ai-concept/always-on-agents/\n\n章节\n0:00 它其实在睡觉\n0:55 一个收件匣，一次只醒一个\n2:59 当机不重做，睡着不花钱\n4:07 主管三天后才按同意\n6:53 记忆不能放着烂\n8:50 最难的是懂得闭嘴\n10:41 要防的是内鬼\n12:48 三句带走"
+  }
+ },
+ "video": "out/v010-always-on-agent-sleeps/deliver/v010-always-on-agent-sleeps-nomusic.mp4",
+ "thumbnail": "videos/v010-always-on-agent-sleeps/thumbs/A.png",
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v010-always-on-agent-sleeps/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v010-always-on-agent-sleeps/deliver/subs.zh-CN.srt"
+  }
+ ]
+}

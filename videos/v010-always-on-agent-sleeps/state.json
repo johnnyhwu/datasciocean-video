@@ -1,0 +1,74 @@
+{
+ "video": "v010-always-on-agent-sleeps",
+ "status": "成片",
+ "cards": [
+  "always-on-sleep-wake-event-inbox",
+  "always-on-deferred-approval-toctou",
+  "always-on-memory-anti-rot",
+  "always-on-discernment-start-quiet",
+  "always-on-security-insider-threat",
+  "persistent-agent-goal-engineering"
+ ],
+ "wiki_commit": "60b77b3",
+ "approvals": {
+  "1": {
+   "at": "2026-12-12T23:59+08:00",
+   "note": "使用者 2026-12-12 指定 6 張 Always-on 卡（hub always-on-sleep-wake-event-inbox＋5 張），要求完整製作長片與 Short，上傳前停"
+  },
+  "2": {
+   "at": "2026-12-13T09:09+08:00",
+   "note": ""
+  },
+  "3": {
+   "at": "2026-12-14T21:17+08:00",
+   "note": "使用者 2026-12-14 明確同意成片與排程上傳"
+  },
+  "4": {
+   "at": "2026-12-14T21:17+08:00",
+   "note": "使用者 2026-12-14 明確授權 YouTube 長片(12/20 09:00)與 Short(12/21 09:00)排程上傳"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-12T23:59+08:00",
+   "note": "關卡 1：使用者 2026-12-12 直接指定 Always-on Agent 6 張新卡（hub＋5 張），要求完整製作長片＋Short，上傳前停"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-12T23:59+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-13T16:06+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-13T16:06+08:00",
+   "note": ""
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-13T16:06+08:00",
+   "note": ""
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-14T16:15+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-14T16:15+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-12-14T16:15+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-12-14T16:15+08:00"
+}

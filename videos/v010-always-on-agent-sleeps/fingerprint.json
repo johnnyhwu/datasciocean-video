@@ -1,0 +1,19 @@
+{
+  "opening_mode": "反直覺問題＋答案先給：24 小時待命的代理其實大多在睡",
+  "skeleton": ["counterintuitive_answer_hook", "event_inbox_single_worker", "durable_replay_hibernation", "deferred_approval_toctou", "memory_anti_rot", "discernment_silence", "insider_threat_defense", "recap"],
+  "visual_devices": [
+    "24 小時時間軸幾乎全紫、幾根 Run 亮條",
+    "四格事故欄被收件匣逐格打勾",
+    "收件匣門口去重彈回重複信、亮 200 OK",
+    "Step 方塊插檢查點旗子、重播跳過",
+    "100 格陣列只亮 1 格",
+    "Day 1/2/4 日曆時間軸＋訂單卡翻面＋審批卡裂開",
+    "四道閘門依序點亮",
+    "覆寫鏈串起兩張紙條、夢雲淘汰舊卡",
+    "聊天頻道硬貼 Design Doc、三扇收尾門",
+    "城堡由內往外炸、四支惡意箭被四道防線擋下"
+  ],
+  "title_pattern": "數字情境＋反直覺疑問",
+  "mechanism_character": "鬧鐘代理「小鬧」（鬧鐘造型、LED 眼睛會睡會醒會做夢）",
+  "fixed_lines": ["intro-2", "blog-2"]
+}
