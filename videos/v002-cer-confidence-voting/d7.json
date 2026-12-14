@@ -1,0 +1,70 @@
+{
+ "video": "v002-cer-confidence-voting",
+ "video_id": "YRKcy7ZuQ7E",
+ "window": "d7",
+ "from": "2026-11-22",
+ "to": "2026-11-28",
+ "fetched_at": "2026-12-14T21:21+08:00",
+ "totals": {
+  "views": 1,
+  "estimatedMinutesWatched": 0,
+  "averageViewDuration": 54,
+  "averageViewPercentage": 11.83,
+  "subscribersGained": 0,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0
+ },
+ "impressions_ctr": {
+  "impressions": 176,
+  "ctr": 0.0114,
+  "days": 20
+ },
+ "_ctr_note": "來自 Reporting API 的 reach 報表（發布至今累計）；None 表示報表還沒產生",
+ "traffic_sources": [
+  {
+   "source": "YT_CHANNEL",
+   "views": 1,
+   "minutes": 0
+  }
+ ],
+ "daily": [
+  {
+   "day": "2026-11-22",
+   "views": 1,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-23",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-24",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-25",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-26",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-27",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-28",
+   "views": 0,
+   "minutes": 0
+  }
+ ],
+ "retention": [],
+ "relative_retention": []
+}
