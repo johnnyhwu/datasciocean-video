@@ -1,6 +1,6 @@
 {
  "video": "v008-context-keep-offload-compress-delete",
- "status": "成片",
+ "status": "已發布",
  "cards": [
   "context-chunk-keep-offload-compress-delete",
   "clm-context-as-editable-file",
@@ -24,6 +24,10 @@
   "3": {
    "at": "2026-12-06T18:54+08:00",
    "note": ""
+  },
+  "4": {
+   "at": "2026-12-14T21:21+08:00",
+   "note": "補記：已於 2026-12-10 09:00 排程公開；使用者 2026-12-14 要求更新為已發布"
   }
  },
  "history": [
@@ -66,7 +70,19 @@
    "status": "成片",
    "at": "2026-12-06T17:01+08:00",
    "note": ""
+  },
+  {
+   "status": "發布準備",
+   "at": "2026-12-14T21:21+08:00",
+   "note": ""
+  },
+  {
+   "status": "已發布",
+   "at": "2026-12-14T21:21+08:00",
+   "note": ""
   }
  ],
- "finished_at": "2026-12-06T17:01+08:00"
+ "finished_at": "2026-12-06T17:01+08:00",
+ "published_at": "2026-12-10T09:00+08:00",
+ "url": "https://youtu.be/0D_heUeLSLk"
 }
