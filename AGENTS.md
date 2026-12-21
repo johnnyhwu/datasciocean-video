@@ -109,5 +109,5 @@ docs/             quality-benchmarks、working-principles、setup、voice-record
 ## Worktree 與跨 Repo 邊界
 
 - **Worktree**：在 `.worktrees/<task-slug>` 開工須 `git submodule update --init --remote` 初始化 `concept-wiki/`，並軟連結主 clone 的 `.env`、`secrets/`、`assets/music/`、`assets/sfx/`；Manim 渲染帶 `DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib"`。移除前先把 `out/<id>` 歸位回主 clone 並 `rm -f` 軟連結。
-- **跨 Repo 契約**：`publish-receipt.json` 與 `short/handoff.json` 以根目錄 `docs/contracts.md` 為 SSOT；本 repo 保留 `retrospective` 與 `state/performance.json` 採集，跨平台總分析由根目錄 `analytics` skill 執行。
+- **跨 Repo 契約**：`publish-receipt.json` 與 `short/handoff.json` 以根目錄 `docs/contracts.md` 為 SSOT；本 repo 保留 `retrospective` 與 `state/performance.json` 採集（`top_videos[].ours`：長片為影片 ID、衍生 Short 為 `<影片 ID> (short)`、轉型前舊片為 `null`），跨平台總分析由根目錄 `analytics` skill 執行。
 - **文件同步**：PR 若修改 skill、腳本或跨 repo 交接檔，須同 PR 更新本檔；新增細節優先寫進對應 skill 或 `docs/`，本檔只放定位、紅線與索引。

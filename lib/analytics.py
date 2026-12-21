@@ -16,6 +16,7 @@ GCP 專案要啟用兩個 API：YouTube Analytics API、YouTube Reporting API。
 """
 import argparse
 import json
+import re
 import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -43,6 +44,28 @@ def published():
             # 排程時間已過、狀態還沒改：照排程時間算（提醒：跑 state.py set <id> 已發布）
             print(f"提醒：{d.name} 已在 {r['scheduled_at']} 排程公開，請跑 state.py set {d.name} 已發布", file=sys.stderr)
             out.append((d.name, datetime.fromisoformat(r["scheduled_at"]).date(), r["video_id"]))
+    return out
+
+
+def _short_ids(short):
+    """一個 short/ 資料夾裡記過的 YouTube 影片 ID：upload-result.json 的 video_id、handoff.json 的 yt_short_url。
+    handoff.json 的 video_id 是主片的資料夾名稱（契約欄位），不是 YouTube ID，不能拿來對照。"""
+    ids = set()
+    res, hand = short / "upload-result.json", short / "handoff.json"
+    if res.exists():
+        ids.add(json.loads(res.read_text()).get("video_id"))
+    if hand.exists():
+        m = re.search(r"(?:/shorts/|youtu\.be/|[?&]v=)([\w-]{11})", json.loads(hand.read_text()).get("yt_short_url") or "")
+        ids.add(m and m.group(1))
+    return ids - {None, ""}
+
+
+def ours_by_id():
+    """YouTube 影片 ID → 我們的名稱：長片是 `<影片 ID>`，衍生 Short 是 `<影片 ID> (short)`。"""
+    out = {v: n for n, _, v in published()}
+    for short in sorted((ROOT / "videos").glob("*/short")):
+        for i in _short_ids(short):
+            out.setdefault(i, f"{short.parent.name} (short)")
     return out
 
 
@@ -190,7 +213,7 @@ def overview(days=28):
     q = lambda s, e, **kw: ya.reports().query(ids="channel==MINE", startDate=s.isoformat(), endDate=e.isoformat(), **kw).execute()
     row = lambda r: dict(zip([h["name"] for h in r["columnHeaders"]], r["rows"][0])) if r.get("rows") else {}
     chan = row(q(start, end, metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost"))
-    ours = {v: n for n, _, v in published()}
+    ours = ours_by_id()
     top = q(start, end, metrics="views,estimatedMinutesWatched,averageViewPercentage,subscribersGained", dimensions="video", sort="-views", maxResults=25)
     by_video = [dict(zip(["video_id", "views", "minutes", "avg_pct", "subs"], r), ours=ours.get(r[0])) for r in top.get("rows", [])]
     src = q(start, end, metrics="views", dimensions="insightTrafficSourceType", sort="-views")
@@ -217,7 +240,7 @@ def overview(days=28):
     out = {"fetched_at": datetime.now().astimezone().isoformat(timespec="minutes"), "from": start.isoformat(), "to": end.isoformat(),
            "channel": chan, "traffic_sources": [dict(zip(["source", "views"], r)) for r in src.get("rows", [])],
            "top_videos": by_video, "ours_lifetime": mine, "reach_note": reach_note,
-           "_note": "top_videos 的 ours 為空的是頻道轉型前的舊影片（程式教學）。曝光與點閱率來自 Reporting API 的 reach 報表（每天一份，累計）。"}
+           "_note": "top_videos 的 ours：長片是影片 ID，衍生 Short 是「影片 ID (short)」，為空的是頻道轉型前的舊影片（程式教學）。ours_lifetime 只含長片。曝光與點閱率來自 Reporting API 的 reach 報表（每天一份，累計）。"}
     (ROOT / "state/performance.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     with open(ROOT / "state/performance.jsonl", "a") as f:
         f.write(json.dumps(out, ensure_ascii=False) + "\n")
