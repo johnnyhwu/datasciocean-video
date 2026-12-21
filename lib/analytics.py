@@ -22,7 +22,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from paths import ROOT, video_dir  # noqa: E402
+from paths import ROOT, SHORT_DIRS, video_dir  # noqa: E402
 
 SCOPES = ["https://www.googleapis.com/auth/yt-analytics.readonly"]
 SECRET = ROOT / "secrets/youtube_client_secret.json"
@@ -48,7 +48,7 @@ def published():
 
 
 def _short_ids(short):
-    """一個 short/ 資料夾裡記過的 YouTube 影片 ID：upload-result.json 的 video_id、handoff.json 的 yt_short_url。
+    """一個 short/（或 short-2/）資料夾裡記過的 YouTube 影片 ID：upload-result.json 的 video_id、handoff.json 的 yt_short_url。
     handoff.json 的 video_id 是主片的資料夾名稱（契約欄位），不是 YouTube ID，不能拿來對照。"""
     ids = set()
     res, hand = short / "upload-result.json", short / "handoff.json"
@@ -60,12 +60,51 @@ def _short_ids(short):
     return ids - {None, ""}
 
 
+def _short_dirs():
+    """所有影片的衍生 Short 資料夾：short/，以及一長片拆 2 支時的 short-2/。"""
+    return sorted(d for name in SHORT_DIRS.values() for d in (ROOT / "videos").glob(f"*/{name}"))
+
+
 def ours_by_id():
-    """YouTube 影片 ID → 我們的名稱：長片是 `<影片 ID>`，衍生 Short 是 `<影片 ID> (short)`。"""
+    """YouTube 影片 ID → 我們的名稱：長片是 `<影片 ID>`，衍生 Short 是 `<影片 ID> (short)`，第 2 支是 `<影片 ID> (short-2)`。"""
     out = {v: n for n, _, v in published()}
-    for short in sorted((ROOT / "videos").glob("*/short")):
+    for short in _short_dirs():
         for i in _short_ids(short):
-            out.setdefault(i, f"{short.parent.name} (short)")
+            out.setdefault(i, f"{short.parent.name} ({short.name})")
+    return out
+
+
+def _short_published(short):
+    """這支 Short 的公開日期；還沒公開或沒上傳過回 None。upload-result.json 的 privacy 在排程公開後不會自己更新，所以先看排程時間。"""
+    p = short / "upload-result.json"
+    if not p.exists():
+        return None
+    r = json.loads(p.read_text())
+    if r.get("scheduled_at"):
+        return datetime.fromisoformat(r["scheduled_at"]).date()
+    if r.get("privacy") == "public" and r.get("uploaded_at"):
+        return datetime.fromisoformat(r["uploaded_at"]).date()
+    return None
+
+
+def related_video_warnings(sources, to, fetched_at, short_views=None):
+    """Short 已公開、長片卻沒有任何 Short 連結流量（SHORTS_CONTENT_LINKS）時，回傳要印的警告。
+
+    「相關影片」只能在 Studio 人工綁定，API 讀不到有沒有綁，只能從長片的流量反推；0 也可能只是 Short 觀看太少，所以是提醒、不是判定。
+    sources：{長片的影片 ID: {流量來源: 觀看數}}；to：數據涵蓋到哪一天；short_views：{Short 的 YouTube ID: 觀看數}，沒有就不印觀看數。
+    數據涵蓋不到的 Short（剛公開，或 d7 抓太早）不警告。"""
+    covered = min(date.fromisoformat(to), datetime.fromisoformat(fetched_at).date() - timedelta(days=LAG))
+    out = []
+    for short in _short_dirs():
+        vid, pub = short.parent.name, _short_published(short)
+        if vid not in sources or pub is None or pub > covered or sources[vid].get("SHORTS_CONTENT_LINKS"):
+            continue
+        yt = json.loads((short / "upload-result.json").read_text()).get("video_id", "")
+        n = (short_views or {}).get(yt)
+        seen = f"、觀看 {n} 次" if n is not None else ""
+        out.append(f"⚠️  {vid} ({short.name}) 已於 {pub.isoformat()} 公開{seen}，但長片的 Short 連結流量（SHORTS_CONTENT_LINKS）是 0："
+                   f"可能漏綁「相關影片」。請到 YouTube Studio 確認並補綁長片：https://studio.youtube.com/video/{yt}/edit"
+                   "（API 不能代設；已經綁好的話，就是 Short 觀看太少或片尾沒讓人點）")
     return out
 
 
@@ -240,7 +279,7 @@ def overview(days=28):
     out = {"fetched_at": datetime.now().astimezone().isoformat(timespec="minutes"), "from": start.isoformat(), "to": end.isoformat(),
            "channel": chan, "traffic_sources": [dict(zip(["source", "views"], r)) for r in src.get("rows", [])],
            "top_videos": by_video, "ours_lifetime": mine, "reach_note": reach_note,
-           "_note": "top_videos 的 ours：長片是影片 ID，衍生 Short 是「影片 ID (short)」，為空的是頻道轉型前的舊影片（程式教學）。ours_lifetime 只含長片。曝光與點閱率來自 Reporting API 的 reach 報表（每天一份，累計）。"}
+           "_note": "top_videos 的 ours：長片是影片 ID，衍生 Short 是「影片 ID (short)」（第 2 支是 (short-2)），為空的是頻道轉型前的舊影片（程式教學）。ours_lifetime 只含長片。曝光與點閱率來自 Reporting API 的 reach 報表（每天一份，累計）。"}
     (ROOT / "state/performance.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     with open(ROOT / "state/performance.jsonl", "a") as f:
         f.write(json.dumps(out, ensure_ascii=False) + "\n")
@@ -264,9 +303,20 @@ def show_overview(o):
         if m.get("traffic_sources"):
             print("      來源：", "、".join(f"{k} {v}" for k, v in list(m["traffic_sources"].items())[:5]))
     print(f"  {o.get('reach_note', '')}")
+    # 沒有 traffic_sources 的紀錄（舊格式）無從判斷，不當成 0
+    sources = {m["video"]: m["traffic_sources"] for m in o["ours_lifetime"] if "traffic_sources" in m}
+    for w in related_video_warnings(sources, o["to"], o["fetched_at"], {v["video_id"]: v["views"] for v in o["top_videos"]}):
+        print(w)
 
 
 def show(o):
+    show_window(o)
+    # 放在最後、而且沒有數據時也要印：觀看是 0 的長片，正是最需要檢查 Short 有沒有綁好的
+    for w in related_video_warnings({o["video"]: {s["source"]: s["views"] for s in o["traffic_sources"]}}, o["to"], o["fetched_at"]):
+        print(w)
+
+
+def show_window(o):
     t = o["totals"]
     print(f"{o['video']} {o['window']}（{o['from']} ～ {o['to']}，抓取 {o['fetched_at']}）")
     if not t:

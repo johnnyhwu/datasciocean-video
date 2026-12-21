@@ -10,6 +10,9 @@
     uv run python lib/short_upload.py <影片 ID> --schedule --go     # 真的排程
     uv run python lib/short_upload.py <影片 ID> --schedule --at 2026-12-06T09:00 --go
     uv run python lib/short_upload.py <影片 ID> --status            # 同步線上隱私與排程時間
+
+一長片拆 2 支 Short 時，第 2 支（videos/<id>/short-2/）的每個指令都加 `--n 2`；不加就是第 1 支（short/）。
+第 2 支預設排在主片公開後 +3 天 09:00，而且至少晚第 1 支 2 天。
 """
 from __future__ import annotations
 
@@ -23,25 +26,26 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import upload as base_upload  # noqa: E402
-from paths import ROOT, out_dir, video_dir  # noqa: E402
+from paths import ROOT, SHORT_DIRS, out_dir, video_dir  # noqa: E402
 
 PRIVACY = base_upload.PRIVACY  # "private"
 TZ = base_upload.TZ            # "Asia/Taipei"
-SHORT_LEAD_DAYS = 1            # 預設在主片公開後 1 天（+24h）09:00 發布，替長片二次點火
+SHORT_LEAD_DAYS = {1: 1, 2: 3}  # 第 n 支 Short 排在主片公開後幾天的 09:00：第 1 支二次點火，第 2 支隔 2 天、趕在下一支長片（+5 天）之前
 SLOT_HOUR = 9
 MIN_LEAD_H = 12
 
 
-def short_dir(vid: str) -> Path:
-    return video_dir(vid) / "short"
+def short_dir(vid: str, n: int = 1) -> Path:
+    return video_dir(vid) / SHORT_DIRS[n]
 
 
-def short_out_dir(vid: str) -> Path:
-    return out_dir(vid) / "short"
+def short_out_dir(vid: str, n: int = 1) -> Path:
+    return out_dir(vid) / SHORT_DIRS[n]
 
 
-def next_short_slot(vid: str) -> datetime:
-    """預設排在主片排程／發布日期的 +1 天 09:00（台北），且至少在現在起 MIN_LEAD_H 小時後。"""
+def next_short_slot(vid: str, n: int = 1) -> datetime:
+    """預設排在主片排程／發布日期的 +1 天（第 2 支 +3 天）09:00（台北），且至少在現在起 MIN_LEAD_H 小時後。
+    第 2 支另外保證比第 1 支的排程晚 2 天以上，補排舊片時兩支才不會撞在同一天。"""
     now = datetime.now(ZoneInfo(TZ))
     anchor: datetime | None = None
     main_res = video_dir(vid) / "upload-result.json"
@@ -56,21 +60,27 @@ def next_short_slot(vid: str) -> datetime:
             if st.get("published_at"):
                 anchor = datetime.fromisoformat(st["published_at"]).astimezone(ZoneInfo(TZ))
     if anchor is not None:
-        t = (anchor + timedelta(days=SHORT_LEAD_DAYS)).replace(hour=SLOT_HOUR, minute=0, second=0, microsecond=0)
+        t = (anchor + timedelta(days=SHORT_LEAD_DAYS[n])).replace(hour=SLOT_HOUR, minute=0, second=0, microsecond=0)
     else:
         t = (now + timedelta(days=1)).replace(hour=SLOT_HOUR, minute=0, second=0, microsecond=0)
+    first = short_dir(vid) / "upload-result.json"
+    if n > 1 and first.exists():
+        at = json.loads(first.read_text()).get("scheduled_at")
+        if at:
+            gap = datetime.fromisoformat(at).astimezone(ZoneInfo(TZ)) + timedelta(days=SHORT_LEAD_DAYS[n] - SHORT_LEAD_DAYS[1])
+            t = max(t, gap.replace(hour=SLOT_HOUR, minute=0, second=0, microsecond=0))
     while t - now < timedelta(hours=MIN_LEAD_H):
         t += timedelta(days=1)
     return t
 
 
-def plan(vid: str) -> tuple[Path, dict, dict, list[str]]:
-    sd = short_dir(vid)
+def plan(vid: str, n: int = 1) -> tuple[Path, dict, dict, list[str]]:
+    sd = short_dir(vid, n)
     spec_path = sd / "upload.json"
     if not spec_path.exists():
         sys.exit(f"找不到 {spec_path.relative_to(ROOT)}。請先照 make-short skill 準備 Short 上傳設定。")
     spec = json.loads(spec_path.read_text())
-    video = ROOT / spec["video"] if spec.get("video") else short_out_dir(vid) / "short-yt.mp4"
+    video = ROOT / spec["video"] if spec.get("video") else short_out_dir(vid, n) / "short-yt.mp4"
     problems: list[str] = []
     if not video.exists():
         problems.append(f"找不到 Short 成片：{video.relative_to(ROOT)}")
@@ -82,7 +92,8 @@ def plan(vid: str) -> tuple[Path, dict, dict, list[str]]:
     if "#Shorts" not in title and "#shorts" not in title and "#Shorts" not in spec.get("description", ""):
         problems.append("標題或說明欄建議包含 #Shorts 標籤")
     from utm import tag_text_urls
-    desc = tag_text_urls(spec.get("description", ""), source="youtube_short", medium="description", campaign=vid)
+    desc = tag_text_urls(spec.get("description", ""), source="youtube_short", medium="description", campaign=vid,
+                         content=SHORT_DIRS[n] if n > 1 else None)
     if len(desc.encode("utf-8")) > 5000:
         problems.append("說明欄超過 5000 bytes")
     body = {
@@ -104,7 +115,7 @@ def plan(vid: str) -> tuple[Path, dict, dict, list[str]]:
 
 
 def do_schedule(a: argparse.Namespace) -> None:
-    res_path = short_dir(a.vid) / "upload-result.json"
+    res_path = short_dir(a.vid, a.n) / "upload-result.json"
     res = json.loads(res_path.read_text()) if res_path.exists() else {}
     if "video_id" not in res:
         sys.exit("Short 還沒上傳過，沒有影片可以排程。")
@@ -116,7 +127,7 @@ def do_schedule(a: argparse.Namespace) -> None:
         res_path.write_text(json.dumps(res, ensure_ascii=False, indent=1))
         print(f"Short 隱私：{live['privacyStatus']}；排程：{res.get('scheduled_at', '無')}")
         return
-    t = datetime.fromisoformat(a.at).replace(tzinfo=ZoneInfo(TZ)) if a.at else next_short_slot(a.vid)
+    t = datetime.fromisoformat(a.at).replace(tzinfo=ZoneInfo(TZ)) if a.at else next_short_slot(a.vid, a.n)
     if t <= datetime.now(ZoneInfo(TZ)):
         sys.exit(f"{t} 已經過了")
     print(f"Short 排程公開：{t.isoformat(timespec='minutes')}（台北，週{'一二三四五六日'[t.weekday()]}）；在那之前維持 private")
@@ -146,6 +157,7 @@ def do_schedule(a: argparse.Namespace) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("vid", help="影片 ID，例如 v006-bash-vs-typed-tools")
+    ap.add_argument("--n", type=int, choices=sorted(SHORT_DIRS), default=1, help="第幾支 Short：1＝short/（預設）、2＝short-2/")
     ap.add_argument("--go", action="store_true")
     ap.add_argument("--update-meta", action="store_true")
     ap.add_argument("--schedule", action="store_true")
@@ -157,8 +169,8 @@ def main() -> None:
         do_schedule(a)
         return
 
-    video, spec, body, problems = plan(a.vid)
-    res_path = short_dir(a.vid) / "upload-result.json"
+    video, spec, body, problems = plan(a.vid, a.n)
+    res_path = short_dir(a.vid, a.n) / "upload-result.json"
     res = json.loads(res_path.read_text()) if res_path.exists() else {}
 
     if a.update_meta:

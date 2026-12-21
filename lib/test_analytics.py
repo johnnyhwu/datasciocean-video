@@ -1,4 +1,6 @@
-"""analytics.py 影片對照表的單元測試（不連線）：uv run python lib/test_analytics.py"""
+"""analytics.py 影片對照表與「相關影片」漏綁警告的單元測試（不連線）：uv run python lib/test_analytics.py"""
+import contextlib
+import io
 import json
 import sys
 import tempfile
@@ -10,10 +12,10 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import analytics  # noqa: E402
 
-LONG, SHORT, OLD = "LONGLONG_01", "SHORT-SHO_1", "OLDOLDOLD_1"
+LONG, SHORT, SHORT2, OLD = "LONGLONG_01", "SHORT-SHO_1", "SHORT-SHO_2", "OLDOLDOLD_1"
 
 
-class OursTest(unittest.TestCase):
+class Base(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -31,6 +33,8 @@ class OursTest(unittest.TestCase):
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(data))
 
+
+class OursTest(Base):
     def test_no_short(self):
         self.assertEqual(analytics.ours_by_id(), {LONG: "v001-a"})
 
@@ -44,6 +48,12 @@ class OursTest(unittest.TestCase):
             with self.subTest(url):
                 self.write("v001-a/short/handoff.json", {"video_id": "v001-a", "yt_short_url": url})
                 self.assertEqual(analytics.ours_by_id(), {LONG: "v001-a", SHORT: "v001-a (short)"})
+
+    def test_two_shorts(self):
+        """一長片拆 2 支：short/ 與 short-2/ 各自標名稱，不互相蓋掉。"""
+        self.write("v001-a/short/upload-result.json", {"video_id": SHORT})
+        self.write("v001-a/short-2/upload-result.json", {"video_id": SHORT2})
+        self.assertEqual(analytics.ours_by_id(), {LONG: "v001-a", SHORT: "v001-a (short)", SHORT2: "v001-a (short-2)"})
 
     def test_short_not_uploaded_yet(self):
         for hand in ({"video_id": "v001-a"}, {"video_id": "v001-a", "yt_short_url": None}, {"video_id": "v001-a", "yt_short_url": ""}):
@@ -71,6 +81,76 @@ class OursTest(unittest.TestCase):
     def test_due_ignores_short(self):
         self.write("v001-a/short/upload-result.json", {"video_id": SHORT})
         self.assertEqual({r[0] for r in analytics.due(date(2026, 3, 1))}, {"v001-a"})
+
+
+class RelatedVideoTest(Base):
+    """Short 2026-01-02 公開；數據涵蓋到 2026-01-07。"""
+    TO, FETCHED = "2026-01-07", "2026-01-11T10:00+08:00"
+
+    def setUp(self):
+        super().setUp()
+        self.short()
+
+    def short(self, name="short", yt=SHORT, **kw):
+        # privacy 停在 private 是真實情況：排程公開後檔案不會自己更新
+        self.write(f"v001-a/{name}/upload-result.json",
+                   {"video_id": yt, "privacy": "private", "scheduled_at": "2026-01-02T09:00+08:00", **kw})
+
+    def warn(self, sources, to=TO, fetched=FETCHED, **kw):
+        return analytics.related_video_warnings({"v001-a": sources}, to, fetched, **kw)
+
+    def test_zero_or_missing_link_traffic_warns(self):
+        for src in ({}, {"SUBSCRIBER": 20}, {"SHORTS_CONTENT_LINKS": 0}):
+            with self.subTest(src):
+                w = self.warn(src, short_views={SHORT: 191})
+                self.assertEqual(len(w), 1)
+                for part in ("v001-a (short)", "191", "相關影片", f"studio.youtube.com/video/{SHORT}/edit"):
+                    self.assertIn(part, w[0])
+
+    def test_link_traffic_no_warning(self):
+        self.assertEqual(self.warn({"SHORTS_CONTENT_LINKS": 7}), [])
+
+    def test_not_published_no_warning(self):
+        self.short(scheduled_at=None)                                        # 只上傳成私人
+        self.assertEqual(self.warn({}), [])
+        (self.root / "videos/v001-a/short/upload-result.json").unlink()      # 沒上傳過
+        self.assertEqual(self.warn({}), [])
+
+    def test_public_without_schedule_warns(self):
+        self.short(scheduled_at=None, privacy="public", uploaded_at="2026-01-02T09:00+08:00")
+        self.assertEqual(len(self.warn({})), 1)
+
+    def test_data_not_covering_short_no_warning(self):
+        self.assertEqual(self.warn({}, to="2026-01-01"), [])                 # 視窗在 Short 公開前就結束
+        self.assertEqual(self.warn({}, fetched="2026-01-04T10:00+08:00"), [])  # 抓太早，數據還沒到 Short 公開那天
+
+    def test_two_shorts_each_warned(self):
+        self.short("short-2", SHORT2, scheduled_at="2026-01-04T09:00+08:00")
+        self.assertEqual([("(short)" in w, "(short-2)" in w) for w in self.warn({})], [(True, False), (False, True)])
+
+    def printed(self, fn, o):
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            fn(o)
+        return buf.getvalue()
+
+    def test_show_d7_prints_warning_even_without_data(self):
+        o = {"video": "v001-a", "window": "d7", "from": "2026-01-01", "to": self.TO, "fetched_at": self.FETCHED,
+             "totals": {}, "traffic_sources": []}
+        self.assertIn("⚠️", self.printed(analytics.show, o))
+        o["traffic_sources"] = [{"source": "SHORTS_CONTENT_LINKS", "views": 7, "minutes": 13}]
+        self.assertNotIn("⚠️", self.printed(analytics.show, o))
+
+    def test_show_overview_prints_warning(self):
+        mine = {"video": "v001-a", "title": "", "days": 7, "traffic_sources": {"SUBSCRIBER": 3}}
+        o = {"from": "2025-12-11", "to": self.TO, "fetched_at": self.FETCHED, "channel": {}, "traffic_sources": [],
+             "top_videos": [{"video_id": SHORT, "views": 191, "subs": 0, "avg_pct": 48.7, "ours": "v001-a (short)"}],
+             "ours_lifetime": [mine]}
+        out = self.printed(analytics.show_overview, o)
+        self.assertIn("⚠️", out)
+        self.assertIn("觀看 191 次", out)
+        del mine["traffic_sources"]                                          # 舊格式沒有這欄：不知道，不當成 0
+        self.assertNotIn("⚠️", self.printed(analytics.show_overview, o))
 
 
 if __name__ == "__main__":
