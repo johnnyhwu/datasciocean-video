@@ -18,7 +18,7 @@ uv run python lib/analytics.py --overview         # 存成 state/performance.jso
 uv run python lib/analytics.py --overview --show  # 之後再看一次，不連線
 ```
 
-列出頻道最近 28 天的觀看與訂閱、流量來源、觀看最多的影片（含轉型前的舊程式教學影片），和我們每支影片從發布到現在的累計。
+列出頻道最近 28 天的觀看與訂閱、流量來源、觀看最多的影片（含轉型前的舊程式教學影片），和我們每支長片從發布到現在的累計。觀看最多的影片裡，衍生 Short 標成 `<影片 ID> (short)`（對照自 `short/upload-result.json` 與 `short/handoff.json`），標「舊影片」（`ours: null`）的才是轉型前的影片；累計只含長片。改這段對照後跑 `uv run python lib/test_analytics.py`。
 
 1. **曝光次數和點閱率由程式自己抓**：`--overview` 會讀 YouTube Reporting API 的 reach 報表（第一次會建立報表工作，約 2 天後才有檔案）。使用者 2026-11-21：「我可能不能每次都報給你，所以你可能要自己想辦法，或是參考其他指標就好」。**不要每次都向使用者要數字。** reach 還沒有資料時，用這些指標代替：瀏覽／推薦流量（BROWSE、SUGGESTED、SUBSCRIBER）佔比（YouTube 願意推、縮圖有人點）、平均看完比例、每千次觀看的新訂閱數。縮圖「測試與比較」的結果只在使用者主動提起時記下。全部記進 `state/performance.md` 的表格。
 2. **讀出三件事**：哪支帶來最多訂閱、觀眾從哪裡來（搜尋、推薦、瀏覽）、點閱率和看完比例誰比較差。點閱率低就改包裝（標題、縮圖），看完比例低就改內容（看 d7 的流失位置）。
