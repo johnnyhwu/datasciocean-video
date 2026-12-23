@@ -1,0 +1,29 @@
+{
+  "opening_mode": "成果先展示：同一隻蟹背兩種殼，帳單 $0.152 對 $0.030 當場對撞",
+  "skeleton": [
+    "result_first_hook",
+    "controlled_swap_experiment",
+    "unused_tool_prefix",
+    "quadratic_history_resend",
+    "compaction_backfire",
+    "subagent_cost_explosion",
+    "system_basics_worth_paying",
+    "recap"
+  ],
+  "visual_devices": [
+    "同一隻寄居蟹在大殼與小殼之間換來換去",
+    "兩塊 72 格點陣板被篩網篩過",
+    "36 根柱子排出中位數與最高值",
+    "過磅站：每趟連殼帶紙卷上秤",
+    "首通請求色帶只有前端一小格是題目",
+    "23 格工具牆只亮 5 格",
+    "直線對拋物線、長條爆衝 130 倍",
+    "剪刀剪掉 log 中段",
+    "壓縮機把紙卷壓成摘要卡、快取窗口熄燈",
+    "小蟹生小蟹的家族樹與 63 格開工板",
+    "插槽式外殼：逾時計時器、別掃走伺服器、規則卡下發"
+  ],
+  "title_pattern": "具體工具＋雙數字反差陳述",
+  "mechanism_character": "寄居蟹「小寄」（模型＝蟹身、外殼＝背上的殼；殼越大越喘）",
+  "fixed_lines": ["intro-1", "blog-1"]
+}

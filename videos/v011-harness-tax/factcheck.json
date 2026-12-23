@@ -1,0 +1,2276 @@
+{
+ "sentences": {
+  "h1": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "GPT-5.6 Luna、SWE-bench Lite 在畫面小字"
+  },
+  "h2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7",
+    "harness-tax-three-cost-sinks#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7",
+    "harness-tax-success-model-cost-harness#c4"
+   ],
+   "verdict": "pass",
+   "note": "這組屬於通過「成功率相近」檢定的 36 組，「幾乎一樣」與卡主旨「幾乎不變」一致"
+  },
+  "h4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2",
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "同模型只換外殼，差別歸於外殼，與 c2 定義一致"
+  },
+  "h6": {
+   "tag": "framing",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "c2 列出三套外殼；「你每天用的」是情境渲染"
+  },
+  "h7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h8": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h9": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b1": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "intro-1，{主題}＝外殼稅 Harness Tax"
+  },
+  "b2": {
+   "tag": "framing",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "寄居蟹比喻＝我們的比喻（對應 c2 的 CPU／作業系統），未夾帶實驗事實"
+  },
+  "b3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：8 模型 × Claude Code／Codex CLI／Pi，與 c2 一致"
+  },
+  "b5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2",
+    "harness-tax-success-model-cost-harness#c3"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新內容：主實驗 7,092 次、四個基準。TB-Science 只跑 6 個模型屬細節規格，建議說明欄註明；「寫程式的題庫」對應 coding agent 基準，未說得更強"
+  },
+  "b6": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1",
+    "harness-tax-success-model-cost-harness#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：72 組同模型兩兩配對"
+  },
+  "b7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「明顯差異」＝卡上「可偵測」；51／2 正確"
+  },
+  "b8": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1",
+    "harness-tax-success-model-cost-harness#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新內容：「更嚴格的標準」＝Holm 校正，成功率 2→0；畫面另列成本 37，與 c1 一致"
+  },
+  "b9": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b10": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b12": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：中位數 1.33 倍＝多付約 33%，「三成多」取整未改變意思（程式會把「三成」列給關卡 3，屬寫法不同）"
+  },
+  "b13": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新句：最高 5.1 倍即開頭 GPT-5.6 Luna／SWE-bench Lite 那組，與 h1～h4 一致"
+  },
+  "b15": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：結論性限定（公開題庫、可能稀釋外殼差異）已口說，用「可能」「或許」保守"
+  },
+  "b16": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：結論性限定（無人值守、關閉權限確認）已口說"
+  },
+  "b17": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新句：「列待辦」＝任務清單、「問你要不要執行」＝權限防呆，「可能還是值得」與 c1 限定「對真人使用者可能仍值得」一致；未提進度回報屬省略"
+  },
+  "c1": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「無狀態」＝c9；「不記得你上一句」是無狀態的白話說明"
+  },
+  "c2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c6",
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": "「直到觸發壓縮為止」在 d2 補說"
+  },
+  "c3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c4",
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「每次都要送的前綴」＝c2 每次呼叫都一樣的前綴；Pi 4 工具 2.1K＝c4；Fable 5 首通限定在 c6 畫面小字"
+  },
+  "c6": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：23 個工具、32K；畫面 Codex 13 個・14.2K 與限定「搭配 Claude Fable 5 的首通請求」皆對"
+  },
+  "c7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c8": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「其餘幾乎全是工具說明書」＝「其餘幾乎都是工具的 schema」"
+  },
+  "c8b": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "第 4 輪：新句：生活比喻，不夾帶新事實"
+  },
+  "c9": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": "提問句，23 個工具來自 c7"
+  },
+  "c10": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：畫面小字「Claude Code・Fable 5・SWE-bench Lite」與 c7 完全對應，延續到 c17"
+  },
+  "c11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c12": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c13": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c5"
+   ],
+   "verdict": "pass",
+   "note": "「所以」的因果對應 c5；畫面延續小字「Claude Code・Fable 5・SWE-bench Lite」與 c5 對應"
+  },
+  "c14": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c15": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c16": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c17": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c8",
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：「不是鐵律」＝c8；「開場那個 GPT-5.6 Luna」與 h1（Claude Code・GPT-5.6 Luna・SWE-bench Lite）同一組，c8 的 Luna 72% 也是 Claude Code 對 Pi、SWE-bench Lite，設定一致"
+  },
+  "c18": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新句（自 c17 拆出）：72% 是 Luna 下 Claude Code 在 SWE-bench Lite 比 Pi 多花成本中來自 Subagent 的比例，「多花的錢」承接 c13～c14 的 Claude Code 對 Pi，分母正確"
+  },
+  "d1": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": "「寫成算式」已交代是推導；算的是 token 量、未含快取折扣，d3～d5 只談 token，未談錢，可接受"
+  },
+  "d4": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10"
+   ],
+   "verdict": "pass",
+   "note": "旁白有「舉個例子：假設」；對應部落格示意例子"
+  },
+  "d5": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10",
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：旁白不變；d4 已說「舉個例子：假設」。驗算：前綴 40/4=10；歷史 100×(0+1+2+3)=600、100×39×40/2=78,000；78000/600=130。畫面四項皆為 c10 數字"
+  },
+  "d6": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c11"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：旁白「長任務題庫」、畫面標 TB4（卡上只有 TB4 的 20～112 次）；基準名屬細節規格，畫面已有"
+  },
+  "d7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：52／40＝1.3 倍，「只多三成」正確（程式會把「三成」列給關卡 3）。建議：d6 的 TB4 小字若在換景後消失，d7～d8 畫面補「Fable 5・TB4」小字（細節規格，非必要）"
+  },
+  "d8": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12",
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：旁白不變；畫面小字改「這組只比成本，成功率不一定相近」＝c12/c7 限定（未通過成功率相近檢定、不算外殼稅），說法未過強也未過弱"
+  },
+  "d9": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c13",
+    "harness-tax-three-cost-sinks#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：51%→「超過一半」為真；畫面只剩 51% 與限定小字，25%／+36% 已刪，無殘留未查數字"
+  },
+  "d10": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：Cap 頭尾共 2,000、預設約 10K、30 題 TB2"
+  },
+  "d12": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：Luna 26%、Sol 14%（兩者皆 GPT-5.6）；觸發 107／180 在畫面"
+  },
+  "d12b": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新句（自 d12 拆出）：Sol 成功率 −5.6 pp，畫面標 Sol"
+  },
+  "d13": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「可能是真的也可能只是誤差、說不準」＝95% CI 橫跨 0、既不能說有害也不能證明無損；結論性限定已口說"
+  },
+  "d14": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c1",
+    "harness-tax-three-cost-sinks#c12",
+    "harness-tax-three-cost-sinks#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新句：小結。「主要不是多跑那幾輪」＝c12 輪數解釋不了價差；「而是重送歷史」＝c13 51% 來自累積上下文、c1「長任務多付的是反覆重送的歷史」；用「主要」未排除輸出 25%"
+  },
+  "e1": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c3"
+   ],
+   "verdict": "pass",
+   "note": "直覺提問，對應 c3"
+  },
+  "e2": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e3": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1",
+    "compaction-threshold-escape-valve#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e4": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c3"
+   ],
+   "verdict": "pass",
+   "note": "blog 判斷，以「我們覺得」說出"
+  },
+  "e5": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：只說數字與「反而」，未說「明顯變貴」，不需補 Holm 限定"
+  },
+  "e5b": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新句（自 e5 拆出）：1.70 倍＝c4"
+  },
+  "e6": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c4",
+    "compaction-threshold-escape-valve#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：64.8K 成功率下降與兩種耗時皆可偵測；畫面「耗時 1.66×／1.56×」須依序對應 100.8K／64.8K 卡片，不要倒置"
+  },
+  "e7": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e8": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：1.98 倍→「快兩倍」；141→177 正確"
+  },
+  "e9": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c7"
+   ],
+   "verdict": "pass",
+   "note": "以「我們的推斷」標明是推論"
+  },
+  "e10": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c7",
+    "harness-tax-three-cost-sinks#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e11": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e12": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1"
+   ],
+   "verdict": "pass",
+   "note": "結論性範圍限定已口說"
+  },
+  "f1": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：畫面「同一個 Claude Code 殼、同一個子代理工具」＝c15「Claude Code 給所有模型同一個 Subagent 工具」。提醒：TB4 標籤已從畫面移除，f3「長任務題庫」說法為真（TB4 屬長任務，c3），但建議說明欄註明 63 次執行是 TB4（細節規格型限定）"
+  },
+  "f2b": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：新句（自 f2 拆出）：「用法差很多」＝c15 模型與外殼的交互作用"
+  },
+  "f3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：TB4 63 次執行、Claude 系列最多 7 次"
+  },
+  "f4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：27.81 對 4.56；畫面小字改「這組只比成本，成功率不一定相近」＝c15 限定"
+  },
+  "f5b": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：6.1 倍；「六成多」＝62.4%；膠囊貼在 Claude Code 長條粉色段，分母＝Claude Code 單次成本，與 c15 比較對象一致"
+  },
+  "f6": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c16"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c16"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f8": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f9": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c1",
+    "harness-component-ablations#c3"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：四項分解 TB2(high) 3.0×、TB2(max) 10.0×、TB-Science(max) 14.2×、SWE-bench Lite(max) 24.1× 與 c3 逐字一致"
+  },
+  "f10": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c1",
+    "harness-component-ablations#c3"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：「統計上看不出差異」＝c1「沒有任何一組的成功率出現可偵測的變化」，未說成「沒影響」"
+  },
+  "f11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：畫面補「TB-Science・2,736 個子代理」，78% 分母與基準已交代"
+  },
+  "f12": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：畫面補「SWE-bench Lite・TB2」"
+  },
+  "f13": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c14"
+   ],
+   "verdict": "pass",
+   "note": "以「我們的建議」標明是 blog 判斷"
+  },
+  "f14": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c14"
+   ],
+   "verdict": "pass",
+   "note": "只講了三條件中的硬性邊界，屬省略不是加強；工程推論限定在畫面小字"
+  },
+  "g1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c1",
+    "harness-system-failure-modes#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g6": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：與 c8 原文一致（部落格判斷，我們的立場）"
+  },
+  "g7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g8": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g9": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g10": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：畫面小字「TB-Science・Claude Code 搭 GPT-5.6」，延續 g11～g13（GPT-5.6 涵蓋 Sol 與 Luna）"
+  },
+  "g11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g12": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": "187／680 是 Sol 與 Luna 子代理合計；畫面延續小字「Claude Code 搭 GPT-5.6」涵蓋兩者"
+  },
+  "g13": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g14": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c13"
+   ],
+   "verdict": "pass",
+   "note": "以「我們認為」標明是推論；「論文未測試強制繼承」在畫面"
+  },
+  "g15": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c15"
+   ],
+   "verdict": "pass",
+   "note": "原作者解讀，以「論文作者的看法」標明（指論文作者，不是內部用語）"
+  },
+  "g16": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1",
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「成功率幾乎不動」條件下最高 5.1 倍，與 c7 限定「最高值仍是 5.1 倍」一致。提醒：片中 d8／f5b 出現過 2.1×、6.1×（非外殼稅），觀眾可能疑惑「不是 6.1 倍嗎」，但字面為真"
+  },
+  "r3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：回顧句，對應 c1 三處燒法；c1 原文有「通常」，回顧省略可接受（c17～c18 已講反例）"
+  },
+  "r5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r6": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1",
+    "harness-component-ablations#c1",
+    "harness-system-failure-modes#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：旁白不變（「在這些實驗裡」限定範圍）；畫面三行對應 compaction#c1（沒省到錢）、ablations#c1（鼓勵派工成本 3.0～24.1 倍）、failure-modes#c1（系統基本功）"
+  },
+  "r7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r8": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "blog-1"
+  }
+ },
+ "screen": {
+  "Claude Code": {
+   "tag": "framing",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "外殼名稱"
+  },
+  "$0.152／題": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.6 Luna": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "SWE-bench Lite": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c6",
+    "harness-tax-three-cost-sinks#c7",
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：也用於 c5～c8 舞臺"
+  },
+  "Pi": {
+   "tag": "framing",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "外殼名稱"
+  },
+  "4 個工具": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "$0.030／題": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成功率相近": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c4",
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "5.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "外殼（Harness）": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Codex": {
+   "tag": "framing",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "外殼名稱（Codex CLI）"
+  },
+  "給工具": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "管上下文": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "收拾卡住的指令": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "派子代理": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "錢燒在哪？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "哪些值得？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "模型": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "比喻標籤"
+  },
+  "外殼": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "比喻標籤"
+  },
+  "HarnessTax": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "蟹不換，只換殼": {
+   "tag": "framing",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "比喻，對應 c2 固定模型、抽換外殼"
+  },
+  "8 個模型 × 3 套外殼": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "7,092 次執行": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "短：SWE-bench Lite・TB2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "長：TB4・TB-Science": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "72 組配對": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成本：51／72": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成功率：2／72": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "能力 → 模型": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "帳單 → 模型＋外殼": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "外殼稅（Harness Tax）": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "貴的外殼成本 ÷ 便宜的外殼成本": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "36 組": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "中位數 1.33×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "最高 5.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "API：無狀態": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "指令＋工具定義": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "歷史": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每個 token 都計費": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "前綴": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "累積上下文": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "新輸出": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Pi：4 個工具・2.1K": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Codex：13 個・14.2K": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Claude Code：23 個・32K": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "搭配 Claude Fable 5 的首通請求": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "首通 33.5K": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "題目 ≈ 600": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "準則・防呆 ≈ 6K": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "工具 schema（說明書）": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "90 次執行": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "用過：5 個": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "18 個沒用過": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "帳單 31.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Workflow：10.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "≈ 15 次呼叫": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "$1.33 vs $0.67": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "多花的 94%：指令＋工具定義": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "快取讀取 < 1/10 輸入價": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.6 Luna：72% 來自 Subagent": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "前綴 ∝ 輪數": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "歷史 ∝ 輪數²": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每輪 +100 tokens": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10"
+   ],
+   "verdict": "pass",
+   "note": "d4 旁白已說舉例"
+  },
+  "4 輪 → 40 輪": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "前綴 ×10": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪複查：c10 數字無誤"
+  },
+  "歷史 600 → 78,000": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪複查：c10 數字無誤"
+  },
+  "×130": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪複查：c10 數字無誤"
+  },
+  "TB4：同一筆輸出送 20～112 次": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "52 輪 vs 40 輪": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1.3×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "$26.26 vs $12.24": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "2.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Shell 輸出＋讀檔 ≥ 90.7%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "改檔 < 5.1%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "跨全部 24 組組合": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "預設 ≈ 10K": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Cap：頭尾 2,000": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Luna −26%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Sol −14%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Sol 成功率 −5.6 pp": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "觸發 107／180 次執行": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "95% CI [−14.4, +2.2]": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "壓縮（Compaction）": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Opus 5.5・15 道 TB4": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "預設 167K": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "100.8K：$13.76 → $23.38": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1.70×": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "64.8K：66.7% → 42.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "耗時 1.66×／1.56×": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c4"
+   ],
+   "verdict": "pass",
+   "note": "1.66× 屬 100.8K、1.56× 屬 64.8K，擺放時須對應正確卡片"
+  },
+  "快取讀取 −$0.22": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "輸出費 1.98×": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "輪數 141 → 177": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "快取失效": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "逃生閥 ≠ 省錢鈕": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1 模型・1 外殼・15 題": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Subagent（子代理）": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Claude 系列：≤ 7／63": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Sol：63／63": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "$27.81 vs $4.56": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "6.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "子代理 62.4%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：膠囊貼在 Claude Code 長條粉色段，分母＝Claude Code 單次成本，與 c15 一致"
+  },
+  "重付前綴": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c16"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "重新摸索": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c16"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "重讀 73%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c16"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Codex 控制實驗": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "3.0× ～ 24.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "子生子 78%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c4"
+   ],
+   "verdict": "pass",
+   "note": "缺 TB-Science 與分母 2,736，見 f11"
+  },
+  "總耗時 +24%～54%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c5"
+   ],
+   "verdict": "pass",
+   "note": "缺基準名，見 f12"
+  },
+  "預設關閉": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "限深度・併發・預算": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "工程推論：當起點，用自己的任務校準": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "系統基本功": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "① 逾時": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c1",
+    "harness-system-failure-modes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "卡住 7.5 小時": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "預設 2 分鐘逾時": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "卡死 0 次": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "② 行程管理": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c1",
+    "harness-system-failure-modes#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "失敗 17／48": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Pi：24／24": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "③ 規則下發": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c1",
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "禁止上網找解答": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "重述禁令 24%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "有禁令：0／187": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "沒禁令：26／680": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "外殼統一下發": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "論文未測試強制繼承": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成本效率": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "執行穩定": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Claude Code・Fable 5・SWE-bench Lite": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c7",
+    "harness-tax-three-cost-sinks#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 3 輪：範圍改為 c10～c16（c16 結束時收掉），只覆蓋 Fable 5 的內容（c7 的 90 次／5 個／31.2%、c5 前綴），不再與 c17 的 Luna 衝突"
+  },
+  "30 題 TB2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "TB2(high) 3.0×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "TB2(max) 10.0×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "TB-Science(max) 14.2×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "SWE-bench Lite(max) 24.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成功率：看不出差異": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c1",
+    "harness-component-ablations#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "TB-Science・2,736 個子代理": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "SWE-bench Lite・TB2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-component-ablations#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "TB-Science・Claude Code 搭 GPT-5.6": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Claude Code・GPT-5.6 Luna・SWE-bench Lite": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 3 輪：c17 專用小字，對應 c8 的 Luna、Claude Code、SWE-bench Lite 設定"
+  },
+  "成功率：2／72 → 0": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "Holm 校正後：成本 37、成功率 0": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1",
+    "harness-tax-success-model-cost-harness#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "公開題庫，模型可能練過": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "自動跑分・沒人按確認": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "列待辦": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：任務清單"
+  },
+  "要執行嗎？": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：權限防呆"
+  },
+  "真人在用時，可能還值得": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "多跑幾輪": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：灰掉＝輪數解釋不了"
+  },
+  "重送歷史": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c13",
+    "harness-tax-three-cost-sinks#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "外殼強制收回": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "換殼不換蟹": {
+   "tag": "framing",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c2"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：比喻標籤"
+  },
+  "帳單最高 5.1×": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "錢燒在三處": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "工具・歷史・子代理": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "該做的是基本功": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-system-failure-modes#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：＝failure-modes#c1「真正值得外殼花力氣的，是…系統基本功」；r7 旁白接著列出逾時、行程管理、規則下發"
+  },
+  "Claude 系列": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.6 Sol": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "同一個 Claude Code 殼、同一個子代理工具": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：＝c15「Claude Code 給所有模型同一個 Subagent 工具」"
+  },
+  "多花的錢：51% 來自累積上下文": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：分母是 Claude Code 比 Pi 多花的成本（Fable 5、TB4），與 c13 一致"
+  },
+  "這組只比成本，成功率不一定相近": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-tax-three-cost-sinks#c12",
+    "harness-tax-three-cost-sinks#c15",
+    "harness-tax-success-model-cost-harness#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：d8、d9、f5 共用；＝2.1 倍／6.1 倍未通過成功率相近檢定、不算外殼稅"
+  },
+  "4 → 40 輪": {
+   "tag": "illustration",
+   "refs": [
+    "harness-tax-three-cost-sinks#c10"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：c10 示意例子"
+  },
+  "早壓縮・多派工": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1",
+    "harness-component-ablations#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：早壓縮＝調低壓縮門檻；多派工＝加入鼓勵自動派工 Subagent 的指令"
+  },
+  "都沒省到錢": {
+   "tag": "card_claim",
+   "refs": [
+    "compaction-threshold-escape-valve#c1",
+    "harness-component-ablations#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：compaction#c1「都沒有省到錢」；ablations#c1 鼓勵派工成本 3.0～24.1 倍；範圍由同句旁白「在這些實驗裡」限定"
+  }
+ },
+ "warmup_map": [
+  {
+   "step": "同一隻蟹（模型）換不同的殼（外殼）",
+   "card": "harness-tax-success-model-cost-harness#c2",
+   "ok": true,
+   "note": "寄居蟹是我們的比喻（framing），對應模型＝CPU、外殼＝作業系統；固定模型、抽換外殼"
+  },
+  {
+   "step": "每趟都把殼和紙卷一起上秤（過磅站＝無狀態 API）",
+   "card": "harness-tax-three-cost-sinks#c9",
+   "ok": true,
+   "note": "殼＝前綴、紙卷＝累積上下文、新紙條＝輸出，對應 c2 三塊帳單與 success#c6"
+  },
+  {
+   "step": "快取窗口讓殼過磅打折",
+   "card": "harness-tax-three-cost-sinks#c3",
+   "ok": true,
+   "note": "打折不是免費，與 c3 一致"
+  },
+  {
+   "step": "三台秤 2.1K／14.2K／32K",
+   "card": "harness-tax-three-cost-sinks#c4",
+   "ok": true,
+   "note": "Fable 5 首通限定在畫面小字"
+  },
+  {
+   "step": "23 格工具牆只亮 5 格",
+   "card": "harness-tax-three-cost-sinks#c7",
+   "ok": true,
+   "note": "需補 SWE-bench Lite 畫面小字（見 c10）"
+  },
+  {
+   "step": "每輪新增 100 tokens，4 → 40 輪：前綴 ×10、歷史 600 → 78,000（×130）",
+   "card": "harness-tax-three-cost-sinks#c10",
+   "ok": true,
+   "note": "部落格示意例子，旁白說「舉個例子：假設」；算式驗算正確，與 c9 線性／平方機制一致"
+  },
+  {
+   "step": "剪刀剪掉 log 中段，只留頭尾 2,000",
+   "card": "harness-component-ablations#c12",
+   "ok": true,
+   "note": "需補 30 題 TB2（見 d11）"
+  },
+  {
+   "step": "壓縮機把紙卷壓成摘要卡；摘要丟細節、蟹回頭重走",
+   "card": "compaction-threshold-escape-valve#c2",
+   "ok": true,
+   "note": "重走一段＝c7 blog 推斷，旁白以「我們的推斷」標明"
+  },
+  {
+   "step": "小蟹＝子代理，各背新殼上磅、重讀同一份檔案",
+   "card": "harness-tax-three-cost-sinks#c16",
+   "ok": true,
+   "note": "對應重付前綴、73% 重讀；小蟹再生小蟹對應 ablations#c4"
+  },
+  {
+   "step": "殼上的插槽：逾時、行程、規則",
+   "card": "harness-system-failure-modes#c1",
+   "ok": true,
+   "note": "對應 c7、c9、c11；c1 另列壓圖檢查請求大小、輸出截斷，未全講屬省略不是加強"
+  }
+ ],
+ "figures": []
+}

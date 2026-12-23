@@ -1,0 +1,74 @@
+{
+ "video": "v011-harness-tax",
+ "status": "發布準備",
+ "cards": [
+  "harness-tax-success-model-cost-harness",
+  "harness-tax-three-cost-sinks",
+  "harness-component-ablations",
+  "compaction-threshold-escape-valve",
+  "harness-system-failure-modes"
+ ],
+ "wiki_commit": "5ea779f",
+ "approvals": {
+  "1": {
+   "at": "2026-12-21T22:50+08:00",
+   "note": "使用者 2026-12-21 指定 harness-tax 5 張卡；授權關卡 1–3 不中斷，由 Agent 自主把關"
+  },
+  "2": {
+   "at": "2026-12-21T22:57+08:00",
+   "note": "使用者 2026-12-21 授權關卡 1–3 不中斷；Agent 依推薦定案：包裝 A、寄居蟹機制角色、開場＋6 章＋收尾"
+  },
+  "3": {
+   "at": "2026-12-23T16:41+08:00",
+   "note": "使用者 2026-12-21 授權關卡 1–3 不中斷；成片審 2 輪＋Short 審的 must 全修，剩餘 should 列在 review/selfreview.md"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-21T22:50+08:00",
+   "note": "關卡 1：使用者 2026-12-21 指定 harness-tax 5 張新卡，授權一次走完製作、查核與自審，上傳私人不排程"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-21T22:50+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-21T22:57+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-21T22:57+08:00",
+   "note": ""
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-22T04:00+08:00",
+   "note": ""
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-23T16:14+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-23T16:18+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-12-23T16:41+08:00",
+   "note": ""
+  },
+  {
+   "status": "發布準備",
+   "at": "2026-12-23T16:41+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-12-23T16:41+08:00"
+}
