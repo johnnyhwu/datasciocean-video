@@ -34,6 +34,7 @@
 | 忠實 | 不加卡上沒有的實驗事實、數字、比較、因果；不說得比卡更強。**限定條件分級（2026-12-06）**：「結論性限定」（自建合成環境、理論公式非實測、自編舉例、重要反例）旁白必口語說一次；「細節規格型限定」（模型版本、context 上限、實驗參數）放畫面小字＋說明欄即可。新數字只能**把卡上數字代進卡上公式**，畫面標「代入公式計算」，查核紀錄寫算式並由程式驗算 |
 | 標題與縮圖 | 去論文縮寫化、痛點／話題視角優先（論文只當證據）；優先用「具體工具＋雙數字＋反直覺減法」的鉤子公式（`plan-video` 第 5 節），不用目次式、鋪陳式；可用反差破題，但不捏造數據、每個事實承諾都要在片中講到；縮圖只用影片裡出現的元素 |
 | 翻譯 | 英文、簡體的標題、說明、字幕只翻譯，不多加說法 |
+| 術語 | （使用者 2026-12-23，v011）技術專有名詞先查台灣／中文工程師社群慣用說法（Google Search／Trends）；社群直接講英文的（Harness、Subagent、Prompt、Context、Agent）一律保留英文、首次出現白話交代一句，不硬翻成「外殼」等生硬中文。細則見 `write-script`；英文名稱唸法見 `rules/pronunciation.md` |
 | 論文圖 | 一律依主張文字重新製作，不放原圖，不逐筆描摹；只能估讀的只畫示意，並由旁白交代 |
 | 論文首頁截圖 | 例外（使用者 2026-11-22）：介紹論文時可放 PDF 第 1 頁截圖。①arXiv 授權只限 CC BY、CC BY-SA、CC0（預設授權、含 NC 都不行，改回重畫）；②只下載 PDF 轉第 1 頁，不讀內文、不當內容來源；③整頁清楚呈現、不打碼（2026-11-23）；④說明欄註明標題、作者、arXiv 編號、授權。做法見 `videos/v003-prompt-repetition/world.py` 的 `paper_page()` |
 | 舉例 | 自己補的數字、例子，旁白要說出是舉例（「假設」「舉個例子」「比方說」）；畫面不放「示意」標籤 |
@@ -42,7 +43,7 @@
 | 不進 git | API 金鑰、OAuth 憑證（`secrets/`）、音檔、影片、音樂、音效、使用者聲音錄音。**不讀出、不印出 `.env` 與 `secrets/`**（連遮罩過的也不行），只用程式確認有沒有值 |
 | 人審關卡 | 四個關卡都要使用者核准，用 `state.py approve` 記錄後才能往下走 |
 | 發布範圍 | **本 repo 只管 YouTube（長片＋衍生 Short）**，不跨 repo 改部落格、不碰 IG／Threads API。用 `lib/upload.py`（長片）與 `lib/short_upload.py`（Short）上傳成**私人**（自動依根目錄 `docs/contracts.md` 契約 6 為 `datasciocean.com` 網址附 UTM）。定版後只產出 `videos/<id>/publish-receipt.json`（長片 `title`、`url`、`duration`、乾淨 `blog_url`）與 `videos/<id>/short/handoff.json`（可選第 2 支在同層 `short-2/`，`video_id` 用 `<id>-short2`）；部落格回補與 IG Reels／Threads 交給根目錄 `distribute` skill |
-| 結案條件 | （使用者 2026-12-04）影片 PR review 完成／合併**還不算結束**：須接著完成 `upload.json`、上傳私人（`--go`）、排程（`--schedule --go`；長片＝上一支後 5 天 09:00，Short＝主片公開後 +1 天 09:00，可選的第 2 支 +3 天），**請使用者在 Studio 人工綁定每支 Short 的「相關影片」並確認**（API 不支援，checklist 見 `publish-prep` 第 6.6 節），並把 `upload.json`、`upload-result.json`、`state.json`、`publish-receipt.json` 推回 repo |
+| 結案條件 | （使用者 2026-12-04）影片 PR review 完成／合併**還不算結束**：須接著完成 `upload.json`、上傳私人（`--go`）、排程（`--schedule --go`；長片＝上一支後 5 天 09:00，Short＝主片公開後 +1 天 09:00，可選的第 2 支 +3 天），**請使用者在 Studio 人工綁定每支 Short 的「相關影片」並確認**（API 不支援；長片是私人時選單裡找不到，須等長片排程公開／Unlisted 後才綁，checklist 見 `publish-prep` 第 6.6 節），並把 `upload.json`、`upload-result.json`、`state.json`、`publish-receipt.json` 推回 repo |
 | 頻道 ID | （使用者 2026-12-12，v009 曾誤傳個人頻道）只能上傳到 **DataSci Ocean**（`UCKzu0kgUsffUddIORpQFGtQ`）。`lib/upload.py` 的 `service()`（`short_upload.py` 共用）每次授權都用 `channels.list(mine=True)` 核對 `EXPECTED_CHANNEL_ID`，不符就刪 `secrets/youtube_token.json` 並中止，請使用者重跑並改選 DataSci Ocean 品牌帳戶；**不可移除或繞過此檢查** |
 | 花錢 | **Gemini TTS 已獲長期授權（2026-12-02）**，可直接合成不必停等報價（10 分鐘片約 US$0.14，2027-01-01 起約加倍）；其餘未授權付費 API 須先估金額、等同意。交付與開 PR 時回報實際 TTS 費用與本機 1080p 成片（`-nomusic.mp4`）完整絕對路徑 |
 | 失敗 | 同一項失敗 3 次（查核改寫 3 輪、場景渲染 3 次、同一句 TTS 3 次）就停下來回報；**不換成投影片式的備援畫面** |

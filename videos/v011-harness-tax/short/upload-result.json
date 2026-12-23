@@ -1,7 +1,12 @@
 {
- "video_id": "2fJJYZubCNE",
- "url": "https://youtube.com/shorts/2fJJYZubCNE",
- "studio": "https://studio.youtube.com/video/2fJJYZubCNE/edit",
+ "video_id": "Lw4dothgZ0w",
+ "url": "https://youtube.com/shorts/Lw4dothgZ0w",
+ "studio": "https://studio.youtube.com/video/Lw4dothgZ0w/edit",
  "privacy": "private",
- "uploaded_at": "2026-12-23T21:24+08:00"
+ "uploaded_at": "2026-12-23T22:52+08:00",
+ "supersedes": {
+  "video_id": "2fJJYZubCNE",
+  "url": "https://youtube.com/shorts/2fJJYZubCNE",
+  "note": "舊版（外殼／Pi 唸成必），仍為私人，待使用者確認後在 Studio 刪除"
+ }
 }

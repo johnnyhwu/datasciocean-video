@@ -75,7 +75,7 @@
    "tag": "fixed_line",
    "refs": [],
    "verdict": "pass",
-   "note": "intro-1，{主題}＝外殼稅 Harness Tax"
+   "note": "intro-1，{主題}＝Harness Tax"
   },
   "b2": {
    "tag": "framing",
@@ -982,13 +982,13 @@
    "verdict": "pass",
    "note": ""
   },
-  "外殼（Harness）": {
+  "Harness": {
    "tag": "card_claim",
    "refs": [
     "harness-tax-success-model-cost-harness#c2"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "h5 定義標籤；b2 同字作比喻標籤（2026-12-23 外殼→Harness 合併）"
   },
   "Codex": {
    "tag": "framing",
@@ -1048,12 +1048,6 @@
    "verdict": "pass",
    "note": "比喻標籤"
   },
-  "外殼": {
-   "tag": "framing",
-   "refs": [],
-   "verdict": "pass",
-   "note": "比喻標籤"
-  },
   "HarnessTax": {
    "tag": "card_claim",
    "refs": [
@@ -1070,7 +1064,7 @@
    "verdict": "pass",
    "note": "比喻，對應 c2 固定模型、抽換外殼"
   },
-  "8 個模型 × 3 套外殼": {
+  "8 個模型 × 3 套 Harness": {
    "tag": "card_claim",
    "refs": [
     "harness-tax-success-model-cost-harness#c2"
@@ -1134,7 +1128,7 @@
    "verdict": "pass",
    "note": ""
   },
-  "帳單 → 模型＋外殼": {
+  "帳單 → 模型＋Harness": {
    "tag": "card_claim",
    "refs": [
     "harness-tax-success-model-cost-harness#c1"
@@ -1142,7 +1136,7 @@
    "verdict": "pass",
    "note": ""
   },
-  "外殼稅（Harness Tax）": {
+  "Harness Tax": {
    "tag": "card_claim",
    "refs": [
     "harness-tax-success-model-cost-harness#c4"
@@ -1150,7 +1144,7 @@
    "verdict": "pass",
    "note": ""
   },
-  "貴的外殼成本 ÷ 便宜的外殼成本": {
+  "貴的 Harness 成本 ÷ 便宜的 Harness 成本": {
    "tag": "card_claim",
    "refs": [
     "harness-tax-success-model-cost-harness#c4"
@@ -1654,7 +1648,7 @@
    "verdict": "pass",
    "note": ""
   },
-  "1 模型・1 外殼・15 題": {
+  "1 模型・1 Harness・15 題": {
    "tag": "card_claim",
    "refs": [
     "compaction-threshold-escape-valve#c1"
@@ -1897,7 +1891,7 @@
    "verdict": "pass",
    "note": ""
   },
-  "外殼統一下發": {
+  "Harness 統一下發": {
    "tag": "card_claim",
    "refs": [
     "harness-system-failure-modes#c13"
@@ -2093,7 +2087,7 @@
    "verdict": "pass",
    "note": "第 4 輪："
   },
-  "外殼強制收回": {
+  "Harness 強制收回": {
    "tag": "card_claim",
    "refs": [
     "harness-system-failure-modes#c8"

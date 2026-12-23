@@ -2,7 +2,7 @@
 
 v006～v010 元件（照抄，保持全頻道一致）：dark_canvas、chapter_badge、hero_header、bento_card、pill_badge、
 terminal_window、num_badge、prog_bar、big_stamp、P、box、fade、mini_icon、check、cross。
-本片道具：crab（機制角色「小寄」：寄居蟹，蟹身＝模型、殼＝外殼）、shell_icon、scroll、dot_board、hbar、vbar、
+本片道具：crab（機制角色「小寄」：寄居蟹，蟹身＝模型、殼＝Harness）、shell_icon、scroll、dot_board、hbar、vbar、
 weigh_station、receipt、token_strip、tool_wall、coin_stack、scissors、stopwatch、toggle、lock_icon、compactor、
 summary_card、terminal_spin、server_box、broom、rule_card、note_slip、person_icon、file_doc。
 """
@@ -202,7 +202,7 @@ def cross(pos, col=C_RED, s=1.0):
 
 # ---------------- v011 概念色（script.json concepts，取自 config/style.json concept_pool） ----------------
 C_MODEL = "#B5E36A"    # 模型（蟹身）
-C_HARN = "#7EC8F2"     # 外殼（殼）
+C_HARN = "#7EC8F2"     # Harness（殼）
 C_PREFIX = "#C9A7FF"   # 前綴：指令＋工具定義
 C_HIST = "#FF9F5A"     # 累積上下文（紙卷）
 C_SUB_A = "#FF8FB1"    # Subagent（小蟹）
@@ -234,7 +234,7 @@ def titled_card(w, h, pos, title, col=C_WHITE, stroke=CARD_STROKE, frac=0.040):
 
 
 # =====================================================================
-# 機制角色「小寄」：寄居蟹。蟹身＝模型（萊姆綠），背上的殼＝外殼（藍）。殼越大越喘。
+# 機制角色「小寄」：寄居蟹。蟹身＝模型（萊姆綠），背上的殼＝Harness（藍）。殼越大越喘。
 #   shell: None／"pi"（小殼，4 個小工具）／"codex"（中殼）／"cc"（大殼，塞滿零件）／"generic"
 #   mood: neutral／happy／sweat（冒汗）／wow（驚訝）／tired（瞇眼）
 # =====================================================================
