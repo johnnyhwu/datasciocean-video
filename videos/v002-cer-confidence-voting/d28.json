@@ -1,0 +1,175 @@
+{
+ "video": "v002-cer-confidence-voting",
+ "video_id": "YRKcy7ZuQ7E",
+ "window": "d28",
+ "from": "2026-11-22",
+ "to": "2026-12-19",
+ "fetched_at": "2026-12-24T16:58+08:00",
+ "totals": {
+  "views": 2,
+  "estimatedMinutesWatched": 6,
+  "averageViewDuration": 209,
+  "averageViewPercentage": 45.38,
+  "subscribersGained": 0,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0
+ },
+ "impressions_ctr": {
+  "impressions": 194,
+  "ctr": 0.0103,
+  "days": 27
+ },
+ "_ctr_note": "來自 Reporting API 的 reach 報表（發布至今累計）；None 表示報表還沒產生",
+ "traffic_sources": [
+  {
+   "source": "YT_CHANNEL",
+   "views": 2,
+   "minutes": 6
+  }
+ ],
+ "daily": [
+  {
+   "day": "2026-11-22",
+   "views": 1,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-23",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-24",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-25",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-26",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-27",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-28",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-29",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-11-30",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-01",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-02",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-03",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-04",
+   "views": 1,
+   "minutes": 6
+  },
+  {
+   "day": "2026-12-05",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-06",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-07",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-08",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-09",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-10",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-11",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-12",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-13",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-14",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-15",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-16",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-17",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-18",
+   "views": 0,
+   "minutes": 0
+  },
+  {
+   "day": "2026-12-19",
+   "views": 0,
+   "minutes": 0
+  }
+ ],
+ "retention": [],
+ "relative_retention": []
+}
