@@ -2,9 +2,9 @@
  "schema_version": 1,
  "type": "youtube_video",
  "video_id": "v011-harness-tax",
- "title": "同一個模型，Claude Code 帳單是極簡外殼 Pi 的 5.1 倍，成功率卻幾乎一樣",
- "url": "https://youtu.be/zPtKHqNA1qQ",
- "duration": "12:03",
+ "title": "同一個模型，Claude Code 帳單是極簡版 Pi 的 5.1 倍，成功率卻幾乎一樣",
+ "url": "https://youtu.be/EoXT9rOgt2U",
+ "duration": "12:02",
  "blog_url": "https://datasciocean.com/paper-intro/harness-tax/",
  "lang": "zh-tw",
  "published_at": null

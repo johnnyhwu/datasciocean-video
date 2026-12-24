@@ -1,7 +1,7 @@
 {
  "video": "out/v011-harness-tax/short/short-yt.mp4",
  "title": "同一個 AI，Claude Code 帳單是 Pi 的 5.1 倍？ #Shorts",
- "description": "同一個 AI 模型，換個 Harness，帳單差了 5.1 倍，成功率卻幾乎一樣。\nPi 只有 4 個工具，每題只要 0.030 美元。\n錢燒在哪？模型不記得上一句，所以 Claude Code 這種 Harness，每一輪都把工具說明書和歷史整包重送；一個 token 一份錢。\n換 Claude Fable 5 來拆：Claude Code 帶了 23 個工具，只用過 5 個；另外 18 個沒被叫過，光定義就吃掉整筆帳單的 31.2%。\n鼓勵子代理多派工，成本變成 3 到 24 倍，成功率卻看不出差異。\n不過這是全自動跑分；哪些 Harness 功能真的值得，長片裡講。\n\n▶ 完整 12 分鐘動畫（同一個模型，Claude Code 帳單是極簡 Harness Pi 的 5.1 倍，成功率卻幾乎一樣）：\nhttps://youtu.be/zPtKHqNA1qQ\n\n#Shorts #ClaudeCode #AIAgent #CodingAgent #LLM #DataSciOcean",
+ "description": "同一個 AI 模型，換個 Harness，帳單差了 5.1 倍，成功率卻幾乎一樣。\nPi 只有 4 個工具，每題只要 0.030 美元。\n錢燒在哪？模型不記得上一句，所以 Claude Code 這種 Harness，每一輪都把工具說明書和歷史整包重送；一個 token 一份錢。\n換 Claude Fable 5 來拆：Claude Code 帶了 23 個工具，只用過 5 個；另外 18 個沒被叫過，光定義就吃掉整筆帳單的 31.2%。\n鼓勵子代理多派工，成本變成 3 到 24 倍，成功率卻看不出差異。\n不過這是全自動跑分；哪些 Harness 功能真的值得，長片裡講。\n\n▶ 完整 12 分鐘動畫（同一個模型，Claude Code 帳單是極簡版 Pi 的 5.1 倍，成功率卻幾乎一樣）：\nhttps://youtu.be/EoXT9rOgt2U\n\n#Shorts #ClaudeCode #AIAgent #CodingAgent #LLM #DataSciOcean",
  "language": "zh-TW",
  "category_id": 28,
  "tags": [
@@ -15,6 +15,6 @@
   "DataSci Ocean"
  ],
  "contains_synthetic_media": false,
- "long_video_url": "https://youtu.be/zPtKHqNA1qQ",
- "related_video_note": "上傳後請在 YouTube Studio 把「相關影片（Related Video）」設為 v011 長片 https://youtu.be/zPtKHqNA1qQ（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）"
+ "long_video_url": "https://youtu.be/EoXT9rOgt2U",
+ "related_video_note": "上傳後請在 YouTube Studio 把「相關影片（Related Video）」設為 v011 長片 https://youtu.be/EoXT9rOgt2U（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）"
 }
