@@ -15,7 +15,7 @@
 
 1. 和使用者一律用**繁體中文**溝通。
 2. 看進度：`uv run python lib/state.py list`。有做到一半的影片就從它的狀態接續，不要從頭做。
-3. 看成效有沒有到期：`uv run python lib/analytics.py --due`。標「到期」的就照 `retrospective` skill 的「成效追蹤」抓數據並講給使用者聽——Agent 主動做，不等提醒。
+3. 看成效有沒有到期：`uv run python lib/analytics.py --due`。標「到期」的就照 `retrospective` skill 的「成效追蹤」抓數據，並對照 `state/experiments.md` 驗收到期的實驗，再講給使用者聽——Agent 主動做，不等提醒。
 
 要做影片，從 `.agents/skills/make-video/SKILL.md` 進去，它會告訴你現在該載入哪個步驟的 skill。
 
@@ -75,7 +75,7 @@
 |---|---|
 | 做影片（任何步驟） | `.agents/skills/make-video/SKILL.md`，它再指到各步驟的 skill |
 | 做衍生 Short（長片定案後） | `.agents/skills/make-short/SKILL.md` |
-| 成效追蹤、回顧、修改規則 | `.agents/skills/retrospective/SKILL.md` |
+| 成效追蹤、回顧、修改規則 | `.agents/skills/retrospective/SKILL.md`；改進實驗登記與驗收 `state/experiments.md` |
 | 品質標竿、歷史範例、頻道識別 | `docs/quality-benchmarks.md` |
 | 工作原則完整版、子代理派法 | `docs/working-principles.md` |
 | 卡的格式、怎麼用卡 | `rules/card-format.md`；錨點寫法 `rules/from-social-media/anchor-writing-rules.md` |
@@ -101,7 +101,7 @@ secrets/          YouTube OAuth（不進 git，不讀出）
 videos/<id>/      文字產物：state.json、plan.md、design.md、script.json、factcheck.json、timeline.json、world.py、board.py、
                   scenes.py、thumb.py、review/、upload.json、publish-receipt.json、short/handoff.json（可選 short-2/）、d7.json、d28.json
 out/<id>/         音檔、渲染、成片、short/（不進 git）
-state/            inventory.md、performance.md／.json（供根目錄 analytics）；cards.yaml 首次 `state.py card` 時產生
+state/            inventory.md、performance.md／.json（供根目錄 analytics）、experiments.md（改進實驗與驗收）；cards.yaml 首次 `state.py card` 時產生
 docs/             quality-benchmarks、working-principles、setup、voice-recording、youtube-upload、mascot/
 ```
 
@@ -111,4 +111,4 @@ docs/             quality-benchmarks、working-principles、setup、voice-record
 
 - **Worktree**：在 `.worktrees/<task-slug>` 開工須 `git submodule update --init --remote` 初始化 `concept-wiki/`，並軟連結主 clone 的 `.env`、`secrets/`、`assets/music/`、`assets/sfx/`；Manim 渲染帶 `DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib"`。移除前先把 `out/<id>` 歸位回主 clone 並 `rm -f` 軟連結。
 - **跨 Repo 契約**：`publish-receipt.json` 與 `short/handoff.json` 以根目錄 `docs/contracts.md` 為 SSOT；本 repo 保留 `retrospective` 與 `state/performance.json` 採集（`top_videos[].ours`：長片為影片 ID、衍生 Short 為 `<影片 ID> (short)`、第 2 支為 `<影片 ID> (short-2)`、轉型前舊片為 `null`），跨平台總分析由根目錄 `analytics` skill 執行。
-- **文件同步**：PR 若修改 skill、腳本或跨 repo 交接檔，須同 PR 更新本檔；新增細節優先寫進對應 skill 或 `docs/`，本檔只放定位、紅線與索引。
+- **文件同步**：PR 若修改 skill、腳本或跨 repo 交接檔，須同 PR 更新本檔；因成效分析而改 skill／規則的 PR，須同 PR 在 `state/experiments.md` 登記實驗編號與驗收門檻；新增細節優先寫進對應 skill 或 `docs/`，本檔只放定位、紅線與索引。
