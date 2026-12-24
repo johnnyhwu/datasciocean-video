@@ -384,7 +384,7 @@ def long_len():
 
 def end_state():
     """Main 最後一格＝兩個片尾的第一格：長片縮圖＋三個問題膠囊＋片長。"""
-    hdr = btxt("哪些外殼功能，真的值得？", 0.060, C_WHITE, {"值得？": C_GREEN}, max_w=CW)
+    hdr = btxt("哪些 Harness 功能，真的值得？", 0.060, C_WHITE, {"值得？": C_GREEN}, max_w=CW)
     hdr.move_to([CX, HDR_Y, 0])
     hdr.label = "end_hdr"
     img = ImageMobject(str(THUMB)).set_resampling_algorithm(RESAMPLING_ALGORITHMS["bicubic"])
@@ -396,7 +396,7 @@ def end_state():
     thumb = Group(img, frame)
     thumb.label = "thumb"
     chips = VGroup(pill("① 長任務：歷史越滾越貴", C_HIST, 0.044, C_WHITE), pill("② 早點壓縮，為什麼更貴？", C_GREEN, 0.044, C_WHITE),
-                   pill("③ 外殼該做的三件基本功", C_BASIC, 0.044, C_WHITE)).arrange(DOWN, buff=0.34, aligned_edge=LEFT)
+                   pill("③ Harness 該做的三件基本功", C_BASIC, 0.044, C_WHITE)).arrange(DOWN, buff=0.34, aligned_edge=LEFT)
     if chips.width > CW - 0.2:
         chips.scale_to_fit_width(CW - 0.2)
     chips.move_to([CX, frame.get_bottom()[1] - GAP - 0.02 - chips.height / 2, 0])
@@ -431,7 +431,7 @@ class Main(ShortScene):
         A, E = self.A, self.E
         LX, RX = CX - 1.75, CX + 1.75
         # ---------- 拍 1（k1–k2）：同一個模型換殼，帳單 5.1×、成功率相近（第 0 幀就是完整構圖） ----------
-        hdr = hdr_of("同一個 AI 模型・換個外殼", {"換個外殼": C_HARN}, 0.060)
+        hdr = hdr_of("同一個 AI 模型・換個 Harness", {"換個 Harness": C_HARN}, 0.060)
         ctop = hdr.get_bottom()[1] - GAP - 0.1
         c1 = card(5.1, ctop, label="vs_card")
         t1 = put_tl(B("GPT-5.6 Luna・SWE-bench Lite", 0.040, C_MODEL), c1)

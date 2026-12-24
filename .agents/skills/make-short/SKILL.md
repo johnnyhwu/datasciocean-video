@@ -93,6 +93,12 @@ out/<id>/short/         # 不進 git
    - 畫面：中央安全區顯示 DataSci Ocean YouTube 卡片＋長片縮圖預覽＋「完整動畫連結放留言區／主頁」。
    - 口播範例：「完整動畫去 YouTube 搜 DataSci Ocean，連結我也放在留言區了。」
 
+### 技術術語用社群慣用說法（承襲 `write-script`，v011 使用者 2026-12-23）
+
+- 先查台灣／中文工程師社群實際怎麼講（Google Search、Google Trends）。社群普遍直接講英文的術語（`Harness`、`Subagent`、`Prompt`、`Context`、`Agent`）在顯示稿、唸法稿、燒入字幕、畫面與 `upload.json`／`handoff.json` 文案一律保留英文，不硬翻成「外殼」這類生硬中文；首次出現時用一句白話交代意思。
+- 長片已經改過的術語，Short 跟著用同一個詞（長片與 Short 規範雙向同步）。
+- 英文名稱 TTS 容易唸錯的（例如 `Pi` 會被唸成「必」），唸法稿照 `rules/pronunciation.md` 改寫（`Pi` → 派），畫面與字幕維持原文。
+
 ### TTS 自然語氣白名單（承襲 `narrate/SKILL.md` v007 硬規範）
 - 合成前掃描 `script.json` 的所有 `style`，**嚴禁出現** `放慢`、`拉長`、`模仿逐字`、`無奈`、`傷心`、`落寞`、`沉重`、`遺憾`、`可惜`、`冷靜`、`誇張`、`得意`、`溫和收尾` 等會讓 TTS 拖慢或突變低沉的詞。
 - **80% 句子省略 `style` 或用 `自然清楚、像跟朋友聊天`**，其餘只用白名單：`輕鬆好奇`、`順著接著講`、`語氣稍微提亮`、`自然收束`。
@@ -149,7 +155,7 @@ out/<id>/short/         # 不進 git
    - 同步準備好 `videos/<id>/short/upload.json` 與 `videos/<id>/short/handoff.json`。
 6. **使用者 review OK 後**：
    - YouTube 端：經使用者確認後執行 `uv run python lib/short_upload.py <id> --go` 上傳為私人，定版後執行 `--schedule --go`（預設排在主片公開後 **+1 天 09:00** 二次點火）。
-   - ⚠️ **必做人工步驟：綁定「相關影片（Related Video）」**。API 不能代設，漏綁就少了 Short 導回長片的主要入口。把 `publish-prep` 第 6.6 節的 checklist 連同 Studio 連結交給使用者，**得到「綁好了」的回覆才算 Short 結案**。
+   - ⚠️ **必做人工步驟：綁定「相關影片（Related Video）」**。API 不能代設，漏綁就少了 Short 導回長片的主要入口。**長片在「私人」狀態下不會出現在 Studio「相關影片」選單裡**（使用者 2026-12-23 實測），所以要等長片定版、設好排程公開（或已公開／不公開 Unlisted）後，才把 `publish-prep` 第 6.6 節的 checklist 連同 Studio 連結交給使用者，**得到「綁好了」的回覆才算 Short 結案**。
    - IG Reels / Threads 端：**本 repo 不碰 IG / Threads API**，只確保 `handoff.json` 欄位完整，交由根目錄主控代理（`distribute` skill）統一分發。
 
 ---

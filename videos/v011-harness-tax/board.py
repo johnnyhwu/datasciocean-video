@@ -86,7 +86,7 @@ def vs_card(x, kind, name, price, extra=None, lit=True, mood="neutral", col=C_HA
     return g
 
 
-# ============================ sc01 同一個模型，換個外殼 ============================
+# ============================ sc01 同一個模型，換個 Harness ============================
 def sc01(k):
     S = _Seq("sc01", k)
     out = [dark_canvas(C_HARN, P(0, 1.8))]
@@ -100,12 +100,12 @@ def sc01(k):
         if S.on("h4"):
             out.append(big("5.1×", P(0, -0.55), C_AMBER, 0.075))
         return out
-    # h5～h9：外殼是什麼
+    # h5～h9：Harness 是什麼
     CS, CY = 1.4, -0.45
     out.append(crab(P(-3.6, CY), CS, "tired" if S.on("h8") else "neutral", "cc"))
     out.append(DashedVMobject(Circle(radius=CS * SHELL_R["cc"] + 0.3), num_dashes=40)
                .set_stroke(C_HARN, 3).move_to(P(-3.6 + 0.28 * CS + CS * SHELL_R["cc"] * 0.35, CY + 0.18 * CS + CS * SHELL_R["cc"] * 0.8)))
-    out.append(pill_badge("外殼（Harness）", C_HARN, 0.2, 0.042, C_WHITE, P(-3.4, -1.6)))
+    out.append(pill_badge("Harness", C_HARN, 0.2, 0.042, C_WHITE, P(-3.4, -1.6)))
     if S.at("h6"):
         for x, kd, nm in ((1.7, "cc", "Claude Code"), (3.75, "codex", "Codex"), (5.4, "pi", "Pi")):
             out.append(VGroup(shell_icon(kd, P(x, 1.25), 1.0), lbl(nm, P(x, 0.0), C_WHITE, True)))
@@ -141,7 +141,7 @@ def sc02(k):
             out.append(sh if lit else fade(sh, 0.25))
             if lit:
                 out.append(pill_badge("模型", C_MODEL, 0.2, 0.046, C_WHITE, P(-3.6, -1.25)))
-                out.append(pill_badge("外殼", C_HARN, 0.2, 0.046, C_WHITE, P(3.2, -0.9)))
+                out.append(pill_badge("Harness", C_HARN, 0.2, 0.046, C_WHITE, P(3.2, -0.9)))
         else:
             out.append(pill_badge("HarnessTax：蟹不換，只換殼", C_AMBER, 0.18, 0.046, C_WHITE, P(0, 2.35)))
             for x, kd, nm in ((-4.1, "cc", "Claude Code"), (0, "codex", "Codex CLI"), (4.1, "pi", "Pi")):
@@ -149,7 +149,7 @@ def sc02(k):
                                   lbl(nm, P(x, -1.2), C_WHITE, True)))
         return out
     if S.only("b4", "b6"):
-        g = VGroup(card(5.8, 4.3, P(-3.1, 0.35)), lbl("3 套外殼", P(-3.1, 2.1), C_HARN, True))
+        g = VGroup(card(5.8, 4.3, P(-3.1, 0.35)), lbl("3 套 Harness", P(-3.1, 2.1), C_HARN, True))
         for x, kd, nm in ((-4.95, "cc", "Claude Code"), (-3.0, "codex", "Codex"), (-1.45, "pi", "Pi")):
             g.add(shell_icon(kd, P(x, 1.15), 0.8), lbl(nm, P(x, 0.25), C_WHITE, True))
         for i in range(8):
@@ -170,22 +170,22 @@ def sc02(k):
             if S.on("b7"):
                 g.add(big(txt, P(x, -1.1), C_BLUE if n else C_SUB, 0.058))
             out.append(g)
-        out.append(lbl("72 組配對：同一模型、兩套外殼", P(0, 2.6), C_SUB, True))
+        out.append(lbl("72 組配對：同一模型、兩套 Harness", P(0, 2.6), C_SUB, True))
         if holm:
             out.append(foot("更嚴格的 Holm 校正後：成本 37 組、成功率 0 組", P(0, -2.25)))
         return out
     if S.at("b9"):
         g = VGroup(card(10.6, 3.8, P(0, 0.3), C_AMBER))
         g.add(crab(P(-3.9, 1.0), 0.9, "neutral", None), B("能力 → 模型", 0.066, C_WHITE).move_to(P(0.6, 1.05)))
-        g.add(crab(P(-3.9, -0.65), 0.9, "neutral", "codex"), B("帳單 → 模型＋外殼", 0.066, C_AMBER).move_to(P(0.6, -0.55)))
+        g.add(crab(P(-3.9, -0.65), 0.9, "neutral", "codex"), B("帳單 → 模型＋Harness", 0.066, C_AMBER).move_to(P(0.6, -0.55)))
         out.append(g)
         return out
     if S.on("b10"):
-        rc = VGroup(card(5.0, 4.2, P(-3.4, 0.3), C_AMBER), B("外殼稅（Harness Tax）", 0.046, C_AMBER).move_to(P(-3.4, 1.85)))
+        rc = VGroup(card(5.0, 4.2, P(-3.4, 0.3), C_AMBER), B("Harness Tax", 0.046, C_AMBER).move_to(P(-3.4, 1.85)))
         if S.on("b11"):
-            rc.add(B("貴的外殼成本", 0.042, C_WHITE).move_to(P(-3.4, 0.85)),
+            rc.add(B("貴的 Harness 成本", 0.042, C_WHITE).move_to(P(-3.4, 0.85)),
                    Line(P(-5.0, 0.45), P(-1.8, 0.45)).set_stroke(C_WHITE, 3),
-                   B("便宜的外殼成本", 0.042, C_WHITE).move_to(P(-3.4, 0.05)),
+                   B("便宜的 Harness 成本", 0.042, C_WHITE).move_to(P(-3.4, 0.05)),
                    pill_badge("條件：成功率相近", C_GREEN, 0.18, 0.040, C_WHITE, P(-3.4, -1.0)))
         out.append(rc)
         if S.on("b12"):
@@ -379,7 +379,7 @@ def sc04(k):
                      lbl("改檔 < 5.1%", P(4.6, -0.3), C_SUB)))
         g.add(big("合計 ≥ 90.7%", P(-1.2, -1.35), C_AMBER, 0.056))
         out.append(g)
-        out.append(foot("跨全部 24 組模型 × 外殼組合", P(0, -2.25)))
+        out.append(foot("跨全部 24 組模型 × Harness 組合", P(0, -2.25)))
         return out
     if S.at("d14"):
         g = VGroup(card(12.2, 4.3, P(0, 0.35), C_HIST))
@@ -490,7 +490,7 @@ def sc05(k):
     g.add(lbl("上下文快爆掉時才用", P(-3.0, 0.2), C_SUB, True))
     out.append(g)
     if S.on("e12"):
-        out.append(note_slip("範圍很窄：1 模型・1 外殼・15 題", P(-0.8, -1.4), C_AMBER))
+        out.append(note_slip("範圍很窄：1 模型・1 Harness・15 題", P(-0.8, -1.4), C_AMBER))
     out.append(plumb_at(P(5.4, 0.1), 0.38, lit=True, mood="happy"))
     return out
 
@@ -587,14 +587,14 @@ def sc06(k):
     for i, nm in enumerate(["深度", "併發", "預算"]):
         lk = VGroup(lock_icon(P(1.4 + 1.6 * i, 0.9), C_BASIC if on14 else C_DIM, 1.6), lbl(nm, P(1.4 + 1.6 * i, 0.0), C_WHITE if on14 else C_DIM, True))
         g.add(lk)
-    g.add(lbl("由外殼硬性限制" if on14 else "真的要開的話……", P(3.0, -0.8), C_BASIC if on14 else C_SUB, True))
+    g.add(lbl("由 Harness 硬性限制" if on14 else "真的要開的話……", P(3.0, -0.8), C_BASIC if on14 else C_SUB, True))
     out.append(g)
     if S.on("f14"):
         out.append(foot("工程推論：當起點，用自己的任務校準", P(0, -2.25)))
     return out
 
 
-# ============================ sc07 06・外殼真正該做的事 ============================
+# ============================ sc07 06・Harness 真正該做的事 ============================
 SLOTS = [("① 逾時", C_BASIC), ("② 行程管理", C_BASIC), ("③ 規則下發", C_BASIC)]
 
 
@@ -629,7 +629,7 @@ def premises(S, out):
 
 def sc07(k):
     S = _Seq("sc07", k)
-    out = [dark_canvas(C_BASIC, P(3.5, 1.8)), badge("06・外殼真正該做的事", C_BASIC)]
+    out = [dark_canvas(C_BASIC, P(3.5, 1.8)), badge("06・Harness 真正該做的事", C_BASIC)]
     if S.only("g1", "g3"):
         out.append(crab(P(0, 0.5), 1.1, "neutral", "generic"))
         out.append(slot_row([0, 1, 2] if S.on("g2") else []))
@@ -648,7 +648,7 @@ def sc07(k):
                        lbl("5 次等待迴圈・2 次被收回", P(3.1, -0.3), C_SUB, True), big("卡死 0 次", P(3.1, -1.1), C_GREEN, 0.05))
             out.append(r)
         if S.on("g6"):
-            out[-1].add(big_stamp("外殼強制收回", C_BASIC, P(3.1, 0.75), -4, 0.040))
+            out[-1].add(big_stamp("Harness 強制收回", C_BASIC, P(3.1, 0.75), -4, 0.040))
         return out
     if S.only("g7", "g10"):
         l = VGroup(card(5.9, 4.3, P(-3.1, 0.35)), lbl("Claude Code・Codex", P(-3.1, 2.1), C_WHITE, True))
@@ -668,7 +668,7 @@ def sc07(k):
         top = VGroup(card(12.2, 1.3, P(0, 2.1)), crab(P(-5.25, 1.84), 0.3, "neutral", "cc"),
                      rule_card(P(-2.75, 2.1), "禁止上網找解答"))
         if S.on("g14"):
-            top.add(lbl("我們認為：規則由外殼統一下發", P(2.4, 2.1), C_BASIC, True))
+            top.add(lbl("我們認為：規則由 Harness 統一下發", P(2.4, 2.1), C_BASIC, True))
         elif S.on("g11"):
             top.add(lbl("寫給子代理的提示詞：重述禁令", P(1.75, 2.1), C_SUB), big("24%", P(5.05, 2.1), C_BASIC, 0.05))
         out.append(top)
