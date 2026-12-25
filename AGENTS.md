@@ -1,15 +1,15 @@
 # AGENTS.md
 
-這個 repo 是 **Presentation Layer**：把 DataSci Ocean 的**觀念卡**（`concept-wiki/`，唯讀 submodule）做成 **3Blue1Brown 風格的繁體中文 YouTube 講解影片**（橫式 16:9、3～15 分鐘、目標每週 1 支）＋ 9:16 衍生 Short。**事實正確是底線；讓觀眾想點進來、覺得切身相關，才是 Top Priority。**
+這個 repo 是 **Presentation Layer**：把 DataSci Ocean 的**觀念卡**（`concept-wiki/`，唯讀 submodule）做成 **3Blue1Brown 風格的繁體中文 YouTube 講解影片**（橫式 16:9、目標 12～16 分鐘、硬限 3～18 分鐘、目標每週 1 支）＋ 9:16 衍生 Short。**事實正確是底線；讓觀眾想點進來、覺得切身相關，才是 Top Priority。**
 
 - **Agent 負責**：選題到成片的所有製作、上傳成私人、排程、發布後追蹤成效。
 - **使用者負責**：四個人審關卡，以及說「定版」（之後由 Agent 排程在上一支影片的 5 天後 09:00 自動公開，自 v008 起）。
 
-**頻道一句話**：用 3～15 分鐘的動畫，把一篇 AI 論文的核心機制講清楚，講給知道 LLM、但不讀論文的人（聰明的外行）。
+**頻道一句話**：用 12～16 分鐘的動畫，把一篇 AI 論文的核心機制講清楚，講給知道 LLM、但不讀論文的人（聰明的外行）。
 
 **每支影片都要過三個問題**：① 這個承諾會讓目標觀眾想點進來嗎？字面為真嗎？② 聰明的外行跟得上嗎？哪一段最容易讓人離開？③ 重點能用一句話說完嗎？
 
-**使用者最在乎的**：「**動畫本身要把細節呈現出來**，讓觀眾理解整個技術到底想要表達什麼」；同時要有趣、有創意、敢誇張。誇張是手段，講清楚是目的。旁白要**飽滿自然、像真人工程師跟朋友解釋**，不要電報體短句（v006 回饋，v007 起必改）。
+**使用者最在乎的**：「**動畫本身要把細節呈現出來**，讓觀眾理解整個技術到底想要表達什麼」；同時要有趣、有創意、敢誇張。誇張是手段，講清楚是目的。旁白要**飽滿自然、像真人工程師跟朋友解釋**，不要電報體短句（v006 回饋，v007 起必改）。**v3 升級（使用者 2026-12-26 拍板，v013 起，實驗 E4）**：講稿先寫工程師咖啡廳口語散文再切 TTS 句段、核心章四拍解釋法、過 Humanizer 閘門；動畫改連續空間運鏡 × 物理隱喻 × 極簡字數（Bento 文字卡不再當主舞臺）。
 
 ## 每次開始工作先做三件事
 
@@ -21,8 +21,11 @@
 
 ## 品質基準（細節見 `docs/quality-benchmarks.md`）
 
-- **預設標竿 `videos/v006-bash-vs-typed-tools/`（v2）**：Dark Terminal Editorial × Bento 獨立章節舞臺、5～7 章聚焦、演完留白消化（`hold`）、極簡高對比縮圖。做新影片前先看它的 `design.md` 第 8 節、`world.py`、`scenes_a.py`／`scenes_b.py`、`thumb.py`。
-- **可選模式**：主題本質是單一連續管線時，可用 v001「一張大圖＋鏡頭平移」，於關卡 2 說明。v003／v005 是道具與敘事參考，v004 是反面教材。
+- **v3 預設（v013 起）**：
+  - **講稿**：長片目標 12～16 分鐘（硬上限 18 分／約 3,600 單位）；兩階段寫稿（`prose.md` 口語散文 → `script.json` 句段）；核心章四拍（誤解 → 比喻 → 本質 → 驗證，禁止連續兩句報表唸數字，保留口語過渡與 Open Loops）；`lib/checks/humanizer.py` 閘門＋出聲自唸（`write-script`）。
+  - **動畫**：連續空間運鏡（`MovingCameraScene`／`ThreeDScene`）× 物理隱喻 × 極簡字數（同時畫面字詞 ≤ 6、語意色碼），**禁止 Bento 文字卡當主舞臺**；選用 Blender MCP 混合管線（3D 縮圖＋每片 2～3 段約 10 秒高光鏡頭，`render.py` 用 FFmpeg 剪入），沒有本機 Blender 自動降級為 `ThreeDScene`（`plan-video` 第 4 節、`animate`）。
+- **前一代標竿 `videos/v006-bash-vs-typed-tools/`（v2）**：Dark Terminal Editorial × Bento（v002–v012 預設）；v013 起只沿用它的節奏（演完留白 `hold`、漸進揭露）、聚焦章數、小元件與極簡高對比縮圖。
+- **可選模式**：主題本質是單一連續管線時，可用 v001「一張大圖＋鏡頭平移」（v3 的連續空間就是它的延伸），於關卡 2 說明。v003／v005 是道具與敘事參考，v004 是反面教材。
 - **頻道識別**：開場先丟問題、收尾三點回顧＋片尾動畫、複製聲音旁白、錘錘與單一強調色；**每支都要不同**的結構由 `lib/checks/fingerprint.py` 比對最近 5 支（防 YouTube「重複內容」政策）。
 
 ## 硬性限制（不可違反；想放寬必須明確問使用者）
@@ -49,13 +52,13 @@
 | 失敗 | 同一項失敗 3 次（查核改寫 3 輪、場景渲染 3 次、同一句 TTS 3 次）就停下來回報；**不換成投影片式的備援畫面** |
 | 揭露 | 每支影片的「AI use」欄位都要有明確的建議答案；上傳前檢查 C2PA |
 | 人設 | 旁白不設虛構的人名、頭像或專家身分。錘錘與各集機制角色可以有，但不冒充真人或專家 |
-| 環境 | 套件都裝在專案內：`uv add`／`uv run`，不 `pip install`，不裝任何東西到全域 |
+| 環境 | 套件都裝在專案內：`uv add`／`uv run`，不 `pip install`，不裝任何東西到全域；測試 `uv run pytest`（`lib/test_*.py`）。Blender 是選用的本機 App，repo 不依賴也不代裝，沒有就降級 `ThreeDScene` |
 | git | 不自己 commit 或 push，使用者同意才 commit；只加明確路徑，不用 `git add -A` |
 
 ## 核心工作原則（完整說明與例子見 `docs/working-principles.md`）
 
 - **問題在最便宜的那一步抓**（v004）：結構問題（太擠、像清單、構圖重複、故事跳躍）在**分鏡審**解決，成片自審只剩細節。
-- **腳本和畫面一起寫**：每句都寫下畫面事件；寫不出畫面的句子就改寫或刪掉。
+- **先講再切、腳本和畫面一起寫**（v3）：先寫口語散文 `prose.md`，再切成句段；每句都寫下畫面事件，寫不出畫面的句子就改寫或刪掉。
 - **旁白先行**：先合成量時長再做時間軸，動畫用 `A(句 id, 比例)` 錨定；用 `--estimate` 先做的，合成後必重渲並清掉 `starts late`。
 - **上游一改，下游全部重跑**：`timeline.py` → 低畫質重渲 → 版面檢查全 OK → 1080p → 接縫與逐格 → 重新混音打包。
 - **能用程式檢查的一律交給 `lib/`**，Agent 只做判斷。Agent 看不到動作、聽不到聲音：靜態圖自己打開看，動作靠取樣（`filmstrip.py --step 0.25 --from --to`），聲音靠量測，沒經人眼人耳確認的要明講。
@@ -94,13 +97,13 @@
 concept-wiki/     submodule，唯讀
 config/           style.json、voice.json、zh-cn-terms.yaml
 rules/            卡格式、語速、固定句、發音、外部規則；from-social-media/、from-podcast/ 寫稿參考
-lib/              kit.py（Manim 工具箱）、state.py、tts_gemini.py、timeline.py、render.py、mix.py、upload.py、
-                  short_upload.py、analytics.py…；checks/（claims、fonts、sheet、seams、frames、filmstrip、stt、fingerprint、uxpack、board）
+lib/              kit.py（Manim 工具箱）、state.py、tts_gemini.py、timeline.py、render.py（含 Blender 片段剪入／降級）、mix.py、upload.py、
+                  short_upload.py、analytics.py…；checks/（claims、fonts、humanizer、sheet、seams、frames、filmstrip、stt、fingerprint、uxpack、board）；test_*.py
 assets/           fonts/（OFL）、brand/、music-library.yaml、sfx-library.yaml；music/、sfx/、voice/ 不進 git
 secrets/          YouTube OAuth（不進 git，不讀出）
-videos/<id>/      文字產物：state.json、plan.md、design.md、script.json、factcheck.json、timeline.json、world.py、board.py、
+videos/<id>/      文字產物：state.json、plan.md、design.md、prose.md（v3）、script.json、factcheck.json、timeline.json、world.py、board.py、
                   scenes.py、thumb.py、review/、upload.json、publish-receipt.json、short/handoff.json（可選 short-2/）、d7.json、d28.json
-out/<id>/         音檔、渲染、成片、short/（不進 git）
+out/<id>/         音檔、渲染、成片、blender/（選用 3D 片段與縮圖）、short/（不進 git）
 state/            inventory.md、performance.md／.json（供根目錄 analytics）、experiments.md（改進實驗與驗收）；cards.yaml 首次 `state.py card` 時產生
 docs/             quality-benchmarks、working-principles、setup、voice-recording、youtube-upload、mascot/
 ```

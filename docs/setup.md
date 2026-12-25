@@ -25,6 +25,7 @@ ManimCE 需要 pycairo，而 pycairo 在 macOS 沒有 wheel，要對 cairo 編�
   DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib" uv run python -m manim ...
   ```
   （若是在獨立 worktree，可指向主 repo 的 `.sysdeps/lib` 路徑）。
-- manim 已列在預設依賴群組（`default-groups = ["render"]`），平常 `uv sync`、`uv run` 就有 manim。
+- manim 已列在預設依賴群組（`default-groups = ["render", "dev"]`；`dev` 群組是 pytest，`uv run pytest` 跑 `lib/test_*.py`），平常 `uv sync`、`uv run` 就有 manim。
   如果 uv 快取被清掉、要重新編譯 pycairo，請跑 `scripts/setup.sh`，不要直接 `uv sync`（缺少編譯環境變數會失敗）。
+- **Blender（選用，v3 起）**：只用在 3D 縮圖與每片 2～3 段高光鏡頭（`animate`「Blender MCP 混合管線」）。repo 不安裝也不依賴 Blender：本機有 `Blender.app`／`blender` 指令、而且 session 接了 Blender MCP 工具時才用；沒有就自動降級成 Manim `ThreeDScene`。要安裝 Blender 或 MCP 先問使用者。
 - 沒有 LaTeX：公式用 Text 排（PoC 也是這樣做）。需要 MathTex 時再評估（例如 Typst，manim 0.21 起內建）。

@@ -14,25 +14,27 @@
 | E1 | **鉤子公式＋0–3 秒結果先行**（PR #20）：標題用「具體工具詞＋反直覺雙數字」，長片與 Short 的 0–3 秒先丟結果 | `plan-video` 第 5 節、`publish-prep`、`make-short` | 長片點閱率中位數 **1.7%**（v001–v010，`performance.md` 2026-12-24）；Short 28 天觀看 v008 = 192、v009 = 11、v010 = 68；高標 v006 Short = 1,249 | `v011-harness-tax`（長片 2026-12-25、Short 2026-12-26 公開）、`v012-harness-design`（長片 2026-12-29、Short 2026-12-30 公開） | ①長片點閱率 **≥ 2.6%–3.0%**（2.6% 為 v006 水準，3.0% 為理想）；②Short 觀看明顯高於 v008–v010（> 192）並逼近 v006（約 1,249） | 長片：曝光、點閱率、BROWSE／SUGGESTED 佔比（`--overview` reach、`<id> d7`／`d28`）；Short：觀看、看完比例（`--overview` 的 `<id> (short)`） | v011 d7 **2027-01-01**、d28 **2027-01-22**；v012 d7 **2027-01-05**、d28 **2027-01-26**，v012 d7 後兩支合併初判 | 進行中 |
 | E2 | **專有名詞在地化與發音修正**（PR #22）：社群慣用英文詞保留原文（「外殼」改講 `Harness`），首次出現白話交代；`Pi → 派` 寫入發音表 | `write-script`、`rules/pronunciation.md`、`AGENTS.md` 術語列 | 前 30 秒流失：v001 −53 個百分點、v006 −30 個百分點（僅這兩支有留存曲線）；術語相關留言：尚無紀錄（視為 0） | `v011-harness-tax`、`v012-harness-design` | ①前 30 秒流失小於 v001／v006（< 30 個百分點）；②沒有「聽不懂術語／唸錯」的留言 | d7／d28 的留存曲線前 30 秒（`<id> d7`；觀看太少時沒有曲線，記為樣本不足）；Studio 留言（請使用者轉述或 Agent 讀取） | 同 E1：v011 d7 2027-01-01、d28 2027-01-22；v012 d7 2027-01-05、d28 2027-01-26，之後合併判 | 進行中 |
 | E3 | **Related Video 綁定與漏綁檢查**（PR #20 加警告、2026-12-24 起落地）：Studio 把 Short「相關影片」綁到長片，`analytics.py` 印漏綁警告 | `publish-prep` 第 6.6 節、`lib/analytics.py`、本 skill 第 1 節 | v008–v010 補綁前，長片 `SHORTS_CONTENT_LINKS` = 0；全頻道只有 v006 有 7 次（約為其 Short 觀看的 0.6%） | v008–v010（2026-12-21 補綁）、v011（12-25／12-26 排程公開後綁）、之後每一支 | 長片 `SHORTS_CONTENT_LINKS > 0`，且之後每次 `--overview` 都穩定 > 0 | `--overview` 每支長片的 Short 連結流量、漏綁警告；d7／d28 是固定區間，補綁後看下一次 `--overview` | 下一次 `--overview`（v008–v010 補綁驗證）；v011 d7 2027-01-01 | 進行中 |
+| E4 | **v3 講稿去 AI 味＋路線 A 動畫升級**（使用者 2026-12-26 拍板決定 2、決定 3；PR 見本列 git 紀錄）：①長片目標 12～16 分鐘（上限 18 分／約 3,600 單位）；②兩階段寫稿（`prose.md` 工程師咖啡廳口語散文 → TTS 句段）；③核心章四拍解釋法（誤解 → 比喻 → 本質 → 驗證，禁止連續兩句報表唸數字，保留口語過渡與 Open Loops）；④Humanizer 閘門（`lib/checks/humanizer.py`）；⑤預設視覺改 v3 連續空間運鏡 × 物理隱喻 × 極簡字數（Bento 文字卡不當主舞臺、同時畫面字詞 ≤ 6、`MovingCameraScene`／`ThreeDScene`、語意色碼）；⑥選用 Blender MCP 混合管線（3D 縮圖＋每片 2～3 段約 10 秒高光鏡頭，無 Blender 降級 `ThreeDScene`） | `write-script`、`narrate`、`plan-video`、`animate`、`publish-prep`、`make-short`、`select-topic`、`rules/speech-rate.md`、`docs/quality-benchmarks.md`、`lib/checks/humanizer.py`、`lib/render.py`、`lib/timeline.py`、`AGENTS.md` | **v001–v012（v2 敘事＋Bento，對照組）**：平均看完中位數 **17.1%**（v001–v010 有數據的 9 支，`performance.md` 2026-12-24）；平均觀看秒數已知 v001 81、v002 209、v007 92、v008 16 秒（中位數約 87 秒，首次判讀時用 `performance.json` 補齊 v001–v012）；前 30 秒流失 v001 −53、v006 −30 個百分點；使用者回饋紀錄：v006「有點 AI 感」、v004「像清單／太擠」 | **首支實驗組 `v013`**（之後每一支；v011–v012 不套用） | ①平均觀看秒數中位數 **≥ 基準 1.5 倍**（片長變長後觀眾真的多看）；②平均看完比例 **不低於 17.1%**（變長沒有稀釋留存）；③前 30 秒流失 **< 30 個百分點**；④過程指標：關卡 3 使用者沒有「AI 感」「像投影片／字太多」回饋，成片審 `ux-reviewer` 故事、畫面兩項 **≥ 4** | d7／d28 平均觀看秒數、平均看完、留存曲線前 30 秒（`<id> d7`／`d28`、`--overview`）；`review/selfreview.md` 分數；`design.md` 使用者回饋；`out/<id>/humanizer.txt` | v013 長片公開後 d7、d28（日期於 v013 關卡 4 補上）；v014 d7 後兩支合併初判 | 進行中 |
 
 ## 影片套用對照表
 
 每支影片套用了哪些實驗；`—` 是基準（對照組）。新影片在關卡 4（`publish-prep`）時補一列。
 
-| 影片 | 長片公開 | E1 | E2 | E3 | 備註 |
-|---|---|---|---|---|---|
-| v001-rrf-rank-fusion | 2026-11-16 | — | — | — | 無 Short |
-| v002-cer-confidence-voting | 2026-11-22 | — | — | — | |
-| v003-prompt-repetition | 2026-11-27 | — | — | — | |
-| v004-claude-code-loop | 2026-11-28 | — | — | — | |
-| v005-llm-verifier | 2026-12-01 | — | — | — | |
-| v006-bash-vs-typed-tools | 2026-12-04 | — | — | — | Short 1,249 次、7 次 Short 連結（E1 Short 高標、E3 唯一正例） |
-| v007-videojev-candidate-scoring | 2026-12-07 | — | — | — | |
-| v008-context-keep-offload-compress-delete | 2026-12-10 | — | — | ✓（12-21 補綁） | E1 Short 基準 192 |
-| v009-coding-agents-spend-your-money | 2026-12-15 | — | — | ✓（12-21 補綁） | E1 Short 基準 11 |
-| v010-always-on-agent-sleeps | 2026-12-20 | — | — | ✓（12-21 補綁） | E1 Short 基準 68 |
-| v011-harness-tax | 2026-12-25 | ✓ | ✓ | 待綁（Short 12-26 公開後） | 第一支實驗組 |
-| v012-harness-design | 2026-12-29 | ✓ | ✓ | 待綁（長片 12-29 公開後） | 第二支實驗組；Short 12-30 公開；d7 2027-01-05 |
+| 影片 | 長片公開 | E1 | E2 | E3 | E4 | 備註 |
+|---|---|---|---|---|---|---|
+| v001-rrf-rank-fusion | 2026-11-16 | — | — | — | — | 無 Short |
+| v002-cer-confidence-voting | 2026-11-22 | — | — | — | — | |
+| v003-prompt-repetition | 2026-11-27 | — | — | — | — | |
+| v004-claude-code-loop | 2026-11-28 | — | — | — | — | |
+| v005-llm-verifier | 2026-12-01 | — | — | — | — | |
+| v006-bash-vs-typed-tools | 2026-12-04 | — | — | — | — | Short 1,249 次、7 次 Short 連結（E1 Short 高標、E3 唯一正例） |
+| v007-videojev-candidate-scoring | 2026-12-07 | — | — | — | — | |
+| v008-context-keep-offload-compress-delete | 2026-12-10 | — | — | ✓（12-21 補綁） | — | E1 Short 基準 192 |
+| v009-coding-agents-spend-your-money | 2026-12-15 | — | — | ✓（12-21 補綁） | — | E1 Short 基準 11 |
+| v010-always-on-agent-sleeps | 2026-12-20 | — | — | ✓（12-21 補綁） | — | E1 Short 基準 68 |
+| v011-harness-tax | 2026-12-25 | ✓ | ✓ | 待綁（Short 12-26 公開後） | — | 第一支實驗組 |
+| v012-harness-design | 2026-12-29 | ✓ | ✓ | 待綁（長片 12-29 公開後） | — | E1／E2 第二支實驗組；Short 12-30 公開；d7 2027-01-05；E4 最後一支基準 |
+| v013（製作中） | — | ✓ | ✓ | ✓ | ✓ | **E4 首支實驗組**；同時套用 E1–E3，判讀 E4 以片長、留存類指標為主，點閱率歸 E1 |
 
 ## 實驗判讀紀錄（Readout Log）
 
@@ -40,6 +42,7 @@
 
 | 日期 | 實驗 | 依據（快照／檔案） | 基準線 → 最新實測 | 判讀 | 下一步 | 狀態變化 |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | E4 | `state/performance.md` 2026-12-24 | 建立基準：平均看完中位數 17.1%（v001–v010 有數據 9 支）；平均觀看秒數已知 4 支中位數約 87 秒；前 30 秒流失 v001 −53、v006 −30 | 樣本不足 | 續觀察 | 登記為進行中（v013 起套用） |
 | 2026-12-24 | E1, E2, E3 | `state/performance.md` 2026-12-24 | 建立基準：長片點閱率中位數 1.7%；Short v008 192、v009 11、v010 68；`SHORTS_CONTENT_LINKS` v008–v010 = 0、v006 = 7 | 樣本不足 | 續觀察 | 登記為進行中 |
 
 ## 已結案

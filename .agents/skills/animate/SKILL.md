@@ -5,10 +5,10 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 
 # 第 6 步：動畫
 
-**預設品質標竿是 v006 v2（Dark Terminal Editorial × Bento 獨立章節舞臺）**，開始前先讀這幾個檔，新影片預設直接複用同樣的視覺元件庫與節奏，換的是內容與機制道具：
+**v013 起預設是 v3「連續空間運鏡 × 物理隱喻 × 極簡字數」**（使用者 2026-12-26 拍板路線 A，實驗 E4；規格見下方「結構：v3 連續空間運鏡」與 `plan-video` 第 4 節）。**禁止再把 Bento 文字卡片當主舞臺。** v006 v2 仍是節奏（留白消化、漸進揭露）與小元件（終端機視窗、數字徽章）的參考，開始前可以看這幾個檔：
 
 - `videos/v006-bash-vs-typed-tools/design.md`（第 8 節）：Dark Terminal Bento 設計決策、6 章架構與實務避坑；
-- `videos/v006-bash-vs-typed-tools/world.py`：預設可直接複用的 Bento 元件庫（`dark_canvas`、`bento_card`、`chapter_badge`、`hero_header`、`pill_badge`、`terminal_window`、`num_badge`、`prog_bar`）；
+- `videos/v006-bash-vs-typed-tools/world.py`：舊版 Bento 元件庫，v3 只借小元件當道具零件（`dark_canvas`、`bento_card`、`chapter_badge`、`hero_header`、`pill_badge`、`terminal_window`、`num_badge`、`prog_bar`）；
 - `videos/v006-bash-vs-typed-tools/scenes_a.py`、`scenes_b.py`：獨立章節舞臺、`EditorialScene` 基底類別、低調骨架→漸進點亮、留白消化與片尾寫法（**注意**：`v006` 的 `board.py` 仍為舊版 v1 大圖分鏡，寫新片 Bento 分鏡時請改參考 `v006/scenes_a.py` 或 `v007/board.py`）；
 - `lib/kit.py` 的 `Timed` 類別：`at()`、`cam()`、`finish()`、版面檢查。
 
@@ -17,7 +17,7 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 ## 先確認三件事
 
 1. **旁白已經合成，時間軸是實測的**（`timeline.json` 來自真正的音檔）。碰到每日上限時可以先用 `--estimate` 寫，但合成後一定要重渲、清掉 `starts late`（v001：6 個動作晚起步，一路留到成片）。
-2. **規劃裡已經定好視覺舞臺架構**（預設 Dark Terminal Bento 5～7 章舞臺，或可選一張大圖；見下一節）。沒有就回 `plan-video` 補，不要邊寫邊想。
+2. **規劃裡已經定好視覺架構**（預設 v3：`design.md` 的世界地圖、物理隱喻對照表、語意色碼、字數預算、3D 高光鏡頭清單；或可選一張大圖）。沒有就回 `plan-video` 補，不要邊寫邊想。
 3. **分鏡審做過了**（`write-script` 的「分鏡審」）：`world.py` 已經有了，`layout-board.txt` 是 OK，審查員沒有 `must`。動畫是把分鏡的每一格接成動作，不是重新設計版面。這一步才發現版面不夠，就回 `world.py` 整張重排，再重出分鏡。
 
 ## 工具
@@ -25,9 +25,42 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 - **ManimCE 0.22.1**（Cairo），透過 `lib/kit.py`。環境見 `docs/setup.md`（從零建立用 `scripts/setup.sh`）。
 - 畫靜態圖（草圖、縮圖）不設 `YTV_VIDEO`：`DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib" PYTHONPATH=lib uv run python -m manim -qh -s <檔案> <場景>`（若 repo 搬過家或在 git worktree 遇到 pycairo 舊 rpath 找不到 `libcairo`，`DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib"` 或指向主 repo 的 `.sysdeps/lib` 可直接解決）。
 - 不混用 ManimGL 的 API。不複製或改作 3b1b/videos 的程式碼。
-- 工具已經定案。想換工具先問使用者。
+- **ThreeDScene**：ManimCE 內建，不用另裝。用在 3D 高光鏡頭與 Blender 的降級方案（見下方「Blender MCP 混合管線」）。
+- **Blender（選用，使用者 2026-12-26 同意納入）**：只在本機有 Blender、而且 session 有 Blender MCP 工具時使用；沒有就自動降級，**不要為此安裝任何東西到全域**，要裝先問使用者。
+- 除了上面兩項，工具已經定案。想換工具先問使用者。
 
-## 結構：Dark Terminal Editorial × Bento 獨立章節舞臺（預設）
+## 結構：v3 連續空間運鏡 × 物理隱喻 × 極簡字數（v013 起預設）
+
+- **一個連續的世界**：`world.py` 把每章的主道具擺在同一個世界座標上（章距照舊版大圖教訓：至少一個鏡頭寬，不相干零件間距 ≥ 1.0～1.5 單位）。換章不切黑、不換卡片，用 `self.cam(點, 寬度)` 平移或推近／拉遠過去（`kit.Timed` 繼承 `MovingCameraScene`）。鏡頭移動中畫面不能空（`Succession(Wait(0.6), …)`，見「鏡頭」）。
+- **場景分界照舊**：每場仍是一個 `ScXX(Timed)` 類別；場與場的接縫照一張大圖模式的無縫規則（前一場最後一格寫成 builder，下一場開頭呼叫同一份，`seams.py` 兩項都要過）。
+- **物理隱喻是主角**：每個核心章節的主道具來自 `design.md` 的物理隱喻對照表，旁白講到機制的那一句，道具就發生那件事（漏斗卡住、天秤傾斜、水位溢出）。四拍解釋法的「比喻」拍演道具、「本質」拍推近到道具內部或在道具上疊出真正的元件、「驗證」拍讓數字從道具上長出來。
+- **極簡字數**：同一時間畫面上的字詞 **≤ 6 個**（短標籤、大數字、一個關鍵詞）；句子交給字幕。要放第 7 個字詞前，先讓功成身退的標籤淡出。`humanizer.py` 會用 `screen` 欄位粗估，最後以 `filmstrip.py` 逐張數為準。
+- **語意色碼**：顏色帶意思、全片不變（`design.md` 的色碼表＝`script.json` 的 `concepts`），同一個量在道具、數字、公式上同色；狀態色規則照下方「配色」。
+- **3D**：要深度或空間感的段落（堆疊、層次、從內部看結構）用 `ThreeDScene` 或 Blender 高光鏡頭，每片 2～3 段、各約 10 秒，不要整支片都是 3D（審查與版面檢查都比較弱）。
+- **開場第一句就丟出高反差實測或問題**，核心數字前 5 秒內出現在畫面上（Short 是第一幀，見 `make-short` 第 2 節）。
+- **不准**：Bento 圓角文字卡片當主舞臺、整段旁白句子上畫面、同一構圖連 3 句只加標籤、為了 3D 而 3D（3D 鏡頭也要對應一個技術細節）。
+
+### 3D 鏡頭：Manim ThreeDScene
+
+- `ThreeDScene` 不是 `kit.Timed` 的子類別，`at()`、`A(句, 比例)`、版面檢查都不能用。所以 3D 段落**獨立成一場**（`scenes.py` 裡 `class ScXX(ThreeDScene)`），旁白控制在 1～3 句、約 10 秒，動作時間用 `timeline.json` 該場句子的 `start`／`end` 算出 `wait` 長度（`paths.load_timeline(vid)`），讓關鍵動作仍落在對應句子上；整場長度一定要等於 timeline 的格數（`render.py` 串接時會比對總格數）。
+- 3D 場景的字用 `add_fixed_in_frame_mobjects` 固定在鏡頭平面，字級照下方「版面與可讀性」；字詞同樣 ≤ 6。
+- 沒有自動版面檢查：渲完用 `filmstrip.py --step 0.25 --from --to` 逐張看越界、字幕區、遮擋，並在審查包註明「3D 段落只經逐格目視」。
+- 前後場用同一個構圖銜接：3D 場第一格要和上一場最後一格的 2D 構圖對得上（例如先從正上方俯視、看起來就是上一場的平面圖，再傾斜鏡頭），最後一格再回到下一場的開頭構圖。
+
+### Blender MCP 混合管線（選用；沒有 Blender 時自動優雅降級）
+
+用途只有兩個：**① 3D 縮圖、② 每片 2～3 段約 10 秒的高光 3D 鏡頭**，用 FFmpeg 剪進成片。其餘全部仍用 Manim。
+
+1. **偵測**（規劃時就做，結果寫進 `design.md`）：本機有沒有 Blender（`command -v blender` 或 `/Applications/Blender.app`），session 有沒有 Blender MCP 工具。兩者都有才走 Blender；任一沒有就**降級**：高光鏡頭改寫成 Manim `ThreeDScene`（上一節），縮圖改用 `thumb.py`（可用 `ThreeDScene` 做 3D 感）。降級不算失敗，不用停下來問，但要在關卡 2／3 審查包寫一行。
+2. **標記**：`script.json` 該場寫 `"engine": "blender"`。**同名的 `ScXX(ThreeDScene)` 降級版一定要寫**：`render.py` 找不到 Blender 輸出時會自動改渲這個類別，也讓分鏡、低畫質審片在沒有 Blender 的機器上照樣能跑。
+3. **Blender 端規格**：1920×1080、30fps、無聲，長度 ≥ 該場 timeline 的 `frames`（不足時 `render.py` 會重複最後一格補滿，超過截掉，所以寧長勿短）；輸出放 `out/<id>/blender/<場景 ID>.mp4`（或 `.mov`）。3D 縮圖輸出 `out/<id>/blender/thumb-*.png`，挑中的複製進 `videos/<id>/thumbs/`。Blender 專案檔（`.blend`）放 `out/<id>/blender/`，不進 git。
+4. **內容紀律**：顏色用 `config/style.json` 與本集語意色碼；畫面字詞 ≤ 6，字型只用 `assets/fonts/` 的 OFL 字型（`fonts.py` 掃不到 Blender 內的字，自己對照）；數字只能是這場句子 `screen` 欄位裡、已過查核的數字；模型、材質、HDRI 只用自己建的或 CC0（例如 Poly Haven），記進該集 `design.md`，**不用 AI 生成的 3D 資產、不用授權不明或禁止營利的模型**；不放字幕（字幕是軟字幕）。
+5. **剪入**：`uv run python lib/render.py <id> -q l|h` 會自動處理：`engine: blender` 的場景有檔就用 FFmpeg 縮放到本片解析度、30fps、補齊／截到 timeline 格數，當成這一場；沒檔就渲 `ThreeDScene`。終端機會印出每場用哪一種。
+6. **檢查**：Blender 片段一樣要過 `seams.py`（接縫空檔）、`frames.py`、`filmstrip.py`；版面檢查不適用（`layout-<場>.txt` 會寫明），改用 `filmstrip.py --step 0.25` 逐張看。前後場構圖照上一節銜接。
+
+## 舊版結構：Dark Terminal Editorial × Bento 獨立章節舞臺（v002–v012，不再是預設）
+
+以下保留給維護舊片與借用小元件；**新片不准用 Bento 卡片當主舞臺**。
 
 - **每章獨立潔淨舞臺（v006 標竿）**：5～7 章，每章以 `C0 = ORIGIN` 自成一張高對比深炭黑細網格底（`#090D16`）＋柔和氛圍光暈的 Bento 舞臺，絕不露鄰站殘線。
   - **鏡頭偏移（v007 實測修正）**：呼叫 `self.cam_set(UP * 0.95, 14.0)`（**不要用 `UP * 0.35`**）。因為 `lib/kit.py` 的 `view(p)` 會自動減去 `MIDY` 以騰出下方字幕區，若只設 `UP * 0.35` 會導致 Bento 頂部徽章與主標題超出畫面上緣；`UP * 0.95` 可讓頂部與字幕區都穩穩落在安全框內。
@@ -35,7 +68,6 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
   - **一進場先給低調骨架（opacity 0.20～0.25），講到該區塊才點亮**，保持視覺焦點集中。
   - 背景一律 `bg: "flat"`（搭配 `dark_canvas()` 的 `nocheck = True` 與 `set_z_index(-10)`）。
 - **演完留白消化**：每個核心概念或大數字揭曉後，留 0.35～0.70 秒 `hold` 與輕微尾段呼應（`self.tail(...)`），讓觀眾消化完再進下一章。
-- **開場第一句就丟出高反差實測或問題**，核心數字前 5 秒內出現在畫面上（Short 是第一幀，見 `make-short` 第 2 節）；不是定義、不是頻道介紹。
 - **畫面不放整段旁白句子**。句子交給字幕；卡片上只放粗體主標題、短標籤、大數字、終端機指令與公式。
 - **Bento 卡片排版與嚴禁濫用 `overlap_ok`（v007 教訓，硬規範）**：
   - **禁止在 `world.py` 用 `overlap_ok = True` 壓掉版面報錯**：`lib/kit.py` 會在同一畫面超過 3 個物件設 `overlap_ok = True` 時直接報錯阻擋。要把「卡片底框＋裡面的文字／終端機／標籤／圖示」包進**同一個頂層 `VGroup`**，不要拆成互相重疊的多個頂層物件再用 `overlap_ok` 靜音！
@@ -81,7 +113,7 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 | 點沿路徑走 | v001 的 `travel()`（最後 20% 淡掉；走完直接 `remove` 會跳一下） |
 | 殘影、小配角 | `FadeIn`。**不要所有東西都淡入**，這是前幾版被說粗糙的原因之一 |
 
-**Dark Terminal Editorial × Bento 元件語彙（v006 預設）**：使用 `bento_card`、`chapter_badge`、`hero_header`（粗體高對比主標題）、`pill_badge`、`num_badge`、`terminal_window`（`Menlo` 等寬字體）、`prog_bar`。公式與數學變數用 `M()`（襯線，變數加 `italic=True`），分數用 `fraction()`。仍然避免：擁擠的純文字表格、每個動作都浮誇彈跳、整場只有單調淡入而無機制演繹。
+**v3 語彙**：物理道具用 `VGroup` 自己組（一個道具＝一個頂層群組），會變的狀態接 `ValueTracker`；鏡頭用 `self.cam()`；3D 用 `ThreeDScene` 的 `move_camera`、`begin_ambient_camera_rotation`（轉速慢、只在 hold 時）。**舊版 Bento 元件語彙（v006，只借小元件）**：使用 `bento_card`、`chapter_badge`、`hero_header`（粗體高對比主標題）、`pill_badge`、`num_badge`、`terminal_window`（`Menlo` 等寬字體）、`prog_bar`。公式與數學變數用 `M()`（襯線，變數加 `italic=True`），分數用 `fraction()`。仍然避免：擁擠的純文字表格、每個動作都浮誇彈跳、整場只有單調淡入而無機制演繹。
 
 ### 會變的量
 
@@ -153,7 +185,8 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 ## 收尾（每支都一樣的結構）
 
 1. **三點回顧（3 句帶走）**，每點一句（或一段）旁白：
-   - **Bento 舞臺（預設）**：以三張高對比帶編號的 Bento 重點卡（`01 / 02 / 03`）依序點亮，每張配 1 句核心重點與對應功能色，最後全部點亮定格；
+   - **v3 連續空間（預設）**：鏡頭拉遠到整個世界，依序點亮三章的主道具（`01 / 02 / 03`），每個道具旁一個短詞（≤ 3 字詞），用該概念的語意色；
+   - **舊版 Bento 舞臺**：三張帶編號的重點卡依序點亮；
    - **一張大圖模式（可選）**：拉到全景，一道光沿整條路流一次，用細線圓角框框住對應元件＋短詞（`recap_frame()`、`recap_item()`）。
 2. **錘錘說 blog 固定句**：從上方垂下來，`look(DOWN)`、`hop(-0.22)` 往下點兩下，旁邊寫「完整文章／在說明欄」。錘錘本身就是往下指的箭頭。這行字要比回顧小一級、位置低一點，不然會被讀成第四點。
 3. **頻道片尾動畫**（最後 20 秒）：最後一場設 `END_BRAND = True`，`kit.Timed.brand_outro` 會把 logo 演出來（海水漲上來 → 錘錘垂進海裡、在深處亮起來 → 寫出 DataSci Ocean）。場上還有錘錘或提示文字時，覆寫 `end_clear()` 回傳收掉它們的動畫；錘錘要拉到鏡頭上緣之外。**這段是品牌識別，每支都一樣，不要改。** 範例：v006 `scenes_b.py` 的 `Sc06`、v001 的 `Sc08`。

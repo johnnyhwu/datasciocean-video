@@ -20,7 +20,8 @@ videos/<id>/short/
 ├── plan.md             # 爆點選題、四段骨架、白話因果鏈、導流鉤子設計
 ├── script.json         # 逐句顯示稿、唸法稿與畫面事件（含雙片尾段 outro_yt / outro_social）
 ├── timeline.json       # 實測時間軸（含兩個片尾的時長）
-├── scenes.py           # 1080x1920（9:16）Manim Dark Terminal Editorial × Bento 場景（複用 ../world.py）
+├── prose.md            # v3 第一階段口語散文（先寫散文、再切句，同長片 write-script）
+├── scenes.py           # 1080x1920（9:16）Manim 場景（v3：複用長片 ../world.py 的物理隱喻道具與語意色碼）
 ├── upload.json         # YouTube Shorts 上傳設定（標題含 #Shorts、說明欄含長片連結）
 ├── upload-result.json  # lib/short_upload.py 上傳／排程後寫入
 └── handoff.json        # 給根目錄主控代理（distribute skill）發佈 IG Reels / Threads 的標準交接檔
@@ -93,6 +94,13 @@ out/<id>/short/         # 不進 git
    - 畫面：中央安全區顯示 DataSci Ocean YouTube 卡片＋長片縮圖預覽＋「完整動畫連結放留言區／主頁」。
    - 口播範例：「完整動畫去 YouTube 搜 DataSci Ocean，連結我也放在留言區了。」
 
+### v3 寫稿與去 AI 味（承襲 `write-script`「v3 兩階段寫稿」，2026-12-26）
+
+- **兩階段**：先在 `short/prose.md` 用工程師咖啡廳口語把 50 秒講一遍（不切句、不管字幕），唸順了再切成 `script.json` 句段；切句不刪口語過渡詞。
+- **四拍壓縮版**：16–38 秒的 Aha! 段照長片四拍走一次——直覺誤解（一句）→ 生活比喻（就是長片的物理隱喻道具）→ 技術本質 → 關鍵數字驗證。0–3 秒鉤子已經給了結果，驗證拍改成講「為什麼會差這麼多」，不重唸同一組數字。
+- **禁止連續兩句報表唸數字**；Open Loop 至少 1 個（38–52 秒那句就是）。
+- **Humanizer 閘門**：`uv run python lib/checks/humanizer.py <id> --short 1`（第 2 支 `--short 2`）要沒有 must；`short/script.json` 頂層寫 `"narrative": "v3"`、Aha! 段的 segment 標 `"core": true`、句子標 `"beat"`，Open Loop 至少 1 句。程式過了再出聲唸一遍。
+
 ### 技術術語用社群慣用說法（承襲 `write-script`，v011 使用者 2026-12-23）
 
 - 先查台灣／中文工程師社群實際怎麼講（Google Search、Google Trends）。社群普遍直接講英文的術語（`Harness`、`Subagent`、`Prompt`、`Context`、`Agent`）在顯示稿、唸法稿、燒入字幕、畫面與 `upload.json`／`handoff.json` 文案一律保留英文，不硬翻成「外殼」這類生硬中文；首次出現時用一句白話交代意思。
@@ -106,9 +114,11 @@ out/<id>/short/         # 不進 git
 
 ---
 
-## 3. 9:16 直式 Bento 視覺、防重疊與手機安全區硬規範
+## 3. 9:16 直式視覺、防重疊與手機安全區硬規範
 
-**嚴禁把 16:9 長片直接裁切縮放**——必須在 `scenes.py` 中以 `config.pixel_width = 1080; config.pixel_height = 1920; config.frame_width = 9.0; config.frame_height = 16.0` 重新構圖，複用長片 `world.py` 元件庫維持品牌一致性：
+**嚴禁把 16:9 長片直接裁切縮放**——必須在 `scenes.py` 中以 `config.pixel_width = 1080; config.pixel_height = 1920; config.frame_width = 9.0; config.frame_height = 16.0` 重新構圖，複用長片 `world.py` 元件庫維持品牌一致性。
+
+**v3 視覺（v013 起，和長片 `animate`「v3 連續空間運鏡」同步）**：主角是長片的**物理隱喻道具**，不是 Bento 文字卡；鏡頭在直式畫面裡上下平移、推近道具內部；**同一時間畫面上字詞 ≤ 4～6 個**（直式更窄，燒入字幕另計）；語意色碼與長片一致。長片有 Blender／`ThreeDScene` 高光鏡頭時，可以用同一個 3D 場景**改成 1080×1920 構圖重渲**一段（不准裁切橫式成片），檔案放 `out/<id>/short/blender/`，沒有 Blender 就用 `ThreeDScene` 直式版或省略。下面「卡片」相關的規則，套在 v3 就是「每個道具＝一個頂層群組」。
 
 1. **三平台安全區（Hard Rule）**：
    - **頂部預留 12%**（狀態列／搜尋欄）。

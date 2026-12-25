@@ -7,6 +7,7 @@ description: 影片第 5 步「旁白」：用 Gemini TTS 逐句合成唸法稿�
 
 ## 合成前
 
+0. **Humanizer 閘門再跑一次**：`uv run python lib/checks/humanizer.py <id>` 要沒有 must（查核期間改過句子最容易把口語過渡詞改掉；見 `write-script`「Humanizer 朗讀去 AI 味閘門」）。
 1. **Gemini TTS 已獲使用者長期授權（2026-12-02）**：可直接執行合成，不必停等報價確認（一支 10 分鐘影片約 US$0.14，2027-01-01 起約加倍）；但在最終交付報告與 PR 中務必附上實際估算費用與本機最終成片（`-nomusic.mp4`）的完整絕對路徑。
 2. 確認 `config/voice.json` 的 `narrator` 是定案的聲音。
    - 定案（2026-11-10）：使用者本人的複製聲音 `voice_671rii51x0an`，盲聽勝過 Zubenelgenubi。最後一次使用後保留 1 年，過期就用 `lib/voice_create.py` 重建（錄音稿在 `docs/voice-recording.md`）。
@@ -44,7 +45,7 @@ uv run python lib/checks/stt.py <id>               # 每句轉回文字比對；
 
 ## 片長與節奏檢查
 
-`timeline.py` 會印出總長與每句時長。除了確認總長落在 3～15 分鐘內，也要掃一眼每句時長分布：如果大量句子只有 1.5～2.5 秒且句句都配長 `hold`，聽起來容易碎裂、像 AI 電報體；趁還沒做動畫前回去把口語銜接補飽滿或調短句內 `hold`，改過的句子記得重新查核。
+`timeline.py` 會印出總長與每句時長。除了確認總長落在 3～18 分鐘內（v3 目標 12～16 分鐘，低於 12 分 `timeline.py` 會提醒），也要掃一眼每句時長分布：如果大量句子只有 1.5～2.5 秒且句句都配長 `hold`，聽起來容易碎裂、像 AI 電報體；趁還沒做動畫前回去把口語銜接補飽滿或調短句內 `hold`，改過的句子記得重新查核。
 
 ## 完成
 
