@@ -1,0 +1,11 @@
+{
+ "schema_version": 1,
+ "type": "youtube_video",
+ "video_id": "v012-harness-design",
+ "title": "只留一個 Bash：大模型更準又省一半，小模型崩到 10.2%",
+ "url": "https://youtu.be/OW1DicePsw4",
+ "duration": "10:24",
+ "blog_url": "https://datasciocean.com/paper-intro/harness-design-coding-agents/",
+ "lang": "zh-tw",
+ "published_at": "2026-12-29T09:00:00+08:00"
+}

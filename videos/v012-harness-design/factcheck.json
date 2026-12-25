@@ -1,0 +1,2033 @@
+{
+ "sentences": {
+  "h1": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2",
+    "toolset-vs-bash-capability-crossover#c3"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：8 個工具（含 bash）收成純 Bash；純 Bash 下仍保留 update_plan 等輔助工具，屬細節，旁白「只剩一個 Bash」指這 8 個工作區工具，可接受；條件 SWE-Bench Verified・T4・128k・開規劃在畫面"
+  },
+  "h2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8",
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：550B 全工具 65.8% 對純 Bash 69.4%"
+  },
+  "h3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8",
+    "toolset-vs-bash-capability-crossover#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：30B 25.2% → 10.2%；「直接崩掉」是對 −15.0 pp 的口語渲染，有數字佐證"
+  },
+  "h5": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "口語渲染 h2–h4 的卡上數字（+3.6 pp、成本降、30B 25.2→10.2），未加新事實"
+  },
+  "h6": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "反差提問；與 toolset#c13「依 Bash 熟練度 × 任務型態配置」一致，h8 補上任務與視窗"
+  },
+  "h7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1",
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：對應 c1「換一個模型、換一種任務、換一檔視窗，效果方向就可能翻轉」，保留「可能」與三種條件；「列不列待辦」＝規劃、「對話太長怎麼辦」＝上下文管理（c3）。非阻擋：visual 小籤仍只有「換模型」「換任務」，建議補「換視窗」"
+  },
+  "b1": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "intro-2，{主題}=Coding Agent 的 Harness 設計"
+  },
+  "b2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b9": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3",
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "「不是全因子設計」限定放在畫面小字"
+  },
+  "b10": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b12": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "b14": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：SWE-Bench Verified 500 題全 Python、Terminal-Bench 2.1 89 題命令列；原 b15 的 4 檔視窗・176 組設定移到畫面"
+  },
+  "c1": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "列舉不全（缺 write_file、list_files、glob_files、web_fetch）但說了 8 個，非錯誤"
+  },
+  "c2": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "護欄＝file_state 先讀後寫＋改檔後自動診斷"
+  },
+  "c3": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "「護欄全拆掉」＝繞過先讀後寫檢查與自動靜態診斷；「只留一個 Shell」省略了 update_plan 等輔助工具，屬可接受簡化"
+  },
+  "c4": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c6": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：＝c4「Terminal-Bench 上有 66% 的純 Bash 軌跡在這種越界呼叫之後中斷」，主詞 30B 承 c4 句，分母（純 Bash 軌跡）有說"
+  },
+  "c7": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：71→15 回合承 Terminal-Bench；75.4%→「四分之三」取整不改意思，SWE-Bench 在旁白與畫面"
+  },
+  "c9": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c10": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場"
+  },
+  "c11": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c10"
+   ],
+   "verdict": "pass",
+   "note": "有「論文推斷」"
+  },
+  "c13": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c7",
+    "toolset-vs-bash-capability-crossover#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：550B SWE-Bench 工具呼叫 −32%→「三成多」正確；re-patch 4.6→1.5 口語「從四五次降到一兩次」，兩值都落在區間內，不誇大"
+  },
+  "c14": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8",
+    "toolset-vs-bash-capability-crossover#c7",
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「帳單少一半多」：T#c1 卡上成本下降 53%（$2.33→$1.11），符合"
+  },
+  "c15": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c16": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c6",
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：趨勢句：30B 工具集 +15.0（大贏）、120B +1.6（幾乎打平）、550B Bash +3.6（反過來）；精確值與 SWE-Bench 條件在畫面。「中模型」承 c15「三種尺寸」指 120B"
+  },
+  "c17": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c18": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c19": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c11",
+    "toolset-vs-bash-capability-crossover#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c20": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "結論性限定（整套介面總和效應）已口語說出"
+  },
+  "d1": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d3": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c3"
+   ],
+   "verdict": "pass",
+   "note": "「一次只做一項」＝同時只能一項 in_progress；執行紀律是程式攔截或 Prompt 約束不明屬細節，可不唸"
+  },
+  "d5": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c2",
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "「貼在輸入尾端」依據 c12 限定「論文的寫法是把計畫附加到模型輸入尾端」"
+  },
+  "d6": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：「一半的執行只走 5 回合以內」是 c4「中位軌跡只有 5 回合」的白話，中位數 5 ⇒ 至少一半 ≤ 5 回合，忠實、不更強；「一下子就收工」是 c4「太早放棄」的口語。非阻擋：d 段畫面仍無「SWE-Bench」條件小字"
+  },
+  "d7": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：68.6%→「將近七成」、58.4%→「過半」，取整方向正確不誇大；「停在找檔案」是「定位階段」口語化（沿用前輪判定）"
+  },
+  "d8": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d9": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "d10": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1",
+    "harness-design-conditional-system#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：13.6%→25.2% 為 1.85 倍，「快翻倍」＝接近兩倍、未說已翻倍，且同句給出精確數字，可接受"
+  },
+  "d11": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4",
+    "planning-scaffold-vs-brake#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：0.02→0.09 美元＝2→9 美分；「多出來的回合就是多出來的錢」對應 c5"
+  },
+  "d12": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c5",
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e1": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e2": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c7"
+   ],
+   "verdict": "pass",
+   "note": "有「論文推測」，符合 c7「只是推測」"
+  },
+  "e3": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：中位軌跡 550B 108→74、Mistral 68→53，條件在畫面"
+  },
+  "e4": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c7",
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「最多只掉 2 個百分點」＝550B −2.0、Mistral −0.4，最大值 2.0 正確；「大約三成」對 −30%／−32% 正確；原 e6 成本數字移入畫面，已涵蓋；SWE-Bench 限定由 e3 畫面與 e8 旁白交代"
+  },
+  "e8": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": "c1 限定「強模型省錢主要在 SWE-Bench；550B 在 Terminal-Bench 只省 3.6%」已口語說出"
+  },
+  "e9": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c11",
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e10": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12",
+    "planning-scaffold-vs-brake#c2"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：「順帶一提」降低語氣；Prefix Cache 只重用從頭相同的前綴＝c12；工程推論限定由同場 e14 口語交代"
+  },
+  "e12": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e13": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "3 萬到 10 萬＝卡上 30k 到 100k"
+  },
+  "e14": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "c12 限定「blog 的工程推論，論文完全沒有討論 KV Cache 命中率」已口語說出，用「我們」"
+  },
+  "f2": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f3": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "f4": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f5": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c3",
+    "context-mgmt-survival-staged-elision#c11"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：M1 純規則不呼叫 LLM、換成短 Stub；「零成本」見 c11"
+  },
+  "f6": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c3"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪："
+  },
+  "f7": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c4",
+    "context-mgmt-survival-staged-elision#c9",
+    "context-mgmt-survival-staged-elision#c11"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「四種管理套餐」＝T1～T4（c9「這四種管理策略」，T0 是無管理不算），正確；60%／85%＝軟門檻 0.60、硬門檻 0.85，「省略完仍超過 0.85 才摘要」口語為「超過 85% 才摘要」可接受"
+  },
+  "f8": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "harness-design-conditional-system#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：條件 SWE-Bench・T1～T4 平均 vs T0・四模型平均在畫面"
+  },
+  "f9": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：卡上 550B 與 Mistral 開管理都落在 51%～66%，只講 550B 仍真"
+  },
+  "f10": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "context-mgmt-survival-staged-elision#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：「撐爆視窗」＝爆窗率的白話；128k 下完全不管（T0）SWE-Bench 爆窗率 8.7% <10%＝「不到一成」正確。注意只對 SWE-Bench 成立（Terminal-Bench 128k 是 12.1%），本句承 f8 的 SWE-Bench 標示可接受；非阻擋：畫面可補「SWE-Bench・32k → 128k」"
+  },
+  "f12": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "harness-design-conditional-system#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f13": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c9",
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：T4 在 8 組「模型×基準」面板中 7 組成本最低、比較對象 T1～T3，畫面已註「8 組＝4 個模型 × 2 個考場・不含 T0」"
+  },
+  "f14": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c11",
+    "context-mgmt-survival-staged-elision#c4",
+    "context-mgmt-survival-staged-elision#c10"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：有「論文的解釋」；「常常用不到摘要」對應 c11「很多情況根本走不到需要摘要的地步」。注意：visual 寫「85% 紅線一次都沒被碰到、摘要機蓋上灰布」比卡強（卡上是 M3 呼叫次數比 T3 少，不是零），動畫請改成紅線偶爾被碰到、摘要機少動"
+  },
+  "f15": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c13",
+    "context-mgmt-survival-staged-elision#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：64 組開 M2 設定中 36 組（56.3%）從沒呼叫 recall_event→「過半」；準確率沒變好＝T2 對 T1 等權平均 −0.36 pp、15 勝 14 負"
+  },
+  "g1": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g4": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g5": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g6": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g7": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c10",
+    "planning-scaffold-vs-brake#c11"
+   ],
+   "verdict": "pass",
+   "note": "blog 判斷，以「我們建議」呈現"
+  },
+  "g8": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g9": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g10": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c11"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：粗略代理與 TB 不顯著的限定已由 g10b 補上"
+  },
+  "g11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r2": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r3": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c4",
+    "planning-scaffold-vs-brake#c1",
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r4": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c10",
+    "planning-scaffold-vs-brake#c1",
+    "planning-scaffold-vs-brake#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r5": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "harness-design-conditional-system#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r6": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "blog-2"
+  },
+  "g10b": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c11",
+    "toolset-vs-bash-capability-crossover#c14"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：「很多差距小到可能只是運氣」是 c11「許多 Terminal-Bench 的單格對照沒有達到顯著水準」的白話；用「可能」、未說「就是運氣」，不比卡更強。前半＝c11／c14「模型規模只是能力的粗略代理」"
+  }
+ },
+ "screen": {
+  "8 個工具 → 只留 Bash": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "550B": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8",
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h2"
+  },
+  "65.8% → 69.4%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8",
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h2"
+  },
+  "$2.33 → $1.11／題": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8",
+    "toolset-vs-bash-capability-crossover#c7"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h3"
+  },
+  "30B": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h4"
+  },
+  "25.2% → 10.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h4"
+  },
+  "看模型": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "工具": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1",
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h7"
+  },
+  "規劃": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1",
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h7"
+  },
+  "上下文管理": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1",
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 h7"
+  },
+  "Harness": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "語言模型": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "組輸入": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b3"
+  },
+  "執行工具": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b3"
+  },
+  "寫回歷史": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b3"
+  },
+  "黑盒子": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b5"
+  },
+  "差異來自哪？": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b5"
+  },
+  "固定底座": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3",
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b9"
+  },
+  "一次只撥一個": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3",
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b9"
+  },
+  "動作空間": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b10"
+  },
+  "8 個工具": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b10"
+  },
+  "只給 Bash": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b10"
+  },
+  "Nemotron-3": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b12"
+  },
+  "120B": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b12"
+  },
+  "Mistral-Medium-3.5-128B": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b12"
+  },
+  "SWE-Bench Verified・500 題": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b14"
+  },
+  "Terminal-Bench 2.1・89 題": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 b14"
+  },
+  "全工具集：8 個": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c1"
+  },
+  "read_file": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c1"
+  },
+  "edit_file": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c1"
+  },
+  "grep_text": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c1"
+  },
+  "bash": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c1"
+  },
+  "先讀後寫": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c2"
+  },
+  "改完自動診斷": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c2"
+  },
+  "純 Bash": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c3"
+  },
+  "改完自己讀回確認": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c3"
+  },
+  "30B・純 Bash": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c4"
+  },
+  "呼叫不存在的工具": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c4"
+  },
+  "Terminal-Bench": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c6"
+  },
+  "71 → 15 回合": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c7"
+  },
+  "75.4% 沒改檔就結束": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c7"
+  },
+  "SWE-Bench": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c7"
+  },
+  "動作詞彙 ↔ 介面": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c5"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c9"
+  },
+  "550B・純 Bash": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "打包成一條指令": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c10"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c11"
+  },
+  "拆成很多小互動": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c10"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c11"
+  },
+  "工具呼叫 −32%": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c7",
+    "toolset-vs-bash-capability-crossover#c8"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c13"
+  },
+  "重複修補 4.6 → 1.5 次": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c7",
+    "toolset-vs-bash-capability-crossover#c8"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c13"
+  },
+  "550B・SWE-Bench": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c7",
+    "toolset-vs-bash-capability-crossover#c8"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c13"
+  },
+  "$2.33 → $1.11": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c8",
+    "toolset-vs-bash-capability-crossover#c7"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c14"
+  },
+  "工具集優勢": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c15"
+  },
+  "+15.0": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c16"
+  },
+  "+1.6": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c16"
+  },
+  "−3.6": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "工具集優勢為負＝Bash 贏 3.6"
+  },
+  "交叉點": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c16"
+  },
+  "SWE-Bench・成功率差（百分點）": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c16"
+  },
+  "SWE-Bench：工具集 +23.2": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c18"
+  },
+  "Terminal-Bench：Bash +6.7": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c11",
+    "toolset-vs-bash-capability-crossover#c12"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c19"
+  },
+  "整套介面的總和效應": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c20"
+  },
+  "Prompt・檔案追蹤・診斷一起換": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 c20"
+  },
+  "update_plan": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d1"
+  },
+  "沒有 Planner 模型": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d1"
+  },
+  "第一步：先寫計畫": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d3"
+  },
+  "一次一項": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d3"
+  },
+  "做完打勾": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d3"
+  },
+  "不寫進歷史": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c2",
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d5"
+  },
+  "貼在輸入尾端": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c2",
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d5"
+  },
+  "30B・關規劃": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：d6"
+  },
+  "68.6% 沒改檔": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：d7"
+  },
+  "58.4% 停在定位": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：d7"
+  },
+  "太早放棄": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d8"
+  },
+  "68.6% → 27.8%": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d9"
+  },
+  "5 → 40 回合": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d9"
+  },
+  "13.6% → 25.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1",
+    "harness-design-conditional-system#c7"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d10"
+  },
+  "$0.02 → $0.09／題": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4",
+    "planning-scaffold-vs-brake#c5"
+   ],
+   "verdict": "pass",
+   "note": "沿用 d11"
+  },
+  "鷹架": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Mistral": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e1"
+  },
+  "改完一直驗證": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c7"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e2"
+  },
+  "550B：108 → 74 回合": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e3"
+  },
+  "Mistral：68 → 53 回合": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e3"
+  },
+  "定位": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e4"
+  },
+  "修補": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e4"
+  },
+  "驗證": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e4"
+  },
+  "550B：67.8% → 65.8%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：e5"
+  },
+  "Mistral：69.0% → 68.6%": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：e5"
+  },
+  "550B：$3.31 → $2.33（約 −30%）": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c7",
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：e5，原 e6 數字"
+  },
+  "Mistral：$4.65 → $3.14（約 −32%）": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c7",
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：e5，原 e6 數字"
+  },
+  "Terminal-Bench：550B 只省 3.6%": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e8"
+  },
+  "煞車": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "為什麼放最後？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "第 4 輪：e10 提問"
+  },
+  "Prefix Cache": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：e10"
+  },
+  "從頭完全相同才能重用": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：e10"
+  },
+  "計畫放尾端": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e12"
+  },
+  "全部命中": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e12"
+  },
+  "30k～100k tokens": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e13"
+  },
+  "全部失效": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": "沿用 e13"
+  },
+  "我們的工程推論": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "視窗上限": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f3"
+  },
+  "報錯終止": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f3"
+  },
+  "前言區": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f4"
+  },
+  "中段": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f4"
+  },
+  "近期視窗": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f4"
+  },
+  "M1 省略": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c3",
+    "context-mgmt-survival-staged-elision#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f5"
+  },
+  "零成本": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c3",
+    "context-mgmt-survival-staged-elision#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f5"
+  },
+  "M2 回溯": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f6"
+  },
+  "M3 摘要": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c3"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f6"
+  },
+  "0.60 → 省略": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0.85 → 摘要": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "32k：+35.7 pp": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "harness-design-conditional-system#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f8"
+  },
+  "550B・32k": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c5"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f9"
+  },
+  "保命，不是加分": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "harness-design-conditional-system#c6"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f12"
+  },
+  "先免費攔下": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f14"
+  },
+  "少叫摘要": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 f14"
+  },
+  "開了 M2 的設定：56.3% 從沒叫過": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：f15"
+  },
+  "準確率沒變好": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：f15"
+  },
+  "沒有通用最佳解": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g1"
+  },
+  "規劃：30B 救命": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g2"
+  },
+  "550B・Mistral 省錢": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g2"
+  },
+  "30B・120B：工具集": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g3"
+  },
+  "550B：Bash": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g3"
+  },
+  "30B：56.3% 卡在找檔案": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c9"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g4"
+  },
+  "550B・Mistral：約 57%～65% 卡在修補": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c9"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g5"
+  },
+  "別只看通過率": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c10",
+    "planning-scaffold-vs-brake#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g7"
+  },
+  "沒改檔就結束": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c10"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g8"
+  },
+  "重複修補次數": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c10"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g8"
+  },
+  "改檔後驗證回合": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c10"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g8"
+  },
+  "全工具 vs 純 Bash": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c13"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g9"
+  },
+  "每題只跑一次": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g10"
+  },
+  "全是 Python": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c11"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g10"
+  },
+  "綁定這一份實作": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g11"
+  },
+  "自己再驗一次": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 g11"
+  },
+  "開關方向會翻": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "沿用 r2"
+  },
+  "弱模型：鷹架": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c1",
+    "toolset-vs-bash-capability-crossover#c4",
+    "planning-scaffold-vs-brake#c1",
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "沿用 r3"
+  },
+  "尺寸≈能力（粗略）": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c11",
+    "toolset-vs-bash-capability-crossover#c14"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：g10b"
+  },
+  "128k：+2.7 百分點": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "harness-design-conditional-system#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：f10"
+  },
+  "32k～128k 四檔視窗・共 176 組設定": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：b14，原 b15 內容"
+  },
+  "SWE-Bench Verified・預設管理・128k・開規劃": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c3",
+    "harness-design-conditional-system#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：h1；預設管理＝T4（H#c3 預設等級 T4）"
+  },
+  "規劃與動作空間只在預設管理・128k 下切換，不是全因子設計": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：b9；意思不變。排版：「只在」後多一個空格"
+  },
+  "SWE-Bench・預設管理・128k・全工具集": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c2",
+    "planning-scaffold-vs-brake#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：e3"
+  },
+  "完全不管": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c2",
+    "context-mgmt-survival-staged-elision#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：f3；＝T0 無管理"
+  },
+  "預設套餐": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：f7；＝預設的 T4"
+  },
+  "SWE-Bench・有管理平均 vs 完全不管・四個模型平均": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c1",
+    "harness-design-conditional-system#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：f8；有管理平均＝T1～T4 平均"
+  },
+  "不管：6.4%": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：f9；550B・32k 的 T0"
+  },
+  "有管理：51%～66%": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：f9；T1～T4"
+  },
+  "預設套餐：7／8 組最省": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c9"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：f13"
+  },
+  "8 組＝4 個模型 × 2 個考場・不含完全不管": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c9",
+    "harness-design-conditional-system#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 5 輪：f13"
+  },
+  "66% 解題中斷": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：c6；同畫面有「Terminal-Bench」"
+  },
+  "一半 ≤ 5 回合": {
+   "tag": "card_claim",
+   "refs": [
+    "planning-scaffold-vs-brake#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：d6；中位數 5 回合的白話"
+  },
+  "完全不管・撐爆視窗 78.7% → 8.7%": {
+   "tag": "card_claim",
+   "refs": [
+    "context-mgmt-survival-staged-elision#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：f10；SWE-Bench 32k→128k 的 T0 爆窗率"
+  },
+  "Terminal-Bench 許多差距不顯著": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c11"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：g10b"
+  },
+  "強模型：打包＋煞車": {
+   "tag": "card_claim",
+   "refs": [
+    "toolset-vs-bash-capability-crossover#c10",
+    "planning-scaffold-vs-brake#c1",
+    "planning-scaffold-vs-brake#c7",
+    "harness-design-conditional-system#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：r4；「打包」＝c10／harness c8「Bash 讓強模型把多個操作打包成一條指令」，「煞車」＝planning c1"
+  },
+  "成本失敗點一起看": {
+   "tag": "card_claim",
+   "refs": [
+    "harness-design-conditional-system#c10",
+    "planning-scaffold-vs-brake#c11"
+   ],
+   "verdict": "pass",
+   "note": "第 6 輪：r5（scenes.py／board.py 用此字）；＝c10 只看 Pass Rate 會誤判、要追蹤成本與最早失敗歸因。注意 script.json 的 r5 screen 仍是「別只看通過率」，畫面實際字與 script 不一致，建議同步"
+  }
+ },
+ "warmup_map": [
+  {
+   "step": "三台尺寸不同的機器人＝Nemotron-3 30B/120B/550B；紫色＝Mistral",
+   "card": "harness-design-conditional-system#c4",
+   "ok": true
+  },
+  {
+   "step": "控制台＝固定底座＋三開關",
+   "card": "harness-design-conditional-system#c3",
+   "ok": true
+  },
+  {
+   "step": "8 格工具盤＋護欄 vs 單一 Bash＋讀回確認便條",
+   "card": "toolset-vs-bash-capability-crossover#c2",
+   "ok": true
+  },
+  {
+   "step": "30B 把單子塞進不存在的工具格→碎掉",
+   "card": "toolset-vs-bash-capability-crossover#c4 toolset-vs-bash-capability-crossover#c5",
+   "ok": true
+  },
+  {
+   "step": "550B 揉成一條長指令 vs 工具集四趟來回",
+   "card": "toolset-vs-bash-capability-crossover#c10",
+   "ok": true
+  },
+  {
+   "step": "交叉點折線 +15.0／+1.6／−3.6，點間不畫平滑曲線",
+   "card": "toolset-vs-bash-capability-crossover#c1 toolset-vs-bash-capability-crossover#c6",
+   "ok": true
+  },
+  {
+   "step": "30B 走 5 步坐下打瞌睡；便利貼戳醒；鷹架",
+   "card": "planning-scaffold-vs-brake#c4 planning-scaffold-vs-brake#c5",
+   "ok": true
+  },
+  {
+   "step": "550B 拿放大鏡繞改好的檔案轉；煞車踏板",
+   "card": "planning-scaffold-vs-brake#c6 planning-scaffold-vs-brake#c7",
+   "ok": true
+  },
+  {
+   "step": "輸入帶（系統提示｜工具｜歷史｜計畫）＋快取條",
+   "card": "planning-scaffold-vs-brake#c2 planning-scaffold-vs-brake#c12",
+   "ok": true
+  },
+  {
+   "step": "視窗框被紙條疊滿炸開 ERROR",
+   "card": "context-mgmt-survival-staged-elision#c2",
+   "ok": true
+  },
+  {
+   "step": "歷史紙卷三段；佔位紙條、外部抽屜、摘要卡",
+   "card": "context-mgmt-survival-staged-elision#c2 context-mgmt-survival-staged-elision#c3",
+   "ok": true
+  },
+  {
+   "step": "水位量表 60% 綠線、85% 紅線",
+   "card": "context-mgmt-survival-staged-elision#c4 context-mgmt-survival-staged-elision#c11",
+   "ok": true
+  },
+  {
+   "step": "救生圈「保命，不是加分」",
+   "card": "context-mgmt-survival-staged-elision#c1 context-mgmt-survival-staged-elision#c8",
+   "ok": true
+  },
+  {
+   "step": "失敗流程線 找檔案→找行→修補→驗證",
+   "card": "harness-design-conditional-system#c9 harness-design-conditional-system#c10",
+   "ok": true
+  }
+ ],
+ "figures": []
+}

@@ -1,0 +1,48 @@
+{
+ "title": "只留一個 Bash：大模型更準又省一半，小模型崩到 10.2%",
+ "description": "讓 AI 自己寫程式時，把 8 個工具砍到只剩一個 Bash：大模型 Nemotron-3 550B 成功率從 65.8% 升到 69.4%、每題成本從 2.33 美元降到 1.11 美元；小模型 30B 卻從 25.2% 掉到 10.2%。\n這集用動畫拆開 Coding Agent 的 Harness（包在語言模型外面、讓它能連續行動的那層軟體）的三個開關：動作空間、規劃、上下文管理。同一個開關，換模型、換任務、換視窗，效果方向就可能翻轉。\n\n延伸閱讀\n完整文章：https://datasciocean.com/paper-intro/harness-design-coding-agents/\n原始論文：An Empirical Study of Harness Design for Coding Agents（arXiv 2609.20804）https://arxiv.org/abs/2609.20804\n\n系列影片\n同一個模型，換個 Harness 帳單差 5.1 倍：https://youtu.be/zPtKHqNA1qQ\n\n實驗條件\n・Nemotron-3 30B／120B／550B，加上另一家族的 Mistral-Medium-3.5-128B；SWE-Bench Verified（500 題、全為 Python 專案）與 Terminal-Bench 2.1（89 題命令列任務）；32k～128k 四檔視窗，共 176 組設定。\n・開場數字：SWE-Bench Verified、預設上下文管理、128k 視窗、開規劃。\n・規劃與動作空間只在預設上下文管理、128k 視窗下切換，不是全因子設計。\n・每題只跑一次；結論綁定這一份 Harness 實作。\n\n章節\n0:00 只留一個 Bash，結果兩極\n0:46 Harness 的三個開關\n1:52 只留 Bash：誰變強、誰崩掉\n3:53 規劃：30B 的鷹架\n5:03 規劃：強模型的煞車\n6:21 上下文管理：保命，不是加分\n8:04 沒有通用最佳解，那怎麼調？\n9:28 三句帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI",
+  "AI Agent",
+  "Coding Agent",
+  "Harness",
+  "Agent Harness",
+  "Bash",
+  "Tool Calling",
+  "Planning",
+  "Context Management",
+  "上下文管理",
+  "Prefix Cache",
+  "SWE-Bench",
+  "Terminal-Bench",
+  "LLM",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "Keep Only Bash: The Big Model Gets More Accurate at Half the Cost, the Small One Drops to 10.2%",
+   "description": "When you let AI write code on its own and cut its 8 tools down to just one Bash: the big model, Nemotron-3 550B, goes from 65.8% to 69.4% success, and cost per task drops from $2.33 to $1.11; the small 30B model falls from 25.2% to 10.2%.\nIn this episode, we use animation to take apart the three switches of a Coding Agent Harness (the layer of software wrapped around a language model that lets it act continuously): action space, planning, and context management. The same switch can flip direction when you change the model, the task, or the context window.\n\nFurther reading\nFull article (in Chinese): https://datasciocean.com/paper-intro/harness-design-coding-agents/\nPaper: An Empirical Study of Harness Design for Coding Agents (arXiv 2609.20804) https://arxiv.org/abs/2609.20804\n\nSeries\nSame model, different Harness, a 5.1x bill: https://youtu.be/zPtKHqNA1qQ\n\nExperimental conditions\n・Nemotron-3 30B / 120B / 550B, plus Mistral-Medium-3.5-128B from another family; SWE-Bench Verified (500 tasks, all Python projects) and Terminal-Bench 2.1 (89 command-line tasks); four context windows from 32k to 128k, 176 settings in total.\n・Opening numbers: SWE-Bench Verified, default context management, 128k window, planning on.\n・Planning and action space were only switched under default context management with a 128k window; not a full factorial design.\n・Each task was run once; the conclusions are tied to this one Harness implementation.\n\nChapters\n0:00 Keep only Bash: two opposite outcomes\n0:46 The three switches of a Harness\n1:52 Bash only: who gets stronger, who collapses\n3:53 Planning: scaffolding for 30B\n5:03 Planning: a brake for strong models\n6:21 Context management: survival, not a bonus\n8:04 No universal best, so how do you tune it?\n9:28 Three takeaways"
+  },
+  "zh-CN": {
+   "title": "只留一个 Bash：大模型更准又省一半，小模型崩到 10.2%",
+   "description": "让 AI 自己写程序时，把 8 个工具砍到只剩一个 Bash：大模型 Nemotron-3 550B 成功率从 65.8% 升到 69.4%、每题成本从 2.33 美元降到 1.11 美元；小模型 30B 却从 25.2% 掉到 10.2%。\n这集用动画拆开 Coding Agent 的 Harness（包在语言模型外面、让它能连续行动的那层软件）的三个开关：动作空间、规划、上下文管理。同一个开关，换模型、换任务、换窗口，效果方向就可能翻转。\n\n延伸阅读\n完整文章：https://datasciocean.com/paper-intro/harness-design-coding-agents/\n原始论文：An Empirical Study of Harness Design for Coding Agents（arXiv 2609.20804）https://arxiv.org/abs/2609.20804\n\n系列视频\n同一个模型，换个 Harness 帐单差 5.1 倍：https://youtu.be/zPtKHqNA1qQ\n\n实验条件\n・Nemotron-3 30B／120B／550B，加上另一家族的 Mistral-Medium-3.5-128B；SWE-Bench Verified（500 题、全为 Python 项目）与 Terminal-Bench 2.1（89 题命令行任务）；32k～128k 四档窗口，共 176 组设置。\n・开场数字：SWE-Bench Verified、缺省上下文管理、128k 窗口、开规划。\n・规划与动作空间只在缺省上下文管理、128k 窗口下切换，不是全因子设计。\n・每题只跑一次；结论绑定这一份 Harness 实作。\n\n章节\n0:00 只留一个 Bash，结果两极\n0:46 Harness 的三个开关\n1:52 只留 Bash：谁变强、谁崩掉\n3:53 规划：30B 的鹰架\n5:03 规划：强模型的煞车\n6:21 上下文管理：保命，不是加分\n8:04 没有通用最佳解，那怎么调？\n9:28 三句带走"
+  }
+ },
+ "video": "out/v012-harness-design/deliver/v012-harness-design-nomusic.mp4",
+ "thumbnail": "videos/v012-harness-design/thumbs/A.png",
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v012-harness-design/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v012-harness-design/deliver/subs.zh-CN.srt"
+  }
+ ]
+}

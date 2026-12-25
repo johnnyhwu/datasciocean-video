@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "video_id": "v012-harness-design",
+ "title": "AI 寫程式只留一個 Bash：大模型更準，小模型崩到 10.2%？",
+ "mp4_path": "/Users/johnnyhwu/Desktop/datasciocean/repos/datasciocean-video/out/v012-harness-design/short/short-social.mp4",
+ "duration_sec": 57.97,
+ "long_video_url": "https://youtu.be/OW1DicePsw4",
+ "yt_short_url": "https://youtube.com/shorts/P1Ie2cnWnyw",
+ "ig_caption": "讓 AI 寫程式時，把 8 個工具砍到只剩一個 Bash：大模型更準還省一半，小模型直接崩掉。\n\n550B 成功率 65.8% → 69.4%，每題成本 2.33 → 1.11 美元；30B 卻從 25.2% 掉到 10.2%。\n小模型沒把動作改寫成 Bash，反而去叫已經不存在的工具；大模型則把好幾步打包成一條指令，整體工具呼叫少三成多。\n\n連「規劃」也一樣：對 30B 是救命的鷹架，對 550B 卻是省錢的煞車。\n換個模型，開關就可能翻轉。三個開關怎麼調，完整 10 分鐘動畫在 YouTube 搜尋「DataSci Ocean Harness」。\n\n#AIAgent #CodingAgent #Harness #LLM #AI #DataSciOcean",
+ "threads_text": "讓 AI 寫程式時，把 8 個工具砍到只剩一個 Bash：大模型更準還省一半，小模型直接崩掉。\n\n550B 成功率 65.8% → 69.4%、每題成本少一半多；30B 卻從 25.2% 掉到 10.2%，因為它一直去叫已經不存在的工具。\n\n同一個開關，換個模型就可能翻轉。",
+ "threads_reply_text": "完整 10 分鐘動畫解說（只留一個 Bash：大模型更準又省一半，小模型崩到 10.2%）：\nhttps://youtu.be/OW1DicePsw4",
+ "created_at": "2026-12-25T22:08:03+08:00"
+}

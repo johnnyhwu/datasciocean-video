@@ -1,0 +1,24 @@
+{
+ "video_id": "v012-harness-design",
+ "title": "只留一個 Bash：大模型更準又省一半，小模型崩到 10.2%",
+ "long": {
+  "youtube_id": "OW1DicePsw4",
+  "url": "https://youtu.be/OW1DicePsw4",
+  "duration": "10:24",
+  "privacy": "private",
+  "scheduled_at": "2026-12-29T09:00+08:00"
+ },
+ "short": {
+  "youtube_id": "P1Ie2cnWnyw",
+  "url": "https://youtube.com/shorts/P1Ie2cnWnyw",
+  "duration_sec": 57.97,
+  "privacy": "private",
+  "scheduled_at": "2026-12-30T09:00+08:00",
+  "related_video": "待長片 2026-12-29 公開後於 Studio 綁定"
+ },
+ "blog_url": "https://datasciocean.com/paper-intro/harness-design-coding-agents/",
+ "approved_at": "2026-12-26",
+ "d7": "2027-01-05",
+ "d28": "2027-01-26",
+ "tts_cost_usd": 0.161
+}

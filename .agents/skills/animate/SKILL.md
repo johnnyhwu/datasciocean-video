@@ -178,6 +178,8 @@ description: 影片第 6 步「動畫」：用 ManimCE 與 lib/kit.py 逐場寫�
 - 停留檢查只看被 `FadeOut` 這類動畫拿掉的物件；鏡頭移開不算拿掉。
 - 改了腳本的句子 ID 後，grep 所有 `A("…")`。
 - **線條記號會被紙蓋住**（v005）：只有線的記號（✓、✗、外框）放在不透明的紙上時，做透明度動畫會被紙蓋住好幾格。設 `set_z_index(2)`，場景和 builder 都要設。
+- **`Text.text` 會把空格去掉**（v012 踩坑）：`Text("超過 60%").text == "超過60%"`，用 `word in x.text` 找字時，含空格的強調詞會靜靜找不到、動作消失，引擎退回放大整張大卡片，`frames.py` 判成跳出、靜止比例虛高。比對前先 `word.replace(" ", "")`（v012 `scenes.py` 的 `m_pulse`／`m_flash`／`m_wiggle`／`_with_text`）。
+- **強調詞別挑到章節膠囊、別只放大框裡的字**（v012 成片審第 2 輪）：關鍵詞若也出現在畫面頂端的章節膠囊（如「Harness」「鷹架」），`m_pulse` 會挑中膠囊文字，字放大後超出膠囊，看起來像破框；字包在小膠囊裡時，只放大字也會頂到框線。找字時排除 y ≥ 2.9，放大時改成放大包住它的整顆膠囊（v012 `scenes.py` 的 `_hits()`／`_host()`）。
 - `ManimColor` 不能直接和字串比，要用 `ManimColor(c).to_hex().lower()`。
 - `Indicate` 預設會閃成黃色（不在配色裡）。覆寫成保留原色、只放大（v006 `scenes_a.py`、v005 `scenes_a.py`）。
 - **同一個 `play` 不要對同一個物件同時呼叫 `FadeIn`/`Write` 和 `Indicate`（v006 踩坑）**：ManimCE 會吃掉該物件導致畫面消失！務必先在一個 `at()` 讓它出現，下一個 `at()`（或 `Succession`）再 `Indicate`。
