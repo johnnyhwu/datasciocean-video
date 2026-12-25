@@ -22,6 +22,10 @@ FPS = 30
 EST_UPM = 235  # 估算用的純語音語速（單位／分鐘）
 
 
+# 片長（v3，2026-12-26 使用者拍板）：目標 12～16 分、硬上限 18 分（不含片尾），見 rules/speech-rate.md
+MAX_MIN = 18
+TARGET_MIN = (12, 16)
+
 def build(vid: str, estimate: bool):
     spec = load_script(vid)
     rep = {}
@@ -169,8 +173,10 @@ def main():
     print(f"片長{tag} {out['duration']:.1f} 秒＝{out['duration'] / 60:.1f} 分、{out['frames']} 格、{len(out['scenes'])} 場")
     for sc in out["scenes"]:
         print(f"  {sc['id']:6} {sc['duration']:6.1f}s  {sc.get('name', '')}")
-    if not 180 <= out["duration"] <= 15 * 60 + out["end_screen"]:
-        problems.append(f"片長 {out['duration'] / 60:.1f} 分，超出 3～15 分鐘")
+    if not 180 <= out["duration"] <= MAX_MIN * 60 + out["end_screen"]:
+        problems.append(f"片長 {out['duration'] / 60:.1f} 分，超出 3～{MAX_MIN} 分鐘")
+    elif out["duration"] - out["end_screen"] < TARGET_MIN[0] * 60:
+        print(f"提醒：片長低於 v3 目標 {TARGET_MIN[0]}～{TARGET_MIN[1]} 分（主題撐不起就照實寫進關卡 2／3 審查包，不硬灌水）")
     print("問題：" + ("無" if not problems else "\n  " + "\n  ".join(problems)))
     sys.exit(1 if problems else 0)
 
