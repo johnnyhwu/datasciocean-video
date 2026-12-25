@@ -1,0 +1,32 @@
+{
+  "opening_mode": "分屏翻轉：同一刀砍在大小兩台機器人身上，一邊變強變省、一邊崩",
+  "skeleton": [
+    "split_flip_hook",
+    "three_switch_panel",
+    "action_space_crossover",
+    "planning_scaffold",
+    "planning_brake_prefix_cache",
+    "context_survival_window",
+    "no_universal_best_how_to_tune",
+    "recap"
+  ],
+  "visual_devices": [
+    "左右分屏卡被中線剖開",
+    "三開關 Harness 控制台逐章點亮",
+    "工具盤護欄升起又被拆掉",
+    "工具單塞進虛線空格碎掉",
+    "四張小單子揉成一條長指令",
+    "交叉點數線（三點落在零線兩側）",
+    "機器人走五步就睡著、清單便利貼戳醒",
+    "鷹架與煞車踏板",
+    "放大鏡繞著檔案轉不停",
+    "輸入帶＋從左對齊的快取條（命中變綠、失效變紅）",
+    "視窗框疊滿炸開 ERROR",
+    "水位量表雙門檻",
+    "救生圈",
+    "失敗流程線上倒下的位置"
+  ],
+  "title_pattern": "具體工具＋雙數字兩極翻轉",
+  "mechanism_character": "同一家族三種尺寸的 LED 機器人（胸口亮 30B／120B／550B）＋另一家族紫色 Mistral",
+  "fixed_lines": ["intro-2", "blog-2"]
+}

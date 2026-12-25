@@ -1,0 +1,19 @@
+{
+ "video": "out/v012-harness-design/short/short-yt.mp4",
+ "title": "AI 寫程式只留一個 Bash：大模型更準，小模型崩到 10.2%？ #Shorts",
+ "description": "讓 AI 寫程式時，把讀檔、改檔、搜尋這些專用工具全部拿掉，只剩一個 Bash：大模型 550B 從 65.8% 升到 69.4%，每題成本從 2.33 美元降到 1.11 美元；小模型 30B 卻從 25.2% 掉到 10.2%。\n小模型沒把動作改寫成 Bash，反而去叫不存在的工具；大模型則被論文推斷會把好幾步打包成一條指令，整體工具呼叫少三成多。\n而且不只工具：「規劃」這個開關，對 30B 是救命，對 550B 卻是省錢的煞車。三個開關怎麼調，長片裡講。\n\n▶ 完整 10 分鐘動畫（只留一個 Bash：大模型更準又省一半，小模型崩到 10.2%）：\nhttps://youtu.be/OW1DicePsw4\n\n#Shorts #AIAgent #CodingAgent #Harness #LLM #DataSciOcean",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "Shorts",
+  "AI Agent",
+  "Coding Agent",
+  "Harness",
+  "Bash",
+  "LLM",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "long_video_url": "https://youtu.be/OW1DicePsw4",
+ "related_video_note": "長片定版並排程公開（或 Unlisted）後，請在 YouTube Studio 把這支 Short 的「相關影片（Related Video）」設為 v012 長片 https://youtu.be/OW1DicePsw4（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）；長片還是私人時選單裡找不到"
+}

@@ -1,0 +1,73 @@
+{
+ "video": "v012-harness-design",
+ "status": "發布準備",
+ "cards": [
+  "harness-design-conditional-system",
+  "planning-scaffold-vs-brake",
+  "toolset-vs-bash-capability-crossover",
+  "context-mgmt-survival-staged-elision"
+ ],
+ "wiki_commit": "30e515a",
+ "approvals": {
+  "1": {
+   "at": "2026-12-22T22:42+08:00",
+   "note": "使用者 2026-12-22 指定 harness-design 4 張卡；指示一次做到只差 TTS"
+  },
+  "2": {
+   "at": "2026-12-24T16:10+08:00",
+   "note": "使用者 2026-12-24 核准包裝 A′：標題「只留一個 Bash：大模型更準又省一半，小模型崩到 10.2%」＋縮圖 A"
+  },
+  "3": {
+   "at": "2026-12-25T22:06+08:00",
+   "note": "使用者 2026-12-25 指示：長片與 Short 先上傳成 YouTube 私人影片（--go，絕不排程、不公開），於私人版／PR 審片；此為上傳授權，非看過成片的核准，審查包 review/gate3.md"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-22T22:42+08:00",
+   "note": "關卡 1：使用者 2026-12-22 指定 harness-design-coding-agents 4 張新卡製作 v012（長片＋Short），TTS 前全部定案"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-22T22:42+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-24T16:10+08:00",
+   "note": "TTS 前已定案（2026-12-23）"
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-24T16:10+08:00",
+   "note": "TTS 前已定案（2026-12-23）"
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-24T16:10+08:00",
+   "note": "TTS 前已定案（2026-12-23）"
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-25T21:32+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-25T21:32+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-12-25T21:32+08:00",
+   "note": ""
+  },
+  {
+   "status": "發布準備",
+   "at": "2026-12-25T22:06+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-12-25T21:32+08:00"
+}
