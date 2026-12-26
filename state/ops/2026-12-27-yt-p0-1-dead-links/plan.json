@@ -1,0 +1,92 @@
+{
+ "id": "YT-P0-1",
+ "experiment": "E5",
+ "dead_domain": "datasciocean.tech",
+ "entry": {
+  "video_id": "h4YlnTnbUuI",
+  "ours": "v004-claude-code-loop",
+  "line": "【推薦影片】AI 怎麼自己讀程式、改程式、修 bug？動畫拆解 Claude Code：https://youtu.be/h4YlnTnbUuI"
+ },
+ "videos": {
+  "eJCXFIoOwdw": {
+   "campaign": "legacy-python-l01",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/google-colaboratory/"
+  },
+  "VFHxKl2G2sM": {
+   "campaign": "legacy-python-l02",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-expression/"
+  },
+  "HTOAi-jne3s": {
+   "campaign": "legacy-python-l03",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-variable-data-type/"
+  },
+  "w_CjIY2uR1Q": {
+   "campaign": "legacy-python-l04",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/first-python-program/"
+  },
+  "-VH4hu_pIoA": {
+   "campaign": "legacy-python-l05",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-boolean-operator/"
+  },
+  "jiwEsJ0CdfA": {
+   "campaign": "legacy-python-l06",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-if-elif-else/"
+  },
+  "5sIwU7NlJZA": {
+   "campaign": "legacy-python-l07",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-loop/"
+  },
+  "sy7jplrAnyc": {
+   "campaign": "legacy-python-l08",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-loop/"
+  },
+  "k4y9EpZ0m5s": {
+   "campaign": "legacy-python-l09",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-function/"
+  },
+  "9ND6-oFY7zA": {
+   "campaign": "legacy-python-l10",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（Python 文字版教學，從第一課開始）\nhttps://datasciocean.com/python-tutorial/google-colaboratory/"
+  },
+  "pIHGZTxtpVk": {
+   "campaign": "legacy-python-l11",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-function-2/"
+  },
+  "mxnNAEBXT4U": {
+   "campaign": "legacy-python-l12",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-function-3/"
+  },
+  "Dgh1dhsUBZw": {
+   "campaign": "legacy-python-l13",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-exception/"
+  },
+  "3hjVnq1qFjU": {
+   "campaign": "legacy-python-l14",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-module/"
+  },
+  "K5-6t1pHRwk": {
+   "campaign": "legacy-python-l15",
+   "old": "個人網站\nhttps://datasciocean.tech/",
+   "new": "個人網站（本課文字版教學）\nhttps://datasciocean.com/python-tutorial/python-package-and-module/"
+  },
+  "Vv3bWFj81cU": {
+   "campaign": "legacy-line-bot-urexcellent",
+   "old": "介紹文章 : https://datasciocean.tech/line-bot-urexcellent/",
+   "new": "LINE Bot 建立教學 : https://datasciocean.com/other/create-line-bot/"
+  }
+ }
+}

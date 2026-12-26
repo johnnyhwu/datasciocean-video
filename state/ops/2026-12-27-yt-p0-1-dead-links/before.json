@@ -1,0 +1,1529 @@
+{
+ "id": "YT-P0-1",
+ "captured_at": "2026-12-27T00:59:55+08:00",
+ "analytics_window": {
+  "from": "2026-11-27",
+  "to": "2026-12-24"
+ },
+ "total_views_28d": 1981,
+ "total_views_previous_28d": 2160,
+ "entry_target": {
+  "video_id": "h4YlnTnbUuI",
+  "title": "Claude Code 沒有規劃器？它怎麼自己修 bug",
+  "lifetime_views": 1,
+  "last_28d": {
+   "views": 1,
+   "estimatedMinutesWatched": 1,
+   "averageViewPercentage": 20.75,
+   "subscribersGained": 0
+  },
+  "previous_28d_views": 0,
+  "traffic_sources_28d": {
+   "SUBSCRIBER": 1
+  },
+  "related_video_sources_28d": []
+ },
+ "utm_summary_28d": {
+  "window_days": 28,
+  "generated_at": "2026-12-26T16:59:55.338Z",
+  "total_utm_hits": 46,
+  "by_source": [
+   {
+    "utm_source": "chatgpt.com",
+    "utm_medium": "",
+    "hits": 18
+   },
+   {
+    "utm_source": "youtube",
+    "utm_medium": "description",
+    "hits": 18
+   },
+   {
+    "utm_source": "threads",
+    "utm_medium": "reply",
+    "hits": 9
+   },
+   {
+    "utm_source": "agentmail_newsletter",
+    "utm_medium": "email",
+    "hits": 1
+   }
+  ],
+  "by_campaign": [
+   {
+    "utm_source": "chatgpt.com",
+    "utm_medium": "",
+    "utm_campaign": "",
+    "hits": 18
+   },
+   {
+    "utm_source": "youtube",
+    "utm_medium": "description",
+    "utm_campaign": "v008-context-keep-offload-compress-delete",
+    "hits": 12
+   },
+   {
+    "utm_source": "threads",
+    "utm_medium": "reply",
+    "utm_campaign": "subagent-fold-subagent-boundary-lossy-handoff",
+    "hits": 3
+   },
+   {
+    "utm_source": "threads",
+    "utm_medium": "reply",
+    "utm_campaign": "always-on-always-on-sleep-wake-event-inbox",
+    "hits": 2
+   },
+   {
+    "utm_source": "threads",
+    "utm_medium": "reply",
+    "utm_campaign": "subagent-fold-conway-law-agent-org-chart",
+    "hits": 2
+   },
+   {
+    "utm_source": "youtube",
+    "utm_medium": "description",
+    "utm_campaign": "v009-coding-agents-spend-your-money",
+    "hits": 2
+   },
+   {
+    "utm_source": "youtube",
+    "utm_medium": "description",
+    "utm_campaign": "v010-always-on-agent-sleeps",
+    "hits": 2
+   },
+   {
+    "utm_source": "youtube",
+    "utm_medium": "description",
+    "utm_campaign": "v011-harness-tax",
+    "hits": 2
+   },
+   {
+    "utm_source": "agentmail_newsletter",
+    "utm_medium": "email",
+    "utm_campaign": "agent_news_011",
+    "hits": 1
+   },
+   {
+    "utm_source": "threads",
+    "utm_medium": "reply",
+    "utm_campaign": "always-on-always-on-deferred-approval-toctou",
+    "hits": 1
+   },
+   {
+    "utm_source": "threads",
+    "utm_medium": "reply",
+    "utm_campaign": "always-on-always-on-memory-anti-rot",
+    "hits": 1
+   }
+  ],
+  "by_slug": [
+   {
+    "slug": "other/what-is-computer-architecture",
+    "utm_source": "chatgpt.com",
+    "hits": 11
+   },
+   {
+    "slug": "ai-concept/subagent-fold",
+    "utm_source": "threads",
+    "hits": 5
+   },
+   {
+    "slug": "ai-concept/always-on-agents",
+    "utm_source": "threads",
+    "hits": 4
+   },
+   {
+    "slug": "ai-concept/always-on-agents",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "ai-concept/context-management",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "ai-concept/subagent-fold",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/coding-agents-spend-your-money",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/context-language-models",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/decision-rag",
+    "utm_source": "chatgpt.com",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/harness-tax",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/is-bash-all-you-need",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/jev-as-a-judge",
+    "utm_source": "chatgpt.com",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/skill-state",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/skillzip",
+    "utm_source": "youtube",
+    "hits": 2
+   },
+   {
+    "slug": "paper-intro/adaptive-k",
+    "utm_source": "chatgpt.com",
+    "hits": 1
+   },
+   {
+    "slug": "paper-intro/mem0",
+    "utm_source": "chatgpt.com",
+    "hits": 1
+   },
+   {
+    "slug": "paper-intro/memgpt",
+    "utm_source": "chatgpt.com",
+    "hits": 1
+   },
+   {
+    "slug": "paper-intro/small-language-model",
+    "utm_source": "agentmail_newsletter",
+    "hits": 1
+   }
+  ]
+ },
+ "videos": {
+  "eJCXFIoOwdw": {
+   "title": "Python 第一課：Google Colaboratory 介紹",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第一課\n今天的影片中，將會介紹 Google Colaboratory (Colab) 是什麼以及如何透過 Colab 學習 Python 程式語言\n將會以 6 個問題切入了解 Colab\n開始學習 Python 程式語言之前，讓我們先好好了解 Colab 吧！\n\n00:00 Introduction\n01:29 Google Colab 是什麼\n02:41 Google Colab 有什麼限制\n04:23 如何開啟 Google Colab\n05:44 如何執行 Python 程式碼\n06:51 Colab 中要認識的基本介面有哪些\n17:33 Colab 中基本的快捷鍵有哪些呢\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup",
+   "tags": [],
+   "published_at": "2021-08-20T14:35:39Z",
+   "privacy": "public",
+   "lifetime_views": 49753,
+   "last_28d": {
+    "views": 1271,
+    "estimatedMinutesWatched": 2802,
+    "averageViewPercentage": 17.82,
+    "subscribersGained": 18
+   },
+   "previous_28d_views": 1363,
+   "traffic_sources_28d": {
+    "YT_SEARCH": 426,
+    "SUBSCRIBER": 400,
+    "RELATED_VIDEO": 192,
+    "NO_LINK_OTHER": 87,
+    "EXT_URL": 68,
+    "PLAYLIST": 38,
+    "YT_OTHER_PAGE": 35,
+    "YT_CHANNEL": 25
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2021-08-20T14:35:39Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第一課：Google Colaboratory 介紹",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第一課\n今天的影片中，將會介紹 Google Colaboratory (Colab) 是什麼以及如何透過 Colab 學習 Python 程式語言\n將會以 6 個問題切入了解 Colab\n開始學習 Python 程式語言之前，讓我們先好好了解 Colab 吧！\n\n00:00 Introduction\n01:29 Google Colab 是什麼\n02:41 Google Colab 有什麼限制\n04:23 如何開啟 Google Colab\n05:44 如何執行 Python 程式碼\n06:51 Colab 中要認識的基本介面有哪些\n17:33 Colab 中基本的快捷鍵有哪些呢\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/eJCXFIoOwdw/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/eJCXFIoOwdw/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/eJCXFIoOwdw/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/eJCXFIoOwdw/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/eJCXFIoOwdw/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "22",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第一課：Google Colaboratory 介紹",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第一課\n今天的影片中，將會介紹 Google Colaboratory (Colab) 是什麼以及如何透過 Colab 學習 Python 程式語言\n將會以 6 個問題切入了解 Colab\n開始學習 Python 程式語言之前，讓我們先好好了解 Colab 吧！\n\n00:00 Introduction\n01:29 Google Colab 是什麼\n02:41 Google Colab 有什麼限制\n04:23 如何開啟 Google Colab\n05:44 如何執行 Python 程式碼\n06:51 Colab 中要認識的基本介面有哪些\n17:33 Colab 中基本的快捷鍵有哪些呢\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第一課：Google Colaboratory 介紹",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第一課\n今天的影片中，將會介紹 Google Colaboratory (Colab) 是什麼以及如何透過 Colab 學習 Python 程式語言\n將會以 6 個問題切入了解 Colab\n開始學習 Python 程式語言之前，讓我們先好好了解 Colab 吧！\n\n00:00 Introduction\n01:29 Google Colab 是什麼\n02:41 Google Colab 有什麼限制\n04:23 如何開啟 Google Colab\n05:44 如何執行 Python 程式碼\n06:51 Colab 中要認識的基本介面有哪些\n17:33 Colab 中基本的快捷鍵有哪些呢\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup"
+     }
+    }
+   }
+  },
+  "VFHxKl2G2sM": {
+   "title": "Python 第二課：Python 中的加減乘除",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第二課\n今天的影片中，將會開始撰寫 Python 程式碼\n我們先從生活中簡單的「加減乘除」以 Python實作出來\n另外，課程也會提到如何撰寫進階的運算子\n讓我們開始學習吧！\n\n00:00 Introduction\n00:45 開啟並命名 Colab\n01:40 基本的加減乘除運算\n06:16 了解 Expression 的概念\n08:17 更進階的運算子\n11:13 Syntax Error !!!\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup #程式 #學習 #基礎 #四則運算",
+   "tags": [],
+   "published_at": "2021-08-25T13:28:42Z",
+   "privacy": "public",
+   "lifetime_views": 10389,
+   "last_28d": {
+    "views": 183,
+    "estimatedMinutesWatched": 711,
+    "averageViewPercentage": 30.85,
+    "subscribersGained": 5
+   },
+   "previous_28d_views": 209,
+   "traffic_sources_28d": {
+    "SUBSCRIBER": 55,
+    "RELATED_VIDEO": 51,
+    "PLAYLIST": 40,
+    "EXT_URL": 12,
+    "NO_LINK_OTHER": 10,
+    "YT_CHANNEL": 7,
+    "YT_OTHER_PAGE": 5,
+    "YT_SEARCH": 3
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2021-08-25T13:28:42Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第二課：Python 中的加減乘除",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第二課\n今天的影片中，將會開始撰寫 Python 程式碼\n我們先從生活中簡單的「加減乘除」以 Python實作出來\n另外，課程也會提到如何撰寫進階的運算子\n讓我們開始學習吧！\n\n00:00 Introduction\n00:45 開啟並命名 Colab\n01:40 基本的加減乘除運算\n06:16 了解 Expression 的概念\n08:17 更進階的運算子\n11:13 Syntax Error !!!\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup #程式 #學習 #基礎 #四則運算",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/VFHxKl2G2sM/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/VFHxKl2G2sM/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/VFHxKl2G2sM/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/VFHxKl2G2sM/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/VFHxKl2G2sM/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "22",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第二課：Python 中的加減乘除",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第二課\n今天的影片中，將會開始撰寫 Python 程式碼\n我們先從生活中簡單的「加減乘除」以 Python實作出來\n另外，課程也會提到如何撰寫進階的運算子\n讓我們開始學習吧！\n\n00:00 Introduction\n00:45 開啟並命名 Colab\n01:40 基本的加減乘除運算\n06:16 了解 Expression 的概念\n08:17 更進階的運算子\n11:13 Syntax Error !!!\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup #程式 #學習 #基礎 #四則運算"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第二課：Python 中的加減乘除",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第二課\n今天的影片中，將會開始撰寫 Python 程式碼\n我們先從生活中簡單的「加減乘除」以 Python實作出來\n另外，課程也會提到如何撰寫進階的運算子\n讓我們開始學習吧！\n\n00:00 Introduction\n00:45 開啟並命名 Colab\n01:40 基本的加減乘除運算\n06:16 了解 Expression 的概念\n08:17 更進階的運算子\n11:13 Syntax Error !!!\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/ \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #google #colab #GoogleColaboratory #learning #programming #nevergiveup #程式 #學習 #基礎 #四則運算"
+     }
+    }
+   }
+  },
+  "HTOAi-jne3s": {
+   "title": "Python 第三課：Python 中的變數與資料類型",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第三課\n今天的影片中，已經進入介紹 Python 中變數以及資料類型概念\n而在下一篇中，我們將會學習撰寫第一個完整的程式\n將可以接受使用者的輸入，並根據使用者的輸入進行運算後再顯示出來\n讓我們開始學習吧！\n\n00:00 Introduction\n00:15 開啟並命名 Colab\n01:15 Python 中的資料類型\n03:48 字串的基本運算\n05:58 Syntax Error 與 Type Error\n08:31 Python 中的變數\n13:46 變數名稱\n\n影片中提及的專有名詞\nData Type：資料類型\nInteger：整數\nFloating-Point：浮點數\nString：字串\nString Concatenation：字串加法\nString Replication：字串乘法\nSyntax Error：語法錯誤\nType Error：型別錯誤\nVariable：變數\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #datatype #google #colab #GoogleColaboratory #programming #primary #variable #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串",
+   "tags": [],
+   "published_at": "2021-10-05T16:19:23Z",
+   "privacy": "public",
+   "lifetime_views": 6104,
+   "last_28d": {
+    "views": 100,
+    "estimatedMinutesWatched": 348,
+    "averageViewPercentage": 26.5,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 96,
+   "traffic_sources_28d": {
+    "PLAYLIST": 30,
+    "RELATED_VIDEO": 27,
+    "SUBSCRIBER": 22,
+    "NO_LINK_OTHER": 12,
+    "YT_CHANNEL": 4,
+    "YT_OTHER_PAGE": 3,
+    "EXT_URL": 2
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2021-10-05T16:19:23Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第三課：Python 中的變數與資料類型",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第三課\n今天的影片中，已經進入介紹 Python 中變數以及資料類型概念\n而在下一篇中，我們將會學習撰寫第一個完整的程式\n將可以接受使用者的輸入，並根據使用者的輸入進行運算後再顯示出來\n讓我們開始學習吧！\n\n00:00 Introduction\n00:15 開啟並命名 Colab\n01:15 Python 中的資料類型\n03:48 字串的基本運算\n05:58 Syntax Error 與 Type Error\n08:31 Python 中的變數\n13:46 變數名稱\n\n影片中提及的專有名詞\nData Type：資料類型\nInteger：整數\nFloating-Point：浮點數\nString：字串\nString Concatenation：字串加法\nString Replication：字串乘法\nSyntax Error：語法錯誤\nType Error：型別錯誤\nVariable：變數\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #datatype #google #colab #GoogleColaboratory #programming #primary #variable #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/HTOAi-jne3s/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/HTOAi-jne3s/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/HTOAi-jne3s/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/HTOAi-jne3s/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/HTOAi-jne3s/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第三課：Python 中的變數與資料類型",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第三課\n今天的影片中，已經進入介紹 Python 中變數以及資料類型概念\n而在下一篇中，我們將會學習撰寫第一個完整的程式\n將可以接受使用者的輸入，並根據使用者的輸入進行運算後再顯示出來\n讓我們開始學習吧！\n\n00:00 Introduction\n00:15 開啟並命名 Colab\n01:15 Python 中的資料類型\n03:48 字串的基本運算\n05:58 Syntax Error 與 Type Error\n08:31 Python 中的變數\n13:46 變數名稱\n\n影片中提及的專有名詞\nData Type：資料類型\nInteger：整數\nFloating-Point：浮點數\nString：字串\nString Concatenation：字串加法\nString Replication：字串乘法\nSyntax Error：語法錯誤\nType Error：型別錯誤\nVariable：變數\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #datatype #google #colab #GoogleColaboratory #programming #primary #variable #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第三課：Python 中的變數與資料類型",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第三課\n今天的影片中，已經進入介紹 Python 中變數以及資料類型概念\n而在下一篇中，我們將會學習撰寫第一個完整的程式\n將可以接受使用者的輸入，並根據使用者的輸入進行運算後再顯示出來\n讓我們開始學習吧！\n\n00:00 Introduction\n00:15 開啟並命名 Colab\n01:15 Python 中的資料類型\n03:48 字串的基本運算\n05:58 Syntax Error 與 Type Error\n08:31 Python 中的變數\n13:46 變數名稱\n\n影片中提及的專有名詞\nData Type：資料類型\nInteger：整數\nFloating-Point：浮點數\nString：字串\nString Concatenation：字串加法\nString Replication：字串乘法\nSyntax Error：語法錯誤\nType Error：型別錯誤\nVariable：變數\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #datatype #google #colab #GoogleColaboratory #programming #primary #variable #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串"
+     }
+    }
+   }
+  },
+  "w_CjIY2uR1Q": {
+   "title": "Python 第四課：第一個 Python 程式",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第四課\n今天的影片中，我們的目標在於實現程式的「互動性」\n我們希望程式可以和使用者「互動」\n更具體來說，我們希望使用者透過「鍵盤」輸入一些文字或是數字\n程式取得使用者的輸入後，進行一些運算與處理\n將最後的結果輸出到「螢幕」上！\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:38 開啟並命名 Colab\n01:14 了解程式功能\n01:55 電腦的輸入與輸出裝置\n03:15 程式流程定義\n04:02 程式碼撰寫\n04:38 了解程式碼\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #input#output#google #colab #GoogleColaboratory#programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串",
+   "tags": [],
+   "published_at": "2021-11-28T14:38:31Z",
+   "privacy": "public",
+   "lifetime_views": 5396,
+   "last_28d": {
+    "views": 39,
+    "estimatedMinutesWatched": 257,
+    "averageViewPercentage": 46.66,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 109,
+   "traffic_sources_28d": {
+    "PLAYLIST": 17,
+    "RELATED_VIDEO": 15,
+    "YT_CHANNEL": 3,
+    "SUBSCRIBER": 2,
+    "NO_LINK_OTHER": 1,
+    "YT_OTHER_PAGE": 1
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2021-11-28T14:38:31Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第四課：第一個 Python 程式",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第四課\n今天的影片中，我們的目標在於實現程式的「互動性」\n我們希望程式可以和使用者「互動」\n更具體來說，我們希望使用者透過「鍵盤」輸入一些文字或是數字\n程式取得使用者的輸入後，進行一些運算與處理\n將最後的結果輸出到「螢幕」上！\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:38 開啟並命名 Colab\n01:14 了解程式功能\n01:55 電腦的輸入與輸出裝置\n03:15 程式流程定義\n04:02 程式碼撰寫\n04:38 了解程式碼\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #input#output#google #colab #GoogleColaboratory#programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/w_CjIY2uR1Q/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/w_CjIY2uR1Q/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/w_CjIY2uR1Q/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/w_CjIY2uR1Q/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/w_CjIY2uR1Q/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第四課：第一個 Python 程式",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第四課\n今天的影片中，我們的目標在於實現程式的「互動性」\n我們希望程式可以和使用者「互動」\n更具體來說，我們希望使用者透過「鍵盤」輸入一些文字或是數字\n程式取得使用者的輸入後，進行一些運算與處理\n將最後的結果輸出到「螢幕」上！\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:38 開啟並命名 Colab\n01:14 了解程式功能\n01:55 電腦的輸入與輸出裝置\n03:15 程式流程定義\n04:02 程式碼撰寫\n04:38 了解程式碼\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #input#output#google #colab #GoogleColaboratory#programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第四課：第一個 Python 程式",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第四課\n今天的影片中，我們的目標在於實現程式的「互動性」\n我們希望程式可以和使用者「互動」\n更具體來說，我們希望使用者透過「鍵盤」輸入一些文字或是數字\n程式取得使用者的輸入後，進行一些運算與處理\n將最後的結果輸出到「螢幕」上！\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:38 開啟並命名 Colab\n01:14 了解程式功能\n01:55 電腦的輸入與輸出裝置\n03:15 程式流程定義\n04:02 程式碼撰寫\n04:38 了解程式碼\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #input#output#google #colab #GoogleColaboratory#programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning  #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串"
+     }
+    }
+   }
+  },
+  "-VH4hu_pIoA": {
+   "title": "Python 第五課：Python 中的 Boolean Operator",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第五課\n在前一堂課中，我們成功撰寫了第一個 Python 程式\n然而，目前的互動性仍然有些不足\n我們希望程式可以根據使用者不同的輸入，進行不一樣的處理變得更有彈性\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:52 程式中的流程控制 (Control Flow)\n02:40 布林資料類型\n04:01 「比較」運算子\n06:28 「==」vs 「=」\n07:08 布林運算子\n11:35 「比較運算子」與「布林運算子」混合使用\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值",
+   "tags": [],
+   "published_at": "2022-01-05T06:07:11Z",
+   "privacy": "public",
+   "lifetime_views": 4046,
+   "last_28d": {
+    "views": 40,
+    "estimatedMinutesWatched": 213,
+    "averageViewPercentage": 46.46,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 66,
+   "traffic_sources_28d": {
+    "PLAYLIST": 13,
+    "NO_LINK_OTHER": 11,
+    "SUBSCRIBER": 7,
+    "RELATED_VIDEO": 7,
+    "YT_SEARCH": 2
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-01-05T06:07:11Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第五課：Python 中的 Boolean Operator",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第五課\n在前一堂課中，我們成功撰寫了第一個 Python 程式\n然而，目前的互動性仍然有些不足\n我們希望程式可以根據使用者不同的輸入，進行不一樣的處理變得更有彈性\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:52 程式中的流程控制 (Control Flow)\n02:40 布林資料類型\n04:01 「比較」運算子\n06:28 「==」vs 「=」\n07:08 布林運算子\n11:35 「比較運算子」與「布林運算子」混合使用\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/-VH4hu_pIoA/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/-VH4hu_pIoA/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/-VH4hu_pIoA/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/-VH4hu_pIoA/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/-VH4hu_pIoA/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第五課：Python 中的 Boolean Operator",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第五課\n在前一堂課中，我們成功撰寫了第一個 Python 程式\n然而，目前的互動性仍然有些不足\n我們希望程式可以根據使用者不同的輸入，進行不一樣的處理變得更有彈性\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:52 程式中的流程控制 (Control Flow)\n02:40 布林資料類型\n04:01 「比較」運算子\n06:28 「==」vs 「=」\n07:08 布林運算子\n11:35 「比較運算子」與「布林運算子」混合使用\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第五課：Python 中的 Boolean Operator",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第五課\n在前一堂課中，我們成功撰寫了第一個 Python 程式\n然而，目前的互動性仍然有些不足\n我們希望程式可以根據使用者不同的輸入，進行不一樣的處理變得更有彈性\n來吧~讓我們展開今日的課程吧！\n\n00:00 Introduction\n00:52 程式中的流程控制 (Control Flow)\n02:40 布林資料類型\n04:01 「比較」運算子\n06:28 「==」vs 「=」\n07:08 布林運算子\n11:35 「比較運算子」與「布林運算子」混合使用\n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值"
+     }
+    }
+   }
+  },
+  "jiwEsJ0CdfA": {
+   "title": "Python 第六課：Python 中的 IF, ELSE IF, ELSE",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第六課\n在前一堂課中，我們介紹了流程控制以及布林 (Boolean) 資料類型\n本堂課則是基於這兩項觀念\n學習實際在 Python 中撰寫流程控制的語法\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的組成\n02:10  Python 中流程控制的語法\n11:00  小練習  \n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #IF #ELIF #ELSE #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值",
+   "tags": [],
+   "published_at": "2022-01-19T13:33:10Z",
+   "privacy": "public",
+   "lifetime_views": 3732,
+   "last_28d": {
+    "views": 36,
+    "estimatedMinutesWatched": 264,
+    "averageViewPercentage": 49.83,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 41,
+   "traffic_sources_28d": {
+    "NO_LINK_OTHER": 12,
+    "PLAYLIST": 7,
+    "SUBSCRIBER": 6,
+    "RELATED_VIDEO": 5,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 1,
+    "YT_OTHER_PAGE": 1,
+    "EXT_URL": 1
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-01-19T13:33:10Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第六課：Python 中的 IF, ELSE IF, ELSE",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第六課\n在前一堂課中，我們介紹了流程控制以及布林 (Boolean) 資料類型\n本堂課則是基於這兩項觀念\n學習實際在 Python 中撰寫流程控制的語法\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的組成\n02:10  Python 中流程控制的語法\n11:00  小練習  \n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #IF #ELIF #ELSE #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/jiwEsJ0CdfA/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/jiwEsJ0CdfA/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/jiwEsJ0CdfA/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/jiwEsJ0CdfA/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/jiwEsJ0CdfA/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第六課：Python 中的 IF, ELSE IF, ELSE",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第六課\n在前一堂課中，我們介紹了流程控制以及布林 (Boolean) 資料類型\n本堂課則是基於這兩項觀念\n學習實際在 Python 中撰寫流程控制的語法\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的組成\n02:10  Python 中流程控制的語法\n11:00  小練習  \n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #IF #ELIF #ELSE #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第六課：Python 中的 IF, ELSE IF, ELSE",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第六課\n在前一堂課中，我們介紹了流程控制以及布林 (Boolean) 資料類型\n本堂課則是基於這兩項觀念\n學習實際在 Python 中撰寫流程控制的語法\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的組成\n02:10  Python 中流程控制的語法\n11:00  小練習  \n \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program... \n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #Boolean #IF #ELIF #ELSE #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值"
+     }
+    }
+   }
+  },
+  "5sIwU7NlJZA": {
+   "title": "Python 第七課：Python 中的迴圈 (Loop) 觀念-1",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第七課\n在前一堂課中，我們學習了如何在 Python 中撰寫流程控制的語法\n透過 if、elif 與 else 關鍵字能夠在程式中加入「條件的判斷」，並執行相對應的程式碼\n在本堂課中，我們將延伸流程控制中「條件」的概念，來解釋程式中的「迴圈」(Loop) \n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的概念\n01:10  迴圈的概念\n01:44  Python 中的迴圈語法\n02:22  Python 中的 while loop\n10:09  break 與 continue\n14:15  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈",
+   "tags": [],
+   "published_at": "2022-02-09T12:00:18Z",
+   "privacy": "public",
+   "lifetime_views": 4028,
+   "last_28d": {
+    "views": 41,
+    "estimatedMinutesWatched": 219,
+    "averageViewPercentage": 36.02,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 34,
+   "traffic_sources_28d": {
+    "NO_LINK_OTHER": 16,
+    "SUBSCRIBER": 9,
+    "RELATED_VIDEO": 6,
+    "EXT_URL": 4,
+    "PLAYLIST": 4,
+    "YT_CHANNEL": 2
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-02-09T12:00:18Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第七課：Python 中的迴圈 (Loop) 觀念-1",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第七課\n在前一堂課中，我們學習了如何在 Python 中撰寫流程控制的語法\n透過 if、elif 與 else 關鍵字能夠在程式中加入「條件的判斷」，並執行相對應的程式碼\n在本堂課中，我們將延伸流程控制中「條件」的概念，來解釋程式中的「迴圈」(Loop) \n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的概念\n01:10  迴圈的概念\n01:44  Python 中的迴圈語法\n02:22  Python 中的 while loop\n10:09  break 與 continue\n14:15  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/5sIwU7NlJZA/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/5sIwU7NlJZA/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/5sIwU7NlJZA/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/5sIwU7NlJZA/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/5sIwU7NlJZA/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第七課：Python 中的迴圈 (Loop) 觀念-1",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第七課\n在前一堂課中，我們學習了如何在 Python 中撰寫流程控制的語法\n透過 if、elif 與 else 關鍵字能夠在程式中加入「條件的判斷」，並執行相對應的程式碼\n在本堂課中，我們將延伸流程控制中「條件」的概念，來解釋程式中的「迴圈」(Loop) \n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的概念\n01:10  迴圈的概念\n01:44  Python 中的迴圈語法\n02:22  Python 中的 while loop\n10:09  break 與 continue\n14:15  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第七課：Python 中的迴圈 (Loop) 觀念-1",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第七課\n在前一堂課中，我們學習了如何在 Python 中撰寫流程控制的語法\n透過 if、elif 與 else 關鍵字能夠在程式中加入「條件的判斷」，並執行相對應的程式碼\n在本堂課中，我們將延伸流程控制中「條件」的概念，來解釋程式中的「迴圈」(Loop) \n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:18  流程控制的概念\n01:10  迴圈的概念\n01:44  Python 中的迴圈語法\n02:22  Python 中的 while loop\n10:09  break 與 continue\n14:15  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_programming/\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈"
+     }
+    }
+   }
+  },
+  "sy7jplrAnyc": {
+   "title": "Python 第八課：Python 中的迴圈 (Loop) 觀念-2",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第八課\n在本堂課中，我們將延續上一堂課中所介紹到的「迴圈」(Loop) 觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:17  Python 中的迴圈  \n00:33  迴圈的概念(while)  \n01:06  迴圈的概念(for)\n01:26  for loop語法\n05:13  range()的進階用法\n06:47  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈",
+   "tags": [],
+   "published_at": "2022-02-23T12:00:13Z",
+   "privacy": "public",
+   "lifetime_views": 2836,
+   "last_28d": {
+    "views": 34,
+    "estimatedMinutesWatched": 140,
+    "averageViewPercentage": 37.65,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 24,
+   "traffic_sources_28d": {
+    "NO_LINK_OTHER": 11,
+    "EXT_URL": 9,
+    "SUBSCRIBER": 5,
+    "RELATED_VIDEO": 4,
+    "PLAYLIST": 3,
+    "YT_SEARCH": 2
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-02-23T12:00:13Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第八課：Python 中的迴圈 (Loop) 觀念-2",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第八課\n在本堂課中，我們將延續上一堂課中所介紹到的「迴圈」(Loop) 觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:17  Python 中的迴圈  \n00:33  迴圈的概念(while)  \n01:06  迴圈的概念(for)\n01:26  for loop語法\n05:13  range()的進階用法\n06:47  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/sy7jplrAnyc/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/sy7jplrAnyc/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/sy7jplrAnyc/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/sy7jplrAnyc/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/sy7jplrAnyc/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第八課：Python 中的迴圈 (Loop) 觀念-2",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第八課\n在本堂課中，我們將延續上一堂課中所介紹到的「迴圈」(Loop) 觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:17  Python 中的迴圈  \n00:33  迴圈的概念(while)  \n01:06  迴圈的概念(for)\n01:26  for loop語法\n05:13  range()的進階用法\n06:47  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第八課：Python 中的迴圈 (Loop) 觀念-2",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第八課\n在本堂課中，我們將延續上一堂課中所介紹到的「迴圈」(Loop) 觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:17  Python 中的迴圈  \n00:33  迴圈的概念(while)  \n01:06  迴圈的概念(for)\n01:26  for loop語法\n05:13  range()的進階用法\n06:47  小練習\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈"
+     }
+    }
+   }
+  },
+  "k4y9EpZ0m5s": {
+   "title": "Python 第九課：Python 中的函式 (Function) 觀念-1",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第九課\n在前幾堂的 Python 教學中，我們介紹到了函式 (Function) 這一個名詞，並使用了一些 Python 中的內建函式 (Built-in Function)。例如：print()、len() 與 input()\n在本堂課中，我們將會理解 Python 中函式的概念，並學習定義自己的函式\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:32  函式 (Function)的概念\n01:56  Python 中的函式 (Function)\n04:55  Python 中帶有參數的函式\n07:53  Python 中帶有回傳值的函式\n10:40  Python 中的 NoneType 與 None\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+   "tags": [],
+   "published_at": "2022-03-09T12:00:10Z",
+   "privacy": "public",
+   "lifetime_views": 3020,
+   "last_28d": {
+    "views": 24,
+    "estimatedMinutesWatched": 58,
+    "averageViewPercentage": 25.03,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 32,
+   "traffic_sources_28d": {
+    "SUBSCRIBER": 8,
+    "PLAYLIST": 6,
+    "NO_LINK_OTHER": 3,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 2,
+    "EXT_URL": 2,
+    "YT_SEARCH": 1
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-03-09T12:00:10Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第九課：Python 中的函式 (Function) 觀念-1",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第九課\n在前幾堂的 Python 教學中，我們介紹到了函式 (Function) 這一個名詞，並使用了一些 Python 中的內建函式 (Built-in Function)。例如：print()、len() 與 input()\n在本堂課中，我們將會理解 Python 中函式的概念，並學習定義自己的函式\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:32  函式 (Function)的概念\n01:56  Python 中的函式 (Function)\n04:55  Python 中帶有參數的函式\n07:53  Python 中帶有回傳值的函式\n10:40  Python 中的 NoneType 與 None\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/k4y9EpZ0m5s/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/k4y9EpZ0m5s/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/k4y9EpZ0m5s/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/k4y9EpZ0m5s/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/k4y9EpZ0m5s/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第九課：Python 中的函式 (Function) 觀念-1",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第九課\n在前幾堂的 Python 教學中，我們介紹到了函式 (Function) 這一個名詞，並使用了一些 Python 中的內建函式 (Built-in Function)。例如：print()、len() 與 input()\n在本堂課中，我們將會理解 Python 中函式的概念，並學習定義自己的函式\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:32  函式 (Function)的概念\n01:56  Python 中的函式 (Function)\n04:55  Python 中帶有參數的函式\n07:53  Python 中帶有回傳值的函式\n10:40  Python 中的 NoneType 與 None\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第九課：Python 中的函式 (Function) 觀念-1",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第九課\n在前幾堂的 Python 教學中，我們介紹到了函式 (Function) 這一個名詞，並使用了一些 Python 中的內建函式 (Built-in Function)。例如：print()、len() 與 input()\n在本堂課中，我們將會理解 Python 中函式的概念，並學習定義自己的函式\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:32  函式 (Function)的概念\n01:56  Python 中的函式 (Function)\n04:55  Python 中帶有參數的函式\n07:53  Python 中帶有回傳值的函式\n10:40  Python 中的 NoneType 與 None\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     }
+    }
+   }
+  },
+  "9ND6-oFY7zA": {
+   "title": "Python 第十課：Hackerrank 平台介紹 X Python 基礎觀念複習",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十課\n本堂課會透過 Hackerrank 平台中的習題與解題，來靈活運用及複習 Python 基礎觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:31  Hackerrank 平台介紹\n01:56  Python 習題與解答 (一) \n03:42  Python 習題與解答 (二)\n08:21  Python 習題與解答 (三)\n09:52  Python 習題與解答 (四)\n11:30  Python 習題與解答 (五)\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+   "tags": [],
+   "published_at": "2022-03-25T11:30:15Z",
+   "privacy": "public",
+   "lifetime_views": 4519,
+   "last_28d": {
+    "views": 48,
+    "estimatedMinutesWatched": 89,
+    "averageViewPercentage": 18.31,
+    "subscribersGained": 1
+   },
+   "previous_28d_views": 56,
+   "traffic_sources_28d": {
+    "YT_SEARCH": 24,
+    "EXT_URL": 9,
+    "NO_LINK_OTHER": 4,
+    "YT_CHANNEL": 3,
+    "PLAYLIST": 3,
+    "SUBSCRIBER": 2,
+    "RELATED_VIDEO": 2,
+    "YT_OTHER_PAGE": 1
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-03-25T11:30:15Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第十課：Hackerrank 平台介紹 X Python 基礎觀念複習",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十課\n本堂課會透過 Hackerrank 平台中的習題與解題，來靈活運用及複習 Python 基礎觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:31  Hackerrank 平台介紹\n01:56  Python 習題與解答 (一) \n03:42  Python 習題與解答 (二)\n08:21  Python 習題與解答 (三)\n09:52  Python 習題與解答 (四)\n11:30  Python 習題與解答 (五)\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/9ND6-oFY7zA/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/9ND6-oFY7zA/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/9ND6-oFY7zA/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/9ND6-oFY7zA/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/9ND6-oFY7zA/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第十課：Hackerrank 平台介紹 X Python 基礎觀念複習",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十課\n本堂課會透過 Hackerrank 平台中的習題與解題，來靈活運用及複習 Python 基礎觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:31  Hackerrank 平台介紹\n01:56  Python 習題與解答 (一) \n03:42  Python 習題與解答 (二)\n08:21  Python 習題與解答 (三)\n09:52  Python 習題與解答 (四)\n11:30  Python 習題與解答 (五)\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第十課：Hackerrank 平台介紹 X Python 基礎觀念複習",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十課\n本堂課會透過 Hackerrank 平台中的習題與解題，來靈活運用及複習 Python 基礎觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:31  Hackerrank 平台介紹\n01:56  Python 習題與解答 (一) \n03:42  Python 習題與解答 (二)\n08:21  Python 習題與解答 (三)\n09:52  Python 習題與解答 (四)\n11:30  Python 習題與解答 (五)\n  \n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     }
+    }
+   }
+  },
+  "pIHGZTxtpVk": {
+   "title": "Python 第十一課：Python 中的函式 (Function) 觀念-2",
+   "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十一課\n在第九堂課中，我們學習 Python 中函式的基本觀念，我們從最基本的函式開始，又來到帶有參數的函式，最後則是帶有回傳值的函式，並說明 Python 中的 NoneType 與 None 的觀念\n在本堂課中，我們將繼續介紹 Python 中的函式 (Function)，了解什麼是 Default Argument、Keyword Argument 與 Function Scope 的觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:14  Review\n02:51  Python Function 的 Default Argument\n05:03  混用「有」預設值與「沒有」預設值的參數\n06:53  Python Function 的 Keyword Argument\n08:46  print( ) 函式的 Keyword Argument\n12:14  Python 中的 Scope 觀念\n15:20  Local Scope 與 Global Scope\n18:02  Python 中 Scope 的重要性質\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)，會比較有連貫性唷！\n連結：https://youtu.be/k4y9EpZ0m5s\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+   "tags": [],
+   "published_at": "2022-05-11T11:00:14Z",
+   "privacy": "public",
+   "lifetime_views": 2260,
+   "last_28d": {
+    "views": 20,
+    "estimatedMinutesWatched": 105,
+    "averageViewPercentage": 33.99,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 23,
+   "traffic_sources_28d": {
+    "RELATED_VIDEO": 6,
+    "EXT_URL": 4,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 3,
+    "PLAYLIST": 3,
+    "YT_SEARCH": 1,
+    "NO_LINK_OTHER": 0
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-05-11T11:00:14Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第十一課：Python 中的函式 (Function) 觀念-2",
+     "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十一課\n在第九堂課中，我們學習 Python 中函式的基本觀念，我們從最基本的函式開始，又來到帶有參數的函式，最後則是帶有回傳值的函式，並說明 Python 中的 NoneType 與 None 的觀念\n在本堂課中，我們將繼續介紹 Python 中的函式 (Function)，了解什麼是 Default Argument、Keyword Argument 與 Function Scope 的觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:14  Review\n02:51  Python Function 的 Default Argument\n05:03  混用「有」預設值與「沒有」預設值的參數\n06:53  Python Function 的 Keyword Argument\n08:46  print( ) 函式的 Keyword Argument\n12:14  Python 中的 Scope 觀念\n15:20  Local Scope 與 Global Scope\n18:02  Python 中 Scope 的重要性質\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)，會比較有連貫性唷！\n連結：https://youtu.be/k4y9EpZ0m5s\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/pIHGZTxtpVk/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/pIHGZTxtpVk/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/pIHGZTxtpVk/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/pIHGZTxtpVk/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/pIHGZTxtpVk/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第十一課：Python 中的函式 (Function) 觀念-2",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十一課\n在第九堂課中，我們學習 Python 中函式的基本觀念，我們從最基本的函式開始，又來到帶有參數的函式，最後則是帶有回傳值的函式，並說明 Python 中的 NoneType 與 None 的觀念\n在本堂課中，我們將繼續介紹 Python 中的函式 (Function)，了解什麼是 Default Argument、Keyword Argument 與 Function Scope 的觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:14  Review\n02:51  Python Function 的 Default Argument\n05:03  混用「有」預設值與「沒有」預設值的參數\n06:53  Python Function 的 Keyword Argument\n08:46  print( ) 函式的 Keyword Argument\n12:14  Python 中的 Scope 觀念\n15:20  Local Scope 與 Global Scope\n18:02  Python 中 Scope 的重要性質\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)，會比較有連貫性唷！\n連結：https://youtu.be/k4y9EpZ0m5s\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第十一課：Python 中的函式 (Function) 觀念-2",
+      "description": "大家好，我是Wei\n本集為 Python 程式語言入門教學的第十一課\n在第九堂課中，我們學習 Python 中函式的基本觀念，我們從最基本的函式開始，又來到帶有參數的函式，最後則是帶有回傳值的函式，並說明 Python 中的 NoneType 與 None 的觀念\n在本堂課中，我們將繼續介紹 Python 中的函式 (Function)，了解什麼是 Default Argument、Keyword Argument 與 Function Scope 的觀念\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:14  Review\n02:51  Python Function 的 Default Argument\n05:03  混用「有」預設值與「沒有」預設值的參數\n06:53  Python Function 的 Keyword Argument\n08:46  print( ) 函式的 Keyword Argument\n12:14  Python 中的 Scope 觀念\n15:20  Local Scope 與 Global Scope\n18:02  Python 中 Scope 的重要性質\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)，會比較有連貫性唷！\n連結：https://youtu.be/k4y9EpZ0m5s\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     }
+    }
+   }
+  },
+  "mxnNAEBXT4U": {
+   "title": "Python 第十二課：Python 中的函式 (Function) 觀念-3",
+   "description": "本集為 Python 程式語言入門教學的第十二課\n在第十一堂課中，我們了解到 Python 函式中的 Default Argument、Keyword Argument 與 Scope 的觀念，也介紹到 Local Variable (區域變數) 與 Global Variable (全域變數) 的生命週期。\n而在課程的最後，我們也提到 Python Scope 的重要性質 (如下)\n- 在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n- 在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n- 在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n- 假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n在本堂課中，我們將針對這四項性質做更深入的介紹唷！\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:30  Review\n03:16  在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n04:53  在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n06:24  在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n08:02  假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)以及第十一堂課( Function 觀念-2)，會比較有連貫性唷！\n第九堂課連結：https://youtu.be/k4y9EpZ0m5s\n第十一堂課連結：https://youtu.be/pIHGZTxtpVk\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+   "tags": [],
+   "published_at": "2022-05-25T12:45:11Z",
+   "privacy": "public",
+   "lifetime_views": 1628,
+   "last_28d": {
+    "views": 16,
+    "estimatedMinutesWatched": 33,
+    "averageViewPercentage": 25.759999999999998,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 15,
+   "traffic_sources_28d": {
+    "EXT_URL": 8,
+    "PLAYLIST": 3,
+    "SUBSCRIBER": 2,
+    "RELATED_VIDEO": 2,
+    "YT_OTHER_PAGE": 1,
+    "NO_LINK_OTHER": 0
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-05-25T12:45:11Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第十二課：Python 中的函式 (Function) 觀念-3",
+     "description": "本集為 Python 程式語言入門教學的第十二課\n在第十一堂課中，我們了解到 Python 函式中的 Default Argument、Keyword Argument 與 Scope 的觀念，也介紹到 Local Variable (區域變數) 與 Global Variable (全域變數) 的生命週期。\n而在課程的最後，我們也提到 Python Scope 的重要性質 (如下)\n- 在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n- 在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n- 在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n- 假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n在本堂課中，我們將針對這四項性質做更深入的介紹唷！\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:30  Review\n03:16  在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n04:53  在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n06:24  在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n08:02  假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)以及第十一堂課( Function 觀念-2)，會比較有連貫性唷！\n第九堂課連結：https://youtu.be/k4y9EpZ0m5s\n第十一堂課連結：https://youtu.be/pIHGZTxtpVk\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/mxnNAEBXT4U/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/mxnNAEBXT4U/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/mxnNAEBXT4U/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/mxnNAEBXT4U/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/mxnNAEBXT4U/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第十二課：Python 中的函式 (Function) 觀念-3",
+      "description": "本集為 Python 程式語言入門教學的第十二課\n在第十一堂課中，我們了解到 Python 函式中的 Default Argument、Keyword Argument 與 Scope 的觀念，也介紹到 Local Variable (區域變數) 與 Global Variable (全域變數) 的生命週期。\n而在課程的最後，我們也提到 Python Scope 的重要性質 (如下)\n- 在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n- 在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n- 在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n- 假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n在本堂課中，我們將針對這四項性質做更深入的介紹唷！\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:30  Review\n03:16  在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n04:53  在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n06:24  在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n08:02  假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)以及第十一堂課( Function 觀念-2)，會比較有連貫性唷！\n第九堂課連結：https://youtu.be/k4y9EpZ0m5s\n第十一堂課連結：https://youtu.be/pIHGZTxtpVk\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第十二課：Python 中的函式 (Function) 觀念-3",
+      "description": "本集為 Python 程式語言入門教學的第十二課\n在第十一堂課中，我們了解到 Python 函式中的 Default Argument、Keyword Argument 與 Scope 的觀念，也介紹到 Local Variable (區域變數) 與 Global Variable (全域變數) 的生命週期。\n而在課程的最後，我們也提到 Python Scope 的重要性質 (如下)\n- 在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n- 在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n- 在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n- 假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n在本堂課中，我們將針對這四項性質做更深入的介紹唷！\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:30  Review\n03:16  在 Global Scope 中的程式碼，不可以存取 Local Scope 中的變數 (Local Variable)\n04:53  在 Local Scope 中的程式碼，可以存取 Global Scope 中的變數 (Global Variable)\n06:24  在 Local Scope 中的程式碼，不可以存取其他 Local Scope 中的變數 (Local Variable)\n08:02  假設兩個變數處在不同的 Scope 中，這兩個變數可以使用相同的名字\n\n溫馨小提醒：在觀看此堂課前可以先去看第九堂課(函式基本觀念)以及第十一堂課( Function 觀念-2)，會比較有連貫性唷！\n第九堂課連結：https://youtu.be/k4y9EpZ0m5s\n第十一堂課連結：https://youtu.be/pIHGZTxtpVk\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     }
+    }
+   }
+  },
+  "Dgh1dhsUBZw": {
+   "title": "Python 第十三課：Python 程式中的 Error 與 Exception",
+   "description": "本集為 Python 程式語言入門教學的第十三課\n主要說明 Python 程式中的 Error 與 Exception\n在學習如何處理 Python 程式中發生的 Error 之前，只要 Python 程式執行到一半發生 Error，整個程式就會停止 (Crash)，不會再繼續執行，這是我們不希望發生的結果\n因此，在本堂課中我們將學習如何處理 Python 程式中的 Error，讓程式即使遇到 Error 也不至於整個停止執行\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要處理 Python 程式中的 Error\n03:55  Python 中的 try 與 except\n06:09  Python 中的 pass\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+   "tags": [],
+   "published_at": "2022-06-19T06:00:12Z",
+   "privacy": "public",
+   "lifetime_views": 1402,
+   "last_28d": {
+    "views": 15,
+    "estimatedMinutesWatched": 35,
+    "averageViewPercentage": 34.4,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 9,
+   "traffic_sources_28d": {
+    "PLAYLIST": 7,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 2,
+    "NO_LINK_OTHER": 1,
+    "SUBSCRIBER": 1,
+    "RELATED_VIDEO": 1
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-06-19T06:00:12Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第十三課：Python 程式中的 Error 與 Exception",
+     "description": "本集為 Python 程式語言入門教學的第十三課\n主要說明 Python 程式中的 Error 與 Exception\n在學習如何處理 Python 程式中發生的 Error 之前，只要 Python 程式執行到一半發生 Error，整個程式就會停止 (Crash)，不會再繼續執行，這是我們不希望發生的結果\n因此，在本堂課中我們將學習如何處理 Python 程式中的 Error，讓程式即使遇到 Error 也不至於整個停止執行\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要處理 Python 程式中的 Error\n03:55  Python 中的 try 與 except\n06:09  Python 中的 pass\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/Dgh1dhsUBZw/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/Dgh1dhsUBZw/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/Dgh1dhsUBZw/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/Dgh1dhsUBZw/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/Dgh1dhsUBZw/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第十三課：Python 程式中的 Error 與 Exception",
+      "description": "本集為 Python 程式語言入門教學的第十三課\n主要說明 Python 程式中的 Error 與 Exception\n在學習如何處理 Python 程式中發生的 Error 之前，只要 Python 程式執行到一半發生 Error，整個程式就會停止 (Crash)，不會再繼續執行，這是我們不希望發生的結果\n因此，在本堂課中我們將學習如何處理 Python 程式中的 Error，讓程式即使遇到 Error 也不至於整個停止執行\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要處理 Python 程式中的 Error\n03:55  Python 中的 try 與 except\n06:09  Python 中的 pass\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第十三課：Python 程式中的 Error 與 Exception",
+      "description": "本集為 Python 程式語言入門教學的第十三課\n主要說明 Python 程式中的 Error 與 Exception\n在學習如何處理 Python 程式中發生的 Error 之前，只要 Python 程式執行到一半發生 Error，整個程式就會停止 (Crash)，不會再繼續執行，這是我們不希望發生的結果\n因此，在本堂課中我們將學習如何處理 Python 程式中的 Error，讓程式即使遇到 Error 也不至於整個停止執行\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要處理 Python 程式中的 Error\n03:55  Python 中的 try 與 except\n06:09  Python 中的 pass\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     }
+    }
+   }
+  },
+  "3hjVnq1qFjU": {
+   "title": "Python 第十四課：Python Module 觀念解析",
+   "description": "本集為 Python 程式語言入門教學的第十四課\n前面的課程中清楚的介紹了 Python 中函式 (Function) 的觀念。透過 Function，我們可以讓我們撰寫的程式碼更有結構。\n然而 Python 的強大之處正是有許多「現成工具」可以使用；也就是說，許多人已經將各種不同功能的 Python 程式碼寫好，當我們想要用某一個功能時，就只需要「引入」(Import) 相對應的「模組」(Module) 即可。\n在本堂課中我們將會介紹 Python 中 Module 是什麼，以及如何建立一個 Module，徹底了解 Python 中 Module 的觀念。\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要了解 Python 中的 Module\n02:50  Python 中的 Module 是什麼\n04:47  實際建立一個 Python Module\n07:25  四種引入 Module 的方法\n14:07  Python 中的 Standard Module\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+   "tags": [],
+   "published_at": "2022-07-19T12:00:13Z",
+   "privacy": "public",
+   "lifetime_views": 1956,
+   "last_28d": {
+    "views": 8,
+    "estimatedMinutesWatched": 18,
+    "averageViewPercentage": 22.74,
+    "subscribersGained": 1
+   },
+   "previous_28d_views": 8,
+   "traffic_sources_28d": {
+    "YT_CHANNEL": 3,
+    "PLAYLIST": 3,
+    "RELATED_VIDEO": 2,
+    "NO_LINK_OTHER": 0
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-07-19T12:00:13Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第十四課：Python Module 觀念解析",
+     "description": "本集為 Python 程式語言入門教學的第十四課\n前面的課程中清楚的介紹了 Python 中函式 (Function) 的觀念。透過 Function，我們可以讓我們撰寫的程式碼更有結構。\n然而 Python 的強大之處正是有許多「現成工具」可以使用；也就是說，許多人已經將各種不同功能的 Python 程式碼寫好，當我們想要用某一個功能時，就只需要「引入」(Import) 相對應的「模組」(Module) 即可。\n在本堂課中我們將會介紹 Python 中 Module 是什麼，以及如何建立一個 Module，徹底了解 Python 中 Module 的觀念。\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要了解 Python 中的 Module\n02:50  Python 中的 Module 是什麼\n04:47  實際建立一個 Python Module\n07:25  四種引入 Module 的方法\n14:07  Python 中的 Standard Module\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/3hjVnq1qFjU/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/3hjVnq1qFjU/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/3hjVnq1qFjU/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/3hjVnq1qFjU/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/3hjVnq1qFjU/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第十四課：Python Module 觀念解析",
+      "description": "本集為 Python 程式語言入門教學的第十四課\n前面的課程中清楚的介紹了 Python 中函式 (Function) 的觀念。透過 Function，我們可以讓我們撰寫的程式碼更有結構。\n然而 Python 的強大之處正是有許多「現成工具」可以使用；也就是說，許多人已經將各種不同功能的 Python 程式碼寫好，當我們想要用某一個功能時，就只需要「引入」(Import) 相對應的「模組」(Module) 即可。\n在本堂課中我們將會介紹 Python 中 Module 是什麼，以及如何建立一個 Module，徹底了解 Python 中 Module 的觀念。\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要了解 Python 中的 Module\n02:50  Python 中的 Module 是什麼\n04:47  實際建立一個 Python Module\n07:25  四種引入 Module 的方法\n14:07  Python 中的 Standard Module\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第十四課：Python Module 觀念解析",
+      "description": "本集為 Python 程式語言入門教學的第十四課\n前面的課程中清楚的介紹了 Python 中函式 (Function) 的觀念。透過 Function，我們可以讓我們撰寫的程式碼更有結構。\n然而 Python 的強大之處正是有許多「現成工具」可以使用；也就是說，許多人已經將各種不同功能的 Python 程式碼寫好，當我們想要用某一個功能時，就只需要「引入」(Import) 相對應的「模組」(Module) 即可。\n在本堂課中我們將會介紹 Python 中 Module 是什麼，以及如何建立一個 Module，徹底了解 Python 中 Module 的觀念。\n來吧~讓我們展開今日的課程吧！\n\n00:00  Introduction\n00:16  為什麼要了解 Python 中的 Module\n02:50  Python 中的 Module 是什麼\n04:47  實際建立一個 Python Module\n07:25  四種引入 Module 的方法\n14:07  Python 中的 Standard Module\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     }
+    }
+   }
+  },
+  "K5-6t1pHRwk": {
+   "title": "Python 第十五課：Python 中 Package 觀念介紹",
+   "description": "本集為 Python 程式語言入門教學的第十五課\n在前一堂課中，我們介紹了Python 中 Module 的觀念，了解所謂的 Python Module 其實就是一個包含許多「可重複使用」的程式碼的 Python 檔案。\n基於我們對 Python Module 的理解，我們解釋了 Python 中 if __name__ == “__main__” 有什麼用處。\n\n在本堂課中，我們將介紹 Python 中的 Package 是什麼。\n如果說 Python Module 是一個 Python 檔案的話，那麼 Python Package 其實就是一個裝有很多 Python 檔案的資料夾。\n讓我們繼續看下去，理解 Python Package 是什麼以及其用法吧！\n\n00:00  Introduction\n00:22  為什麼要了解 Python 中的 Package\n01:51  Python 中的 Package 是什麼\n04:54  Colab 實際演練\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+   "tags": [],
+   "published_at": "2022-09-11T11:00:21Z",
+   "privacy": "public",
+   "lifetime_views": 2367,
+   "last_28d": {
+    "views": 105,
+    "estimatedMinutesWatched": 88,
+    "averageViewPercentage": 24.85,
+    "subscribersGained": 1
+   },
+   "previous_28d_views": 73,
+   "traffic_sources_28d": {
+    "SUBSCRIBER": 95,
+    "PLAYLIST": 4,
+    "NO_LINK_OTHER": 2,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 2
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2022-09-11T11:00:21Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "Python 第十五課：Python 中 Package 觀念介紹",
+     "description": "本集為 Python 程式語言入門教學的第十五課\n在前一堂課中，我們介紹了Python 中 Module 的觀念，了解所謂的 Python Module 其實就是一個包含許多「可重複使用」的程式碼的 Python 檔案。\n基於我們對 Python Module 的理解，我們解釋了 Python 中 if __name__ == “__main__” 有什麼用處。\n\n在本堂課中，我們將介紹 Python 中的 Package 是什麼。\n如果說 Python Module 是一個 Python 檔案的話，那麼 Python Package 其實就是一個裝有很多 Python 檔案的資料夾。\n讓我們繼續看下去，理解 Python Package 是什麼以及其用法吧！\n\n00:00  Introduction\n00:22  為什麼要了解 Python 中的 Package\n01:51  Python 中的 Package 是什麼\n04:54  Colab 實際演練\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/K5-6t1pHRwk/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/K5-6t1pHRwk/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/K5-6t1pHRwk/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/K5-6t1pHRwk/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/K5-6t1pHRwk/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "Python 第十五課：Python 中 Package 觀念介紹",
+      "description": "本集為 Python 程式語言入門教學的第十五課\n在前一堂課中，我們介紹了Python 中 Module 的觀念，了解所謂的 Python Module 其實就是一個包含許多「可重複使用」的程式碼的 Python 檔案。\n基於我們對 Python Module 的理解，我們解釋了 Python 中 if __name__ == “__main__” 有什麼用處。\n\n在本堂課中，我們將介紹 Python 中的 Package 是什麼。\n如果說 Python Module 是一個 Python 檔案的話，那麼 Python Package 其實就是一個裝有很多 Python 檔案的資料夾。\n讓我們繼續看下去，理解 Python Package 是什麼以及其用法吧！\n\n00:00  Introduction\n00:22  為什麼要了解 Python 中的 Package\n01:51  Python 中的 Package 是什麼\n04:54  Colab 實際演練\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "Python 第十五課：Python 中 Package 觀念介紹",
+      "description": "本集為 Python 程式語言入門教學的第十五課\n在前一堂課中，我們介紹了Python 中 Module 的觀念，了解所謂的 Python Module 其實就是一個包含許多「可重複使用」的程式碼的 Python 檔案。\n基於我們對 Python Module 的理解，我們解釋了 Python 中 if __name__ == “__main__” 有什麼用處。\n\n在本堂課中，我們將介紹 Python 中的 Package 是什麼。\n如果說 Python Module 是一個 Python 檔案的話，那麼 Python Package 其實就是一個裝有很多 Python 檔案的資料夾。\n讓我們繼續看下去，理解 Python Package 是什麼以及其用法吧！\n\n00:00  Introduction\n00:22  為什麼要了解 Python 中的 Package\n01:51  Python 中的 Package 是什麼\n04:54  Colab 實際演練\n\n個人網站\nhttps://datasciocean.tech/\nIG\nhttps://www.instagram.com/wei_program...\n\n我們很開心能夠將所學以更簡單明瞭的方式與你分享\n如果在課程上遺漏了某些錯誤也非常感謝您的指教！\n\n溫馨小提醒：若想透過字幕輔助學習的話，可以點選右下角的設定→字幕→中文，就可以有字幕囉！\n\n#python #function #loop #for #while #break #continue #if #elif #else #errors #exception #pass #google #colab #GoogleColaboratory #programming #primary #variable #datatype #integer #floatingpoint #string #spam #learning #nevergiveup #程式 #學習 #基礎 #變數名稱 #資料類型 #運算 #字串 #布林值 #迴圈 #函式"
+     }
+    }
+   }
+  },
+  "Vv3bWFj81cU": {
+   "title": "LINE Bot Service : URExcellent",
+   "description": "URExcellent 是基於 LINE Messaging API 的簡單應用，透過此 LINE Bot 我們可以在無助與低潮的時刻，送給自己一句鼓勵的話。同時，你也可以將勵志的話語分享給他人。\n\nLINE Bot ID : @603hpcgn\n介紹文章 : https://datasciocean.tech/line-bot-urexcellent/",
+   "tags": [],
+   "published_at": "2021-09-22T04:19:56Z",
+   "privacy": "public",
+   "lifetime_views": 381,
+   "last_28d": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0
+   },
+   "previous_28d_views": 2,
+   "traffic_sources_28d": {
+    "YT_SEARCH": 1
+   },
+   "raw": {
+    "snippet": {
+     "publishedAt": "2021-09-22T04:19:56Z",
+     "channelId": "UCKzu0kgUsffUddIORpQFGtQ",
+     "title": "LINE Bot Service : URExcellent",
+     "description": "URExcellent 是基於 LINE Messaging API 的簡單應用，透過此 LINE Bot 我們可以在無助與低潮的時刻，送給自己一句鼓勵的話。同時，你也可以將勵志的話語分享給他人。\n\nLINE Bot ID : @603hpcgn\n介紹文章 : https://datasciocean.tech/line-bot-urexcellent/",
+     "thumbnails": {
+      "default": {
+       "url": "https://i.ytimg.com/vi/Vv3bWFj81cU/default.jpg",
+       "width": 120,
+       "height": 90
+      },
+      "medium": {
+       "url": "https://i.ytimg.com/vi/Vv3bWFj81cU/mqdefault.jpg",
+       "width": 320,
+       "height": 180
+      },
+      "high": {
+       "url": "https://i.ytimg.com/vi/Vv3bWFj81cU/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      },
+      "standard": {
+       "url": "https://i.ytimg.com/vi/Vv3bWFj81cU/sddefault.jpg",
+       "width": 640,
+       "height": 480
+      },
+      "maxres": {
+       "url": "https://i.ytimg.com/vi/Vv3bWFj81cU/maxresdefault.jpg",
+       "width": 1280,
+       "height": 720
+      }
+     },
+     "channelTitle": "DataSci Ocean",
+     "categoryId": "28",
+     "liveBroadcastContent": "none",
+     "defaultLanguage": "zh-Hant",
+     "localized": {
+      "title": "LINE Bot Service : URExcellent",
+      "description": "URExcellent 是基於 LINE Messaging API 的簡單應用，透過此 LINE Bot 我們可以在無助與低潮的時刻，送給自己一句鼓勵的話。同時，你也可以將勵志的話語分享給他人。\n\nLINE Bot ID : @603hpcgn\n介紹文章 : https://datasciocean.tech/line-bot-urexcellent/"
+     },
+     "defaultAudioLanguage": "zh-TW"
+    },
+    "status": {
+     "uploadStatus": "processed",
+     "privacyStatus": "public",
+     "license": "youtube",
+     "embeddable": true,
+     "publicStatsViewable": true,
+     "madeForKids": false,
+     "selfDeclaredMadeForKids": false
+    },
+    "localizations": {
+     "zh-Hant": {
+      "title": "LINE Bot Service : URExcellent",
+      "description": "URExcellent 是基於 LINE Messaging API 的簡單應用，透過此 LINE Bot 我們可以在無助與低潮的時刻，送給自己一句鼓勵的話。同時，你也可以將勵志的話語分享給他人。\n\nLINE Bot ID : @603hpcgn\n介紹文章 : https://datasciocean.tech/line-bot-urexcellent/"
+     }
+    }
+   }
+  }
+ }
+}
