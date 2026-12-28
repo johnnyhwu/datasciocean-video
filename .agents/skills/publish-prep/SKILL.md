@@ -111,7 +111,7 @@ uv run python lib/state.py approve <id> 4 --note "定案的標題；使用者的
 - **縮圖失敗**：頻道還沒完成電話驗證。請使用者在 Studio 手動傳。
 - 第一次設定的步驟在 `docs/youtube-upload.md`。不要讀出或印出 `secrets/` 裡的檔案；要確認時只用程式檢查欄位名稱。
 
-上傳後要改標題、說明欄、標籤、翻譯：改 `upload.json` 後直接跑 `uv run python lib/upload.py <id> --update-meta --go`（不送隱私設定，送完會確認隱私沒變）。要換縮圖：把 `upload-result.json` 的 `thumbnail` 改成 false 再跑 `--go`（影片、字幕已上傳的會跳過）。不要請使用者手動貼（使用者 2026-11-22：「你不能自己 upload 嗎」）。影片還是私人時**不用先問**，改完告訴使用者改了什麼（「以後都可以直接改，反正最後會由我 review 然後才會設定成公開」）；影片已經公開時，改了觀眾馬上看得到，要先問。
+上傳後要改標題、說明欄、標籤、翻譯：改 `upload.json` 後直接跑 `uv run python lib/upload.py <id> --update-meta --go`（不送隱私設定，送完會確認隱私沒變）。要換縮圖：把 `upload-result.json` 的 `thumbnail` 改成 false 再跑 `--go`（影片、字幕已上傳的會跳過）。不要請使用者手動貼（使用者 2026-11-22：「你不能自己 upload 嗎」）。影片還是私人時**不用先問**，改完告訴使用者改了什麼（「以後都可以直接改，反正最後會由我 review 然後才會設定成公開」）；影片已經公開時，改了觀眾馬上看得到，要先問；同意後用 `lib/repackage.py`（標題＋縮圖，先備份、可還原），不要用上面這兩個指令。
 
 **換成新版的成片**（v004：使用者看完私人版後要求改，改完要重新上傳）
 

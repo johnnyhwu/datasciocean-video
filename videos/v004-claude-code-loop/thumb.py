@@ -109,3 +109,19 @@ class ThumbC(Scene):
         self.add(fail)
         arc = CurvedArrow(fail.get_top() + UP * .1, c + np.array([-1.3, 1.3, 0]), angle=-PI / 2.4, stroke_width=16, tip_length=.45).set_color(HOT)
         self.add(arc)
+
+
+class ThumbD(Scene):
+    """重包裝（E6，2026-12-28）：測試沒過 → 自己再改 → 通過，全在同一個迴圈（w6～w11、g6～g8）。"""
+
+    def construct(self):
+        backdrop(self, -3.4, -.4)
+        self.add(badge((-3.55, 3.3)))
+        c = np.array([-3.55, -.75, 0])
+        self.add(loop(c, 1.05))
+        self.add(*[Arc(radius=2.55, start_angle=a, angle=PI * .8, arc_center=c).set_stroke(HOT, 26).add_tip(tip_length=.6, tip_width=.75) for a in (.1, PI + .1)])
+        self.add(hook("錯了", .17, TXT_STRONG).move_to([3.2, 2.8, 0]), hook("自己改", .2).move_to([3.2, 1.1, 0]))
+        fail, ok = big_chip("FAILED", "err", ORIGIN, .115), big_chip("PASSED", "ok", ORIGIN, .115)
+        fail.move_to([3.2, -.65, 0])
+        ok.move_to([3.2, -2.5, 0])
+        self.add(fail, ok, Arrow(fail.get_bottom(), ok.get_top(), buff=.06, stroke_width=14, max_tip_length_to_length_ratio=.5).set_color(HOT))

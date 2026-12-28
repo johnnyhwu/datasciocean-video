@@ -1,0 +1,126 @@
+{
+ "id": "YT-P0-3",
+ "experiment": "E6",
+ "window": {
+  "from": "2026-11-28",
+  "to": "2026-12-25"
+ },
+ "videos": {
+  "vVW26HKH7n0": {
+   "slug": "v001-rrf-rank-fusion",
+   "title": "AI 知識庫找到了正確答案，為什麼還排到後面？｜RRF 排名融合",
+   "localizations": {
+    "en": "The AI Knowledge Base Found the Right Answer. Why Is It Ranked So Low? | RRF",
+    "zh-CN": "AI 知识库找到了正确答案，为什么还排到后面？｜RRF 排名融合"
+   },
+   "thumbnail": "videos/v001-rrf-rank-fusion/thumbs/D.png",
+   "thumbnail_before": "videos/v001-rrf-rank-fusion/thumbs/thumb.png",
+   "evidence": {
+    "title": [
+     "w3",
+     "t3",
+     "t8",
+     "t13"
+    ],
+    "thumbnail": [
+     "t12",
+     "t13"
+    ]
+   }
+  },
+  "h4YlnTnbUuI": {
+   "slug": "v004-claude-code-loop",
+   "title": "Claude Code 怎麼自己修好 bug？拆開看，核心只有一個迴圈",
+   "localizations": {
+    "en": "How Does Claude Code Fix Bugs on Its Own? Inside, the Core Is Just One Loop",
+    "zh-CN": "Claude Code 怎么自己修好 bug？拆开看，核心只有一个循环"
+   },
+   "thumbnail": "videos/v004-claude-code-loop/thumbs/D.png",
+   "thumbnail_before": "videos/v004-claude-code-loop/thumbs/B.png",
+   "evidence": {
+    "title": [
+     "h1",
+     "h4",
+     "n1",
+     "n3"
+    ],
+    "thumbnail": [
+     "w7",
+     "w10",
+     "g6",
+     "g8"
+    ]
+   }
+  },
+  "0D_heUeLSLk": {
+   "slug": "v008-context-keep-offload-compress-delete",
+   "title": "AI Agent 的 Context 爆了？先別壓縮，問完這 3 件事再動手",
+   "localizations": {
+    "en": "AI Agent Context Full? Don't Compact Yet. Ask These 3 Questions First",
+    "zh-CN": "AI Agent 的 Context 爆了？先别压缩，问完这 3 件事再动手"
+   },
+   "thumbnail": "videos/v008-context-keep-offload-compress-delete/thumbs/D.png",
+   "thumbnail_before": "videos/v008-context-keep-offload-compress-delete/thumbs/A.png",
+   "evidence": {
+    "title": [
+     "h4",
+     "h10",
+     "h11",
+     "p4",
+     "z2"
+    ],
+    "thumbnail": [
+     "h12",
+     "p6",
+     "p9",
+     "p10"
+    ]
+   }
+  },
+  "vsKge-5pRWU": {
+   "slug": "v009-coding-agents-spend-your-money",
+   "title": "AI Agent 寫程式，同一題跑 4 次帳單最多差 30 倍？錢花在哪",
+   "localizations": {
+    "en": "AI Coding Agent, Same Task, 4 Runs: Bills Can Differ Up to 30×. Where Does the Money Go?",
+    "zh-CN": "AI Agent 写程序，同一题跑 4 次账单最多差 30 倍？钱花在哪"
+   },
+   "thumbnail": "videos/v009-coding-agents-spend-your-money/thumbs/D.png",
+   "thumbnail_before": "videos/v009-coding-agents-spend-your-money/thumbs/A.png",
+   "evidence": {
+    "title": [
+     "h7",
+     "h9",
+     "h10"
+    ],
+    "thumbnail": [
+     "h9",
+     "h10"
+    ]
+   }
+  },
+  "EoXT9rOgt2U": {
+   "slug": "v011-harness-tax",
+   "title": "Claude Code 的錢燒在哪？同一個模型換 Harness，帳單差 5.1 倍",
+   "localizations": {
+    "en": "Where Does Claude Code Burn Money? Same Model, Different Harness, a 5.1× Gap in Cost",
+    "zh-CN": "Claude Code 的钱烧在哪？同一个模型换 Harness，账单差 5.1 倍"
+   },
+   "thumbnail": "videos/v011-harness-tax/thumbs/D.png",
+   "thumbnail_before": "videos/v011-harness-tax/thumbs/A.png",
+   "evidence": {
+    "title": [
+     "h1",
+     "h2",
+     "h4",
+     "h5",
+     "h8"
+    ],
+    "thumbnail": [
+     "h1",
+     "h2",
+     "h3"
+    ]
+   }
+  }
+ }
+}

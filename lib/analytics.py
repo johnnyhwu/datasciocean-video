@@ -8,6 +8,7 @@
     uv run python lib/analytics.py <影片 ID> d7      # 抓發布後第 1～7 天的數據（d28：第 1～28 天）
     uv run python lib/analytics.py <影片 ID> d7 --show   # 只印已經存好的結果
     uv run python lib/analytics.py --overview       # 頻道總覽：最近 28 天哪些影片帶來觀看與訂閱＋我們每支影片的累計
+    uv run python lib/analytics.py --ctr <影片 ID>… --since 2026-12-29 --until 2027-01-25   # 跨片合併點閱率＋95% 區間＋樣本數閘門（判讀實驗用）
 
 只讀取（範圍 yt-analytics.readonly），授權存在 secrets/youtube_analytics_token.json（不進 git）。設定見 docs/youtube-upload.md。
 曝光次數與點閱率：Analytics API 沒有，改用 Reporting API 的 reach 報表（`reach()`，`--overview` 會一起抓）。
@@ -29,6 +30,9 @@ SECRET = ROOT / "secrets/youtube_client_secret.json"
 TOKEN = ROOT / "secrets/youtube_analytics_token.json"
 WINDOWS = {"d7": 7, "d28": 28}
 LAG = 3   # 數據延遲的天數
+# 樣本數閘門（YT-P0-4，2026-12-28；規則見 state/experiments.md「樣本數閘門」）
+MIN_IMPRESSIONS = 2000   # 合併曝光不到這個數，點閱率只記「樣本不足」
+MIN_VIEWS = 100          # 觀看不到這個數，留存（看完比例、流失位置）不判
 
 
 def published():
@@ -147,10 +151,58 @@ REACH_TYPE = "channel_reach_basic_a1"
 REACH_DIR = ROOT / "out" / "_channel" / "reach"   # 原始 CSV（不進 git）
 
 
-def reach():
-    """建立（如果還沒有）reach 報表工作、下載所有新報表，回傳每支影片的累計曝光與點閱率。"""
+def merge_reports(files):
+    """合併每日 CSV → {(日期 YYYYMMDD, 影片 ID): (曝光, 點閱率)}。files：[(產生時間, CSV 文字)]。
+    YouTube 會對同一天重發報表（回補／修正），同一天同一支影片**只取最新產生的那一份**；直接相加會重複計算（2026-12-28 前的曝光數因此高估）。"""
     import csv
     import io
+    rows = {}
+    for _, text in sorted(files, key=lambda f: f[0]):
+        for row in csv.DictReader(io.StringIO(text)):
+            rows[(row["date"], row["video_id"])] = (float(row.get("video_thumbnail_impressions") or 0),
+                                                    float(row.get("video_thumbnail_impressions_ctr") or 0))
+    return rows
+
+
+def reach_window(rows, start=None, end=None):
+    """每支影片在 start～end（含，date；None 表示不限）的曝光、點擊、點閱率與有數據的天數。"""
+    lo, hi = (d.strftime("%Y%m%d") if d else None for d in (start, end))
+    per = {}
+    for (day, v), (imp, ctr) in rows.items():
+        if (lo and day < lo) or (hi and day > hi):
+            continue
+        a = per.setdefault(v, [0.0, 0.0, 0])
+        a[0] += imp
+        a[1] += imp * ctr
+        a[2] += 1
+    return {v: {"impressions": int(i), "clicks": round(c), "ctr": round(c / i, 4) if i else None, "days": d} for v, (i, c, d) in per.items()}
+
+
+def wilson(clicks, n, z=1.96):
+    """點閱率的 95% 區間（Wilson；點擊很少時不會算出負數）。"""
+    if not n:
+        return None
+    p, d = clicks / n, 1 + z * z / n
+    mid, half = (p + z * z / (2 * n)) / d, z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** .5) / d
+    return round(max(0, mid - half), 4), round(min(1, mid + half), 4)
+
+
+def pooled_ctr(stats):
+    """跨片合併點閱率：總點擊 ÷ 總曝光（不是各片點閱率的平均）。enough 為 False 時只能記「樣本不足」。"""
+    n, k = sum(s["impressions"] for s in stats), sum(s["clicks"] for s in stats)
+    return {"impressions": n, "clicks": k, "ctr": round(k / n, 4) if n else None, "ci95": wilson(k, n), "enough": n >= MIN_IMPRESSIONS}
+
+
+def fmt_ctr(p):
+    if not p["impressions"]:
+        return "曝光 0：樣本不足"
+    lo, hi = p["ci95"]
+    gate = "可以判讀" if p["enough"] else f"樣本不足（曝光 < {MIN_IMPRESSIONS:,}，不判高低）"
+    return f"曝光 {p['impressions']:,}、點擊 {p['clicks']}、點閱率 {p['ctr'] * 100:.2f}%（95% 區間 {lo * 100:.2f}%～{hi * 100:.2f}%）→ {gate}"
+
+
+def reach_rows():
+    """建立（如果還沒有）reach 報表工作、下載所有新報表，回傳 (報表份數, merge_reports 的結果)。"""
     yr = service("youtubereporting", "v1")
     jobs = yr.jobs().list().execute().get("jobs", [])
     job = next((j for j in jobs if j["reportTypeId"] == REACH_TYPE), None)
@@ -165,27 +217,26 @@ def reach():
         tok = r.get("nextPageToken")
         if not tok:
             break
+    # 報表 60 天後會從線上消失，所以把產生時間記在本機索引，之後才排得出同一天哪份最新
+    idx_path = REACH_DIR / "index.json"
+    idx = json.loads(idx_path.read_text()) if idx_path.exists() else {}
     for rep in reps:
         f = REACH_DIR / f"{rep['startTime'][:10]}_{rep['id']}.csv"
+        idx[f.name] = rep["createTime"]
         if f.exists():
             continue
         resp, content = yr._http.request(rep["downloadUrl"])
         if int(resp.status) != 200:
             raise RuntimeError(f"下載 reach 報表失敗：HTTP {resp.status}")
         f.write_bytes(content)
-    per = {}
-    for f in sorted(REACH_DIR.glob("*.csv")):
-        for row in csv.DictReader(io.StringIO(f.read_text())):
-            v = row.get("video_id")
-            imp = float(row.get("video_thumbnail_impressions") or 0)
-            ctr = float(row.get("video_thumbnail_impressions_ctr") or 0)
-            a = per.setdefault(v, {"impressions": 0, "clicks": 0.0, "days": set()})
-            a["impressions"] += imp
-            a["clicks"] += imp * ctr
-            a["days"].add(row.get("date"))
-    out = {v: {"impressions": int(a["impressions"]), "ctr": round(a["clicks"] / a["impressions"], 4) if a["impressions"] else None,
-               "days": len(a["days"])} for v, a in per.items()}
-    return {"reports": len(reps), "videos": out}
+    idx_path.write_text(json.dumps(idx, indent=1, sort_keys=True))
+    return len(reps), merge_reports([(idx.get(f.name, ""), f.read_text()) for f in REACH_DIR.glob("*.csv")])
+
+
+def reach():
+    """每支影片的累計曝光與點閱率。"""
+    n, rows = reach_rows()
+    return {"reports": n, "videos": reach_window(rows)}
 
 
 def by_scene(curve, timeline):
@@ -302,6 +353,10 @@ def show_overview(o):
               f"  平均看完 {m.get('averageViewPercentage')}%  {ctr}  {m['title']}")
         if m.get("traffic_sources"):
             print("      來源：", "、".join(f"{k} {v}" for k, v in list(m["traffic_sources"].items())[:5]))
+    pool = [m["reach"] for m in o["ours_lifetime"] if (m.get("reach") or {}).get("clicks") is not None]
+    if pool:
+        print(f"  我們的長片合併：{fmt_ctr(pooled_ctr(pool))}")
+    print(f"  單片點閱率與觀看不到 {MIN_VIEWS} 次的看完比例只當線索，判讀看合併值（state/experiments.md「樣本數閘門」）")
     print(f"  {o.get('reach_note', '')}")
     # 沒有 traffic_sources 的紀錄（舊格式）無從判斷，不當成 0
     sources = {m["video"]: m["traffic_sources"] for m in o["ours_lifetime"] if "traffic_sources" in m}
@@ -325,6 +380,8 @@ def show_window(o):
     print(f"  觀看 {t.get('views')}；觀看時間 {t.get('estimatedMinutesWatched')} 分；平均觀看 {t.get('averageViewDuration')} 秒（{t.get('averageViewPercentage')}%）；"
           f"新訂閱 {t.get('subscribersGained')}；讚 {t.get('likes')}、留言 {t.get('comments')}、分享 {t.get('shares')}")
     print("  流量來源：", "、".join(f"{s['source']} {s['views']}" for s in o["traffic_sources"][:5]))
+    if (t.get("views") or 0) < MIN_VIEWS:
+        print(f"  留存：樣本不足（觀看 < {MIN_VIEWS}），下面的看完比例與流失位置只當線索，不判實驗、不改規則")
     if "scenes" not in o:
         print("  沒有留存曲線（觀看數太少時 YouTube 不提供）")
         return
@@ -343,7 +400,21 @@ def main():
     ap.add_argument("--due", action="store_true")
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--overview", action="store_true", help="頻道總覽＋每支已發布影片的累計（每支影片做完、選下一題之前跑）")
+    ap.add_argument("--ctr", nargs="+", metavar="ID", help="跨片合併點閱率（影片 ID 或 YouTube ID）")
+    ap.add_argument("--since", type=date.fromisoformat, help="和 --ctr 一起用：起日（含）")
+    ap.add_argument("--until", type=date.fromisoformat, help="和 --ctr 一起用：迄日（含）")
     a = ap.parse_args()
+    if a.ctr:
+        by_name = {n: v for v, n in ours_by_id().items()}
+        ids = [by_name.get(i, i) for i in a.ctr]
+        _, rows = reach_rows()
+        w = reach_window(rows, a.since, a.until)
+        stats = [w.get(i, {"impressions": 0, "clicks": 0, "ctr": None, "days": 0}) for i in ids]
+        print(f"期間 {a.since or '最早'} ～ {a.until or '最新'}；報表最新到 {max((d for d, _ in rows), default='—')}")
+        for name, x in zip(a.ctr, stats):
+            print(f"  {name}：曝光 {x['impressions']}、點擊 {x['clicks']}（{x['days']} 天有數據）")
+        print(f"合併：{fmt_ctr(pooled_ctr(stats))}")
+        return
     if a.overview:
         p = ROOT / "state/performance.json"
         show_overview(json.loads(p.read_text()) if a.show and p.exists() else overview())

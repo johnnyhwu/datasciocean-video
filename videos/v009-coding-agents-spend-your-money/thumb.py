@@ -105,3 +105,19 @@ class ThumbC(Scene):
         t1 = big("越貴", 150, C_WHITE).move_to(RIGHT * 3.95 + UP * 1.2)
         t2 = big("越好？", 150, C_LOOP).move_to(RIGHT * 3.95 + DOWN * 0.95)
         self.add(axis, bars, curve, money, stamp, t1, t2)
+
+
+class ThumbD(Scene):
+    """重包裝（E6，2026-12-28）：同一題，最便宜與最貴的兩張帳單（h9～h10，極端 30 倍）。"""
+
+    def construct(self):
+        self.camera.background_color = DARK_BG
+        self.add(dark_canvas(C_RED, LEFT * 3.5))
+
+        def bill(x, top, h, col, label):
+            r = zig_paper([x, top - h / 2, 0], 2.5, h)
+            lines = VGroup(*[Line([x - .9, top - 1.35 - i * .42, 0], [x + .9, top - 1.35 - i * .42, 0]).set_stroke(C_DIM, 7)
+                             for i in range(int((h - 1.6) / .42))])
+            return VGroup(r, lines, big(label, 72, col).move_to([x, top - .65, 0]))
+        self.add(bill(-5.2, 3.6, 1.6, "#0F8A5F", "×1"), bill(-2.2, 3.6, 7.3, "#D32F45", "×30"))
+        self.add(big("同一題", 128, C_WHITE).move_to([3.35, 1.55, 0]), big("差 30 倍", 138, C_RED).move_to([3.35, -1.0, 0]))
