@@ -19,7 +19,8 @@ media/
 *.mov
 *.webm
 assets/music/
-assets/voice/
+# 使用者本人的聲音（聲紋隱私）：不加結尾斜線，worktree 的軟連結也會被忽略
+assets/voice
 
 # 環境
 .venv/

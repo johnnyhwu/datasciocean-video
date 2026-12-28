@@ -13,7 +13,7 @@ description: 影片第 9 步「發布準備」：標題候選、專用構圖的�
 
 ## 1. 標題
 
-標題和頻道說明由 Agent 自己寫，不用 Gemini（使用者 2026-11-21 試過後決定：「標題和頻道說明都用你的好了，gemini 做 tts 就好」）。
+標題和頻道說明由 Agent 自己寫，不呼叫別的模型（使用者 2026-11-21）。
 
 給使用者 **4～5 個候選**，列成表：標題、有趣在哪、要注意的地方，並說出你建議哪一個、為什麼。
 
@@ -78,7 +78,7 @@ YTV_VIDEO=<id> PYTHONPATH=lib:videos/<id> uv run python -m manim -qh -s --media_
 **AI use 的建議答案**（`upload.json` 的 `contains_synthetic_media`）：
 
 - 旁白是使用者本人的複製聲音、畫面是非寫實動畫 → **No**（false）。YouTube 官方把這兩種列為不需揭露。
-- 改用 Gemini 預設聲音 → **Yes**（true），說明欄加一行「旁白由 AI 語音合成。」
+- 改用不是使用者本人的合成聲音 → **Yes**（true），說明欄加一行「旁白由 AI 語音合成。」
 
 其他要寫進清單的：C2PA 檢查結果（`deliver/checks.json`）、分類（預設「科學與科技」）、標籤。
 
@@ -154,7 +154,5 @@ uv run python lib/analytics.py --due            # 確認 d7、d28 的到期日�
 ```
 
 告訴使用者 d7、d28 哪一天到期，以及到時候 Agent 會自己抓數據（`retrospective` 的「成效追蹤」）。
-
-報這支影片的 **Gemini 總花費**（目前只有 TTS）：`uv run python lib/gemini.py cost <id>`。使用者 2026-11-21：「每次完整產出一段影片的時候都可以告訴我 gemini 總花費 包含 tts and llm」。
 
 接著跑一次頻道總覽（`retrospective` 第 1 節的「每支影片做完之後」），把結果和下一支打算怎麼改講給使用者聽。這些更新推上影片的 PR（已合併就另開小 PR），commit 前先得到同意。

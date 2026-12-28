@@ -28,7 +28,7 @@ videos/<id>/short/
 └── handoff.json        # 給根目錄主控代理（distribute skill）發佈 IG Reels / Threads 的標準交接檔
 
 out/<id>/short/         # 不進 git
-├── audio/              # Gemini TTS 逐句音檔
+├── audio/              # VoxCPM2 逐句音檔（lib/tts.py）
 ├── keyframes/          # 全尺寸 1080x1920 關鍵影格與過場抽格（供微觀品檢與 ux-reviewer 審查）
 ├── short-yt.mp4        # 1080x1920 最終成片（YouTube Shorts 專用片尾：指左下角「相關影片」）
 └── short-social.mp4    # 1080x1920 最終成片（IG Reels / Threads 專用片尾：引導搜尋／留言連結）
@@ -42,7 +42,7 @@ out/<id>/short/         # 不進 git
 2. 兩個爆點各有自己的高反差結果（最好是雙具體數字），而且都是長片已查核過的內容；
 3. 兩支的第一句、第一幀、標題都明顯不同。只是同一個結論換句話說，就只做 1 支。
 
-先在 `short/plan.md` 寫下兩個爆點與判斷理由，**連同多出來的製作與 TTS 費用一起問使用者**，同意才做第 2 支。較強的爆點放第 1 支。
+先在 `short/plan.md` 寫下兩個爆點與判斷理由，**連同多出來的製作時間一起問使用者**，同意才做第 2 支。較強的爆點放第 1 支。
 
 | | 第 1 支（預設） | 第 2 支 |
 |---|---|---|
@@ -56,7 +56,7 @@ out/<id>/short/         # 不進 git
 - **從前一支長片複製 `build.py` 時**，先 `grep -n "sc[0-9]\|v0" build.py`，把寫死的句子 id、文字與音效點改成這一支的。
 - **資料夾一定要同層**，不要放成 `short/2/`：`publish_reel.py` 用 `handoff.json` 往上數固定層數來找 `mp4_path`。
 - **`video_id` 一定要不同**：`publish_reel.py` 靠它判斷「已經發布過」，沿用 `<id>` 的話第 2 支會被擋下。`mp4_path` 要指向 `out/<id>/short-2/short-social.mp4`。
-- **從 `short/` 複製 `build.py`、`scenes.py` 時，先把裡面寫死的 `short` 路徑改掉再執行**，否則會蓋掉第 1 支的音檔與成片：`build.py` 的 `OUT` 結尾改成 `/ HERE.name`、`scenes.py` 的 `OUTD` 結尾改成 `/ SDIR.name`，TTS 花費紀錄的 `short/` 前綴也改成 `short-2/`。改完用 `grep -n '"short"\|short/' videos/<id>/short-2/*.py` 逐行確認。
+- **從 `short/` 複製 `build.py`、`scenes.py` 時，先把裡面寫死的 `short` 路徑改掉再執行**，否則會蓋掉第 1 支的音檔與成片：`build.py` 的 `OUT` 結尾改成 `/ HERE.name`、`scenes.py` 的 `OUTD` 結尾改成 `/ SDIR.name`。改完用 `grep -n '"short"\|short/' videos/<id>/short-2/*.py` 逐行確認。
 - 第 4 節的檢查、`ux-reviewer` 自審、使用者 review、「相關影片」綁定，**兩支各做一次**。
 - 交付時把兩個 `handoff.json` 的完整路徑都列出來，提醒根目錄主控代理有 2 支要發（`distribute` 的範例指令只寫了 `short/`）。
 
@@ -102,7 +102,7 @@ out/<id>/short/         # 不進 git
 - **四拍壓縮版**：16–38 秒照長片四拍走一次。0–3 秒已經給了結果，所以驗證拍改講「為什麼會差這麼多」，不重唸同一組數字。
 - **Open Loop 至少 1 個**（38–52 秒那句就是）。
 - **Humanizer 閘門**：`uv run python lib/checks/humanizer.py <id> --short 1`（第 2 支 `--short 2`）要沒有 must，再出聲唸一遍。
-- **語氣（`style`）、術語、發音**照 `write-script`「旁白語氣」「技術專有名詞先查社群慣用說法」與 `rules/pronunciation.md`。長片改過的術語，Short 用同一個詞；`upload.json`、`handoff.json` 的文案也一樣。
+- **語氣、術語、發音**照 `write-script`「旁白語氣」「技術專有名詞先查社群慣用說法」與 `rules/pronunciation.md`。長片改過的術語，Short 用同一個詞；`upload.json`、`handoff.json` 的文案也一樣。
 - 連續子句用短 `hold`（0.15～0.25 秒），核心洞見或關鍵數字揭曉後給 0.35～0.55 秒。
 
 ---
@@ -142,7 +142,7 @@ out/<id>/short/         # 不進 git
 ## 4. 製作、程式檢查與獨立 UX 自審流程
 
 1. **規劃與寫稿**：寫出 `videos/<id>/short/plan.md`（先畫出白話因果鏈）與 `script.json`（含 `outro_yt` 與 `outro_social`）。
-2. **TTS 合成與回聽**：用 `narrate` 的同一個聲音合成 `out/<id>/short/audio/`，跑 STT 回轉檢查確認零漏唸／零提示洩漏，量測實測時間軸寫入 `timeline.json`（確認總長落在 45～55 秒）。
+2. **TTS 合成與回聽**：`build.py tts` 用 `narrate` 的同一個聲音與挑軌設定（`lib/tts.py`）合成 `out/<id>/short/audio/`，跑 STT 回轉檢查確認零漏唸，量測實測時間軸寫入 `timeline.json`（確認總長落在 45～55 秒）。
 3. **渲染與自動化版面／過場檢查**：
    - Manim 渲染 1080×1920 動畫（共用前段＋兩個片尾段）。
    - **密集版面檢查（不只查靜止點）**：每 0.25 秒（約每 7–8 格）自動掃描全畫面所有可見物件，檢查：① 安全區出界、② 任意兩個獨立頂層物件邊界框重疊（含過場中與字幕區碰撞）、③ 容器子元素貼邊／破框（內距 `< 0.14` 直接報錯）。**必須修到零違規才算過關**。
@@ -155,7 +155,7 @@ out/<id>/short/         # 不進 git
      3. **前 3 秒**：只看 t = 0～3 秒的影格與第一句，看得出反直覺的結果和在比什麼嗎？只有鋪陳、定義或空畫面，列為 `must`。
    - `must` 全數修完並重渲確認後，才交給使用者。
 5. **交給使用者 review**：
-   - 回報實際 TTS 費用、兩支本機成片的**完整絕對路徑**（`short-yt.mp4`、`short-social.mp4`）、以及 `ux-reviewer` 自審分數與修正摘要。
+   - 回報兩支本機成片的**完整絕對路徑**（`short-yt.mp4`、`short-social.mp4`）、以及 `ux-reviewer` 自審分數與修正摘要。
    - 同步準備好 `videos/<id>/short/upload.json` 與 `videos/<id>/short/handoff.json`。
 6. **使用者 review OK 後**：
    - YouTube 端：經使用者確認後執行 `uv run python lib/short_upload.py <id> --go` 上傳為私人，定版後執行 `--schedule --go`（預設排在主片公開後 **+1 天 09:00** 二次點火）。

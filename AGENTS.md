@@ -44,9 +44,10 @@
 | 授權 | 只用允許營利的工具、字型（OFL）、音樂、音效、3D 素材。音樂只用 `assets/music-library.yaml` 記錄的，不自己找、不用 AI 生成。不複製 3b1b/videos 的程式碼與素材 |
 | 憑證 | **不讀出、不印出 `.env` 與 `secrets/`**（遮罩過的也不行），只用程式確認有沒有值 |
 | 不進 git | 憑證、音檔、影片、音樂、音效、使用者聲音錄音、`out/` |
+| 聲紋隱私 | 使用者原音 `assets/voice/reference1.wav` **絕不 commit、不上傳**（repo 是公開的）。正本只放主 clone，worktree 用軟連結取用，開 PR 前 `rm -f` 連結（`docs/setup.md`） |
 | 人審關卡 | 四個關卡都要使用者核准，用 `state.py approve` 記錄後才能往下走 |
 | 發布 | 只上傳成**私人**，上傳前先得到同意；說「定版」後才排程。只能上傳到 **DataSci Ocean** 頻道，`lib/upload.py` 的頻道 ID 核對**不可移除或繞過** |
-| 花錢 | Gemini TTS 已獲長期授權，可直接合成，交付時回報實際費用。其他付費 API 先估金額、等同意 |
+| 花錢 | 旁白用本機 VoxCPM2，零費用、無次數上限。任何付費 API 先估金額、等同意 |
 | 失敗 | 同一項失敗 3 次（查核改寫、場景渲染、同一句 TTS）就停下來回報；**不換成投影片式的備援畫面** |
 | 硬碟 | Blender 逐幀 PNG 在該場 `.mp4` 驗證格數後**立即刪除**；完片只留成片、字幕與 metadata（`docs/setup.md`「硬碟與中繼檔」） |
 | 揭露 | 每支影片的「AI use」欄位都要有明確的建議答案；上傳前檢查 C2PA |
@@ -89,9 +90,9 @@
 .agents/agents/   子代理規格：fact-checker、visual-checker、ux-reviewer
 .agents/hooks/    protect_wiki.py（擋寫入 concept-wiki；只在 Antigravity 生效，Claude Code 要自己守）
 concept-wiki/     submodule，唯讀
-config/           style.json、voice.json（聲音與 TTS 模型）、zh-cn-terms.yaml
+config/           style.json、voice.json（TTS 模型、參考錄音與參數）、zh-cn-terms.yaml
 rules/ docs/      見上表
-lib/              kit.py（Manim 工具箱）、state、tts_gemini、timeline、render、mix、package、upload、short_upload、analytics、cleanup…；
+lib/              kit.py（Manim 工具箱）、state、tts（VoxCPM2）、timeline、render、mix、package、upload、short_upload、analytics、cleanup…；
                   checks/（claims、fonts、humanizer、sheet、seams、frames、filmstrip、stt、fingerprint、uxpack、board）；test_*.py
 assets/           fonts/（OFL）、brand/、music-library.yaml、sfx-library.yaml；music/、sfx/*.wav、voice/ 不進 git
 videos/<id>/      文字產物（進 git）；ID 格式 v<三位數>-<主題 slug>

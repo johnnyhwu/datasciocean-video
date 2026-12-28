@@ -1,18 +1,18 @@
-# 錄音稿：建立旁白的複製聲音
+# 錄音稿：旁白的參考錄音
 
-需要錄兩段音：**參考錄音**和**同意聲明**。錄好後放進 `assets/voice/`（不進 git），再執行 `uv run python lib/voice_create.py assets/voice/reference.wav assets/voice/consent.wav`。規格見 `rules/external-rules.md`「Gemini TTS 聲音複製」。
+旁白用本機 VoxCPM2 複製使用者本人的聲音，只需要一段**參考錄音** `assets/voice/reference1.wav`（24 kHz、單聲道、16-bit；使用者的聲音，不進 git，放主 clone，worktree 用連結）。
 
 ## 錄音前
 
 - 安靜的房間，關掉冷氣、風扇。不要放音樂。
-- 兩段都用**同一支麥克風、同一個房間、同一個距離**（嘴巴離麥克風約一個拳頭到 20 公分）。
-- 存成 WAV 最好（手機的錄音 App 存 m4a 也可以，程式會轉檔）。**不要加降噪、等化器、變聲或背景音樂**。
+- 嘴巴離麥克風約一個拳頭到 20 公分，全程同一個距離。
+- 存成 WAV 最好（手機的錄音 App 存 m4a 也可以，見下方轉檔）。**不要加降噪、等化器、變聲或背景音樂**。
 - 錄完頭尾各留 0.5 秒安靜。中間念錯就整段重錄，不要剪接。
 - 語氣就是影片要的語氣：像在跟朋友講一個有趣的發現，清楚、有精神，速度跟平常說話一樣，不用刻意播音腔。
 
-## 1. 參考錄音 `reference.wav`（10～30 秒，選一段念）
+## 要念的稿子（20～25 秒，選一段念）
 
-**A 段（建議，約 25 秒）**
+**A 段（現用的 `reference1.wav` 就是這段，約 25 秒）**
 
 > 你有沒有遇過這種情況？明明答案就在資料庫裡，搜尋系統卻把它排到第四名。
 > 今天我們來看一個很簡單的方法，叫做 RRF。它不看分數，只看名次：第一名拿最多，第二名少一點，再把兩份清單加起來。
@@ -26,16 +26,8 @@
 
 兩段都有問句、數字和英文縮寫，這些都是旁白常出現的念法。
 
-## 2. 同意聲明 `consent.wav`（照念，一字不改）
+## 換一段新錄音
 
-Google 的同意聲明中文只有簡體版，用平常的口音念就可以。念**中文版或英文版其中一個**：
-
-> 我是此声音的拥有者并授权谷歌使用此声音创建语音合成模型。
-
-> I am the owner of this voice and I consent to Google using this voice to create a synthetic voice model.
-
-## 之後的步驟
-
-1. 建立聲音要走 Gemini 直連（`.env` 要有付費層的 `GEMINI_API_KEY`；OpenRouter 不能複製聲音）。
-2. 建好後先用同一句合成三個版本：你的複製聲音、Zubenelgenubi、你的原始錄音，給你盲聽定案。
-3. 定案後才合成全片旁白（約 US$0.09）。
+1. 轉檔：`ffmpeg -i 新錄音.m4a -ac 1 -ar 24000 -sample_fmt s16 assets/voice/reference2.wav`（沒有系統 ffmpeg 就用 `lib/paths.py` 的 `ffmpeg()` 路徑）。
+2. 改 `config/voice.json` 的 `ref_audio` 與 `ref_text`，逐字稿必須和實際念的一字不差。
+3. 用同一句合成新舊兩版給使用者盲聽，定案後才合成全片。換錄音後快取全部失效，會整片重做。

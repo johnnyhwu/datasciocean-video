@@ -2,7 +2,7 @@
 
 比對規則來自 datasciocean-podcast 的 pipeline/verify.py（同一位使用者的專案，實戰驗證過）。
 - 模型（走 mlx_audio，不需要 torch；權重在本機共用的 ~/.cache/huggingface，設 HF_HUB_OFFLINE=1 不連網）：
-  - 預設 qwen：mlx-community/Qwen3-ASR-1.7B-bf16（Apache-2.0，中文與中英混雜比 Whisper 準；使用者 2026-11-10 要求換強一點的）。
+  - 預設 qwen：mlx-community/Qwen3-ASR-1.7B-bf16（Apache-2.0，中文與中英混雜比 Whisper 準；使用者 2026-11-10 要求換強一點的）。合成時挑軌用的是 Whisper，這裡用另一個模型等於獨立複查。
     hotwords 只放專有名詞（Cerebras、reranker…），不放整句稿子，否則等於把答案告訴它，念錯也聽不出來。
   - --model whisper：openai/whisper-large-v3-turbo（podcast 用的）。temperature=0、condition_on_previous_text=False、
     hallucination_silence_threshold=2.0 三個一起設，否則會自己編字（「請訂閱轉發打賞」）。
@@ -47,18 +47,35 @@ def _trad(s):
     return _CC.convert(s)
 
 
+def _zh_int(t):
+    """中文數字串 → 阿拉伯數字；不是正規數詞（千萬別、三四十）就只逐字換數字。"""
+    plain = "".join(_NUM.get(c, c) for c in t)
+    if not re.search("[十百千]", t):
+        return plain
+    if not re.fullmatch(r"(?:[一二兩三四五六七八九]千)?(?:零|[一二兩三四五六七八九]百)?零?(?:[一二兩三四五六七八九]?十)?[一二兩三四五六七八九]?", t):
+        return plain
+    total, unit = 0, 0
+    for d, u in re.findall(r"([零一二兩三四五六七八九]?)([十百千]?)", t):
+        if u:
+            unit = {"十": 10, "百": 100, "千": 1000}[u]
+            total += int(_NUM.get(d, "1")) * unit
+        elif d and d != "零":
+            short = unit > 10 and not t[:-1].endswith("零")     # 兩百五＝250、一千八＝1800
+            total += int(_NUM[d]) * (unit // 10 if short else 1)
+    return str(total)
+
+
+def _wan(m):
+    a, rest = float(m.group(1)), m.group(2) or ""
+    low = int(rest) * 1000 if len(rest) == 1 else int(rest or 0)    # 三萬五＝35000
+    return str(round(a * 10000) + low)
+
+
 def _zh_digits(s):
-    """十五 → 15、零點八三 → 0.83、萬/千/百保留原字（Whisper 寫 15,000 時另外處理千分位）。"""
-    def rep(m):
-        t = m.group(0)
-        if t == "十":
-            return "10"
-        if "十" in t:
-            a, b = t.split("十")
-            return (_NUM.get(a, "1") if a else "1") + (_NUM.get(b, "0") if b else "0")
-        return "".join(_NUM.get(c, c) for c in t)
-    s = re.sub(r"[零一二兩三四五六七八九]?十[零一二兩三四五六七八九]?|[零一二兩三四五六七八九]+", rep, s)
+    """十五 → 15、一千三百六十 → 1360、十五萬 → 150000、零點八三 → 0.83。語音辨識會寫成阿拉伯數字，兩邊要拉齊才看得出唸錯。"""
+    s = re.sub(r"[零一二兩三四五六七八九十百千]+", lambda m: _zh_int(m.group(0)), s)
     s = s.replace("百分之", "%").replace("點", ".")
+    s = re.sub(r"(\d+(?:\.\d+)?)萬(\d{1,4}(?!\d))?", _wan, s)
     return re.sub(r"(\d+)分之(\d+)", r"\2/\1", s)
 
 
@@ -87,15 +104,6 @@ def longest_pause(wav):
         return 0.0
     gaps = np.diff(idx) - 1
     return float(gaps.max() * hop / sr)
-
-
-def leaks_prompt(style, got, expected):
-    """語氣提示被 TTS 念出來了（提示原句出現在轉錄裡，稿子卻沒有）。"""
-    st = norm(style)
-    if not st:
-        return False
-    m = difflib.SequenceMatcher(None, st, got, autojunk=False).find_longest_match(0, len(st), 0, len(got))
-    return m.size >= min(8, len(st)) and st[m.a:m.a + m.size] not in expected
 
 
 def main():
@@ -131,8 +139,6 @@ def main():
             flags.append("STT差異大")
         if len(y) > len(x) * 1.15:
             flags.append("疑似幽靈音")
-        if leaks_prompt(r.get("style", ""), y, x):
-            flags.append("提示洩漏")
         diffs = [f"「{x[i1:i2]}」→「{y[j1:j2]}」" for t, i1, i2, j1, j2 in sm.get_opcodes() if t != "equal"]
         res[sid] = {"text": r["text"], "heard": got.strip(), "sim": round(ratio, 3), "cps": round(cps, 2), "pause": round(pause, 2), "model": a.model,
                     "diffs": diffs[:8], "flags": flags}
