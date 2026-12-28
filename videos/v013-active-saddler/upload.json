@@ -1,0 +1,46 @@
+{
+ "title": "讓 AI 修 Agent：每個補丁貴 45%，修到同分卻從 1,360 砍到 298 美元",
+ "description": "讓 AI 自動去修一個 Agent，兩種做法都修到 58.5% 的準確率：一種燒掉 1,360 美元，另一種只花 298 美元，而且便宜的那一邊，每個補丁其實還貴了 45%。\n差別不在怎麼修，而在先修哪一題。這集用 3D 動畫拆開 ActiveSaddler：為什麼照表操課會漏財、毛病要切多細、怎麼分辨真修好和運氣好，以及什麼時候該修舊傷、什麼時候該探新雷。\n\n延伸閱讀\n完整文章：https://datasciocean.com/paper-intro/active-saddler/\n原始論文：ActiveSaddler: Automated Curriculum Learning for Agent Harness Optimization（arXiv 2610.00906）https://arxiv.org/abs/2610.00906\n\n系列影片\n同一個模型，換個 Harness 帳單差 5.1 倍：https://youtu.be/zPtKHqNA1qQ\n\n實驗條件\n・比較對象是同一個修理引擎 AutoSaddler、同一份 rollout 預算下的固定隨機順序；任務 Agent 與修理引擎都用 gpt-5.5。\n・298 對 1,360 美元是 GAIA2 上「達到驗證集 58.5%」的總成本，不代表整場跑完一定比較省。\n・GAIA2 測試集 300 題，來自全新情境；Terminal-Bench 2.0 測試集只有 40 題，每題佔 2.5 個百分點。\n・實驗都在基準環境，沒有偵測刷分的機制；自動接受一個更新，不等於可以直接上線。\n\n章節\n0:00 同樣修到 58.5%，差了 4.6 倍\n0:42 Harness 與修理引擎\n1:46 照表操課為什麼漏財\n3:19 臂要切多細\n5:47 真修好還是運氣好\n8:33 修舊傷還是探新雷\n10:32 同分的帳怎麼算\n12:09 三件事帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI",
+  "AI Agent",
+  "Agent Harness",
+  "Harness",
+  "ActiveSaddler",
+  "AutoSaddler",
+  "Curriculum Learning",
+  "Multi-Armed Bandit",
+  "GAIA2",
+  "Terminal-Bench",
+  "LLM",
+  "AI 自動優化",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "AI Repairing an Agent: Each Patch Costs 45% More, Yet the Same Score Drops from $1,360 to $298",
+   "description": "Two ways of letting AI automatically repair an Agent both reach 58.5% accuracy: one burns $1,360, the other only $298, and on the cheaper side each patch actually costs 45% more.\nThe difference is not how to repair, but which task to repair first. In this episode, we use 3D animation to take apart ActiveSaddler: why a fixed schedule leaks money, how finely to slice the failures, how to tell a real fix from good luck, and when to patch old wounds or go find new mines.\n\nFurther reading\nFull article (in Chinese): https://datasciocean.com/paper-intro/active-saddler/\nPaper: ActiveSaddler: Automated Curriculum Learning for Agent Harness Optimization (arXiv 2610.00906) https://arxiv.org/abs/2610.00906\n\nSeries\nSame model, different Harness, a 5.1x bill: https://youtu.be/zPtKHqNA1qQ\n\nExperimental conditions\n・The comparison is a fixed random order with the same repair engine, AutoSaddler, under the same rollout budget; both the task Agent and the repair engine use gpt-5.5.\n・$298 vs $1,360 is the total cost to reach 58.5% on the GAIA2 validation set; it does not mean a full run is always cheaper.\n・The GAIA2 test set has 300 tasks from entirely new scenarios; the Terminal-Bench 2.0 test set has only 40 tasks, 2.5 percentage points each.\n・All experiments are in benchmark environments, with no mechanism for detecting score gaming; automatically accepting an update does not mean it is ready for production.\n\nChapters\n0:00 Same 58.5%, a 4.6x cost gap\n0:42 The Harness and the repair engine\n1:46 Why a fixed schedule leaks money\n3:19 How finely to slice the arms\n5:47 Really fixed, or just lucky?\n8:33 Patch old wounds or find new mines?\n10:32 How the same-score bill adds up\n12:09 Three takeaways"
+  },
+  "zh-CN": {
+   "title": "让 AI 修 Agent：每个补丁贵 45%，修到同分却从 1,360 砍到 298 美元",
+   "description": "让 AI 自动去修一个 Agent，两种做法都修到 58.5% 的准确率：一种烧掉 1,360 美元，另一种只花 298 美元，而且便宜的那一边，每个补丁其实还贵了 45%。\n差别不在怎么修，而在先修哪一题。这集用 3D 动画拆开 ActiveSaddler：为什么照表操课会漏财、毛病要切多细、怎么分辨真修好和运气好，以及什么时候该修旧伤、什么时候该探新雷。\n\n延伸阅读\n完整文章：https://datasciocean.com/paper-intro/active-saddler/\n原始论文：ActiveSaddler: Automated Curriculum Learning for Agent Harness Optimization（arXiv 2610.00906）https://arxiv.org/abs/2610.00906\n\n系列视频\n同一个模型，换个 Harness 账单差 5.1 倍：https://youtu.be/zPtKHqNA1qQ\n\n实验条件\n・比较对象是同一个修理引擎 AutoSaddler、同一份 rollout 预算下的固定随机顺序；任务 Agent 与修理引擎都用 gpt-5.5。\n・298 对 1,360 美元是 GAIA2 上「达到验证集 58.5%」的总成本，不代表整场跑完一定比较省。\n・GAIA2 测试集 300 题，来自全新情境；Terminal-Bench 2.0 测试集只有 40 题，每题占 2.5 个百分点。\n・实验都在基准环境，没有侦测刷分的机制；自动接受一个更新，不等于可以直接上线。\n\n章节\n0:00 同样修到 58.5%，差了 4.6 倍\n0:42 Harness 与修理引擎\n1:46 照表操课为什么漏财\n3:19 臂要切多细\n5:47 真修好还是运气好\n8:33 修旧伤还是探新雷\n10:32 同分的账怎么算\n12:09 三件事带走"
+  }
+ },
+ "video": "out/v013-active-saddler/deliver/v013-active-saddler-nomusic.mp4",
+ "thumbnail": "videos/v013-active-saddler/thumbs/A.png",
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v013-active-saddler/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v013-active-saddler/deliver/subs.zh-CN.srt"
+  }
+ ]
+}

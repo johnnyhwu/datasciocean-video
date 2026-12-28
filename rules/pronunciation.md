@@ -9,3 +9,6 @@
 
 | VideoJev | Video Jev | 連在一起 TTS 唸得怪，拆開兩字（畫面、字幕維持 VideoJev） | v007（使用者 2026-12-04） |
 | Pi（極簡 coding agent 名稱，唸 /paɪ/） | 派 | 寫 `Pi` 會被唸成「必／B」（STT 實測聽成「B」）；寫「拍」STT 聽成「哇」也不行；「派」實測正確。畫面、字幕維持 `Pi` | v011（使用者 2026-12-23） |
+| GAIA2 | 蓋亞二 | 直接寫會被逐字母唸；畫面、字幕維持 GAIA2 | v013 |
+| ActiveSaddler／AutoSaddler | Active Saddler／Auto Saddler | 複合專名拆開唸（同 VideoJev 規則） | v013 |
+| Terminal-Bench | Terminal Bench | 連字號拿掉，避免唸出「減號」 | v013 |
