@@ -38,7 +38,7 @@
 ## 影片怎麼用卡（硬性規則）
 
 1. **只用 `status: normal` 與 `author_confirmed` 的主張。** `pending_author_confirmation` 一律不用，它附的圖也不能用。`author_confirmed` 的寫法取保守，不能比卡上的句子更強。
-2. **用了主張，就要帶出它的 `qualifiers`。** 旁白至少完整說一次。
+2. **用了主張，就要帶出它的 `qualifiers`。** 結論性限定旁白口語說一次，細節規格放畫面小字或說明欄（分級見 `write-script`）。
 3. **寫法依 `anchor_type` 決定。** 對照表見 `rules/from-social-media/anchor-writing-rules.md`。重點：
    - 設計參數：主詞是方法名。
    - 官方宣稱：主詞是宣稱方。

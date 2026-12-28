@@ -1,4 +1,4 @@
-"""render.py 的 Blender 高光鏡頭剪入與降級：uv run pytest lib/test_render.py（不跑 ffmpeg／manim）"""
+"""render.py 的 Blender 片段剪入與降級：uv run pytest lib/test_render.py（不跑 ffmpeg／manim）"""
 import sys
 import tempfile
 import unittest

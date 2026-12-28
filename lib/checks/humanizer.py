@@ -4,13 +4,13 @@
       uv run python lib/checks/humanizer.py <影片 ID> --short 1    # 衍生 Short（short/；2＝short-2/）→ out/<id>/<dir>/humanizer.txt
 
 程式只抓「讀起來像 AI 在唸報表」的可量測訊號；過了之後 Agent 還要照 write-script「Humanizer 閘門」
-自己逐段出聲唸一遍。檢查項（規則出處：write-script「v3 兩階段寫稿」「四拍解釋法」）：
+自己逐段出聲唸一遍。檢查項（規則出處：write-script「兩階段寫稿」「四拍解釋法」）：
 
 must（擋下，回去改稿）
 - 報表連唸：連續兩句都在唸數字，而且第二句沒有任何口語過渡或語境詞。
 - 電報體：連續 3 句以上旁白都短於 10 個單位。
 - AI 腔：AI 摘要腔用語全片 ≥ 3 處（每一處另列 should）。
-- style 黑名單：放慢、落寞等會讓 TTS 變調的語氣詞（同 narrate）。
+- style 黑名單：放慢、落寞等會讓 TTS 變調的語氣詞（規則在 write-script「旁白語氣」）。
 - v3 才檢查（script.json 頂層 "narrative": "v3"）：
   - 第一階段散文稿 videos/<id>/prose.md 不存在；
   - 沒有任何場景標 "core": true；

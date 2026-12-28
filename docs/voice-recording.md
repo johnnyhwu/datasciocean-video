@@ -1,6 +1,6 @@
 # 錄音稿：建立旁白的複製聲音
 
-需要錄兩段音：**參考錄音**和**同意聲明**。錄好後放進 `assets/voice/`（不進 git），再執行 `uv run python lib/voice_create.py assets/voice/reference.wav assets/voice/consent.wav`。規格見 `rules/external-rules.md`「Gemini 3.8 Flash TTS 聲音複製」。
+需要錄兩段音：**參考錄音**和**同意聲明**。錄好後放進 `assets/voice/`（不進 git），再執行 `uv run python lib/voice_create.py assets/voice/reference.wav assets/voice/consent.wav`。規格見 `rules/external-rules.md`「Gemini TTS 聲音複製」。
 
 ## 錄音前
 

@@ -247,11 +247,13 @@ SFX = {"Main": [("k1", .52, "thud", .4), ("k1", .84, "ding", .38), ("k2", .72, "
 
 
 def cmd_render(a):
-    """3D 逐格渲染（YT 版整支；社群版只渲片尾）→ 疊字幕 → media/<場>/1920p30/<場>.mp4（package 讀這裡）。--scenes compose＝只重疊字幕。"""
+    """3D 逐格渲染（YT 版整支；社群版只渲片尾）→ 疊字幕 → media/<場>/1920p30/<場>.mp4（package 讀這裡）。--scenes compose＝只重疊字幕（要逐幀 PNG 還在；三段都壓完、格數驗證無誤後就會刪掉，之後要改字幕得重渲）。"""
     from PIL import Image
     T = json.loads((HERE / "timeline.json").read_text())["segments"]
     n0 = T["main"]["frames"]
     tot = {k: n0 + T[k]["frames"] for k in FINAL}
+    if a.scenes == "compose" and not all((OUT / f"_f_{k}").is_dir() for k in FINAL):
+        sys.exit("逐幀 PNG 已刪除，請不加 --scenes compose 重渲")
     if a.scenes != "compose":
         for seg, rng in (("outro_yt", f"1-{tot['outro_yt']}"), ("outro_social", f"{n0 + 1}-{tot['outro_social']}")):
             if blender(seg, OUT / f"_f_{seg}", rng=rng):
@@ -272,6 +274,10 @@ def cmd_render(a):
         if p.wait():
             sys.exit(cls + " 編碼失敗")
         print(cls, f1 - f0 + 1, "格")
+    from cleanup import drop_frames
+    done = {OUT / "media" / T[k]["scene"] / "1920p30" / f"{T[k]['scene']}.mp4": T[k]["frames"] for k in ("main", *FINAL)}
+    for seg in FINAL:                            # 兩段共用 main，三個 .mp4 都對了才刪
+        drop_frames(OUT / f"_f_{seg}", done)
 
 
 def clip_of(cls, q="h"):

@@ -5,7 +5,7 @@ description: 影片第 9 步「發布準備」：標題候選、專用構圖的�
 
 # 第 9 步：發布準備
 
-**Agent 不直接公開。** Agent 準備素材、過關卡 4、上傳成私人；使用者說定版之後，排程在上一支影片的 5 天後 09:00（台北）自動公開（使用者 2026-12-04 自 v008 起改為每 5 天一部；原為 3 天）。不得上傳成公開、不得把私人直接改成公開。
+**Agent 不直接公開。** Agent 準備素材、過關卡 4、上傳成私人；使用者說定版之後，排程在上一支影片的 5 天後 09:00（台北）自動公開。不得上傳成公開、不得把私人直接改成公開。
 
 範例：`videos/v001-rrf-rank-fusion/` 的 `upload.md`、`upload.json`、`thumb.py`、`review/gate4.md`。
 
@@ -13,7 +13,7 @@ description: 影片第 9 步「發布準備」：標題候選、專用構圖的�
 
 ## 1. 標題
 
-標題和頻道說明由 Agent 自己寫，不用 Gemini（使用者 2026-11-21 試過 Gemini 3.8 Flash 後決定：「標題和頻道說明都用你的好了，gemini 做 tts 就好」）。
+標題和頻道說明由 Agent 自己寫，不用 Gemini（使用者 2026-11-21 試過後決定：「標題和頻道說明都用你的好了，gemini 做 tts 就好」）。
 
 給使用者 **4～5 個候選**，列成表：標題、有趣在哪、要注意的地方，並說出你建議哪一個、為什麼。
 
@@ -44,11 +44,11 @@ YTV_VIDEO=<id> PYTHONPATH=lib:videos/<id> uv run python -m manim -qh -s --media_
 | 表情：一個有表情的角色放大到佔半個畫面 | 「AI 很猶豫 也算一票？」：一顆冒汗發抖、拿著 375 的巨大選票 |
 | 數字：前後兩個具體數字對撞（**三張裡至少一張用這個**，並放上具體工具名；v006 `ThumbA`） | 「AI 投票 看信心」：天平倒向 400：1.88，375：1.70 被翹起 |
 
-**極簡高對比縮圖標準（v006 `thumb.py` 標竿，預設採用）**：
+**極簡高對比縮圖標準（標竿：v006 `thumb.py`）**：
 
-- **v3 3D 縮圖（v013 起，選用）**：本機有 Blender＋Blender MCP 時，三張候選至少一張用正片 3D 高光鏡頭裡的物理隱喻道具做 3D 構圖（`animate`「Blender MCP 混合管線」，輸出 `out/<id>/blender/thumb-*.png`，挑中的放 `videos/<id>/thumbs/`）；沒有就降級用 `thumb.py`（可用 Manim `ThreeDScene` 做立體感）。大字、數字、手機 2 秒可讀的規則不變，畫面字詞 ≤ 6；3D 道具必須是正片真的出現的。
-- **視覺風格**：與正片一致的高對比語言（v012 以前是 Dark Terminal Editorial × Bento）（`#090D16` 深炭黑細網格底＋強烈主題光暈＋紅／綠／琥珀金極致反差），三張候選各押一種不同槓桿（例如 v006：`ThumbA` 紅綠雙卡對撞 `60 工具 VS 1 個黑框`＋超大 `44.9% / 69.4%`、`ThumbB` 實錄警示插曲、`ThumbC` 實測省 72% Token 柱狀對比）。
-- **一眼看懂主題（手機 2 秒可讀）**：使用者 2026-11-21：「thumbnail 應該是要讓人一看就知道這個影片在講什麼主題，然後吸引觀眾點擊」。頂部一句極簡大字（2～8 字，不重複標題字，與標題合起來才完整），搭配 1～2 個超大核心數字或人人都懂的符號（`VS`、`−72%`、`✗ ✓`），畫面上能讀的元素越少越好。
+- **3D 縮圖（選用）**：正片裡有適合的實體道具時，可以把其中一張做成 3D 構圖（`animate` 的 `references/3d.md` 第 3 節）。其他規則不變：手機 2 秒可讀、道具必須是正片真的出現的。
+- **視覺風格**：和正片同一套道具與配色，深色底、強烈反差。三張候選各押一種不同槓桿（例如 v006：`ThumbA` 雙卡對撞加超大 `44.9% / 69.4%`、`ThumbB` 實錄警示插曲、`ThumbC` 省 72% Token 的長條對比）。
+- **一眼看懂主題（手機 2 秒可讀）**：使用者 2026-11-21：「thumbnail 應該是要讓人一看就知道這個影片在講什麼主題，然後吸引觀眾點擊」。頂部一句極簡大字（2～6 字，不重複標題字，與標題合起來才完整），搭配 1～2 個超大核心數字或人人都懂的符號（`VS`、`−72%`、`✗ ✓`），畫面上能讀的元素越少越好。
 - **畫面乾淨、線條加粗**：卡片邊框 3.6～4.2px、主數字 font_size 100+、不放次要小字或密密麻麻的讀數。若主題有強表情機制角色或錘錘，也可放大佔半個畫面當主角。
 - **100% 忠實影片**：只用影片裡出現的元素與數字；每一張的承諾影片都要講到，並在審查包註明「這句話在片中哪一句」。
 - **不要拿成片截圖加字**（v001 第一版：元素太小、字壓到內容）。不用寫實的 AI 人像、真人照片、影片中沒出現的 logo。
@@ -127,23 +127,10 @@ uv run python lib/state.py approve <id> 4 --note "定案的標題；使用者的
 
 API 做不到、要使用者在 Studio 手動做的：**Short 的「相關影片」（第 6.6 節）**、片尾畫面、自動配音、標題縮圖的 A/B 測試、刪除影片。
 
-## 6.5. 長片上傳排程定案後（立即執行，不必等到公開日）
+## 6.5. 長片排程之後（立即執行，不必等到公開日）
 
-1. **寫出標準發布回執** `videos/<id>/publish-receipt.json`（完整 schema 見根目錄 `docs/contracts.md` 契約 1A，供根目錄 `distribute` skill 回補部落格 `youtubeVideos`，本 repo 絕不跨去改 `johnnyhwu.github.io`）：
-   ```json
-   {
-     "schema_version": 1,
-     "type": "youtube_video",
-     "video_id": "<id>",
-     "title": "<定案標題>",
-     "url": "https://youtu.be/<youtube_id>",
-     "duration": "<MM:SS>",
-     "blog_url": "<cards.py 查到的來源部落格網址>",
-     "lang": "zh-tw",
-     "published_at": "<ISO8601>"
-   }
-   ```
-2. **接續製作衍生 Short**：照 `.agents/skills/make-short/SKILL.md` 為本長片製作 45–55 秒（上限 58 秒）9:16 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）並產出 `short/handoff.json`。長片有 2 個獨立的高反差爆點時，可以拆 2 支（條件見該 skill 第 1 節）。
+1. **寫出標準發布回執** `videos/<id>/publish-receipt.json`（給根目錄 `distribute` 回補部落格用）。欄位以根目錄 `docs/contracts.md` 契約 1A 為準；`blog_url` 填 `cards.py` 查到的乾淨網址，`published_at` 填排程時間。範例見 `videos/v013-active-saddler/publish-receipt.json`。
+2. **衍生 Short**：照 `make-short`；先後順序見 `make-video` 第 7 節。
 
 ## 6.6. ⚠️ Short 上架 checklist：人工綁定「相關影片」（每支 Short 必做）
 
@@ -170,4 +157,4 @@ uv run python lib/analytics.py --due            # 確認 d7、d28 的到期日�
 
 報這支影片的 **Gemini 總花費**（目前只有 TTS）：`uv run python lib/gemini.py cost <id>`。使用者 2026-11-21：「每次完整產出一段影片的時候都可以告訴我 gemini 總花費 包含 tts and llm」。
 
-接著跑一次頻道總覽（`retrospective` 第 1 節的「每支影片做完之後」），把結果和下一支打算怎麼改講給使用者聽。然後問他要不要 commit。
+接著跑一次頻道總覽（`retrospective` 第 1 節的「每支影片做完之後」），把結果和下一支打算怎麼改講給使用者聽。這些更新推上影片的 PR（已合併就另開小 PR），commit 前先得到同意。
