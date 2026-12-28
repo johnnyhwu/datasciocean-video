@@ -1,15 +1,14 @@
 {
- "_note": "speaker → 聲音。provider 一律 gemini（直連，金鑰 GEMINI_API_KEY；使用者 2026-11-10：不用 OpenRouter）。narrator 是使用者本人的複製聲音（voice_create.py 建立，2026-11-10 盲聽定案：勝過 Zubenelgenubi）。mascot 是吉祥物台詞的聲音（暫定）。openrouter 路徑仍保留在 tts_gemini.py，但只能用預設聲音。",
+ "_note": "speaker → 聲音，由 lib/tts.py 讀。ref_audio 是使用者本人的乾淨原音，不進 git；ref_text 必須和錄音逐字相同。mascot 沿用旁白的聲音。cfg 不可到 2.5。",
  "narrator": {
-  "voice": "voice_671rii51x0an",
-  "provider": "gemini",
-  "model": "gemini-3.8-flash-tts",
-  "style": "用台灣人的口音，像在跟朋友講一個有趣的發現，清楚、有精神"
+  "model": "mlx-community/VoxCPM2-bf16",
+  "ref_audio": "assets/voice/reference1.wav",
+  "ref_text": "你有沒有遇過這種情況？明明答案就在資料庫裡，搜尋系統卻把它排到第四名。今天我們來看一個很簡單的方法，叫做 RRF。它不看分數，只看名次：第一名拿最多，第二名少一點，再把兩份清單加起來。聽起來很普通，對吧？但效果好得出乎意料。",
+  "steps": 15,
+  "cfg": 2.0,
+  "candidates": 3
  },
  "mascot": {
-  "voice": "puck",
-  "model": "gemini-3.8-flash-tts",
-  "style": "用台灣人的口音，語氣活潑、好奇，短句",
-  "provider": "gemini"
+  "same_as": "narrator"
  }
 }

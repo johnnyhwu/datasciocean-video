@@ -1,11 +1,10 @@
 """v006 衍生 Short 的輕量產線（9:16，雙片尾）。共用 lib/ 的 TTS、響度、ffmpeg 工具，只把路徑換到 short/。
 
 用法（在 repo 根目錄）：
-    uv run python videos/v006-bash-vs-typed-tools/short/build.py tts        # Gemini TTS → out/<id>/short/audio/
+    uv run python videos/v006-bash-vs-typed-tools/short/build.py tts        # 本機 VoxCPM2 → out/<id>/short/audio/
     uv run python videos/v006-bash-vs-typed-tools/short/build.py timeline   # 實測時長 → short/timeline.json
     uv run python videos/v006-bash-vs-typed-tools/short/build.py render [-q l|h] [--scenes Main,OutroYT]
     uv run python videos/v006-bash-vs-typed-tools/short/build.py package    # 混音＋loudnorm → short-yt.mp4 / short-social.mp4
-    uv run python videos/v006-bash-vs-typed-tools/short/build.py cost       # 這支 Short 的實際 TTS 花費
 """
 import argparse
 import json
@@ -34,53 +33,11 @@ def spec():
 
 # ---------------- TTS ----------------
 def cmd_tts(a):
-    import tts_gemini as G
-    from gemini import log_usage, tts_usage
-    sp = spec()
-    bad = "放慢 拉長 模仿逐字 無奈 傷心 落寞 沉重 遺憾 可惜 冷靜 誇張 得意 溫和收尾".split()
-    hits = [(s["id"], w) for g in sp["segments"] for s in g["sentences"] for w in bad if w in (s.get("style") or "") + sp.get("style", "")]
-    if hits:
-        sys.exit(f"style 含禁用語氣詞（narrate 白名單）：{hits}")
-    v = json.loads((ROOT / "config/voice.json").read_text())["narrator"]
-    G.load_env(("GEMINI_API_KEY",))
-    od = OUT / "audio"
-    (od / "cache").mkdir(parents=True, exist_ok=True)
-    rp = od / "report.json"
-    rep = json.loads(rp.read_text()) if rp.exists() else {}
-    only = set(filter(None, a.only.split(",")))
-    for g in sp["segments"]:
-        for s in g["sentences"]:
-            text = s["say"]
-            style = s.get("style") or sp.get("style") or v.get("style", "")
-            k = G.key_of(text, v["voice"], v["model"], style + "|gemini")
-            cache = od / "cache" / f"{k}.wav"
-            if a.force and (not only or s["id"] in only):
-                cache.unlink(missing_ok=True)
-            if not cache.exists():
-                print(f"  {s['id']}：{text[:28]}…", flush=True)
-                try:
-                    raw = G.synth_retry(None, text, v["voice"], v["model"], style, provider="gemini")
-                except G.DailyLimit as e:
-                    rp.write_text(json.dumps(rep, ensure_ascii=False, indent=1))
-                    sys.exit(f"碰到每日上限，已存檔；重置後重跑會從 {s['id']} 接續。（{e}）")
-                i_tok, o_tok, est = tts_usage(G.LAST_RES, text, len(raw) / G.SR)
-                log_usage(VID, v["model"], "tts", i_tok, o_tok, f"short/{s['id']}", estimated=est)
-                G.write_wav(cache, G.trim(raw))
-            with wave.open(str(cache)) as w:
-                dur = w.getnframes() / w.getframerate()
-            (od / f"{s['id']}.wav").write_bytes(cache.read_bytes())
-            rep[s["id"]] = {"key": k, "dur": round(dur, 3), "text": text, "style": style}
-    rp.write_text(json.dumps(rep, ensure_ascii=False, indent=1))
-    for g in sp["segments"]:
-        print(g["id"], " ".join(f"{s['id']}={rep[s['id']]['dur']:.2f}" for s in g["sentences"]))
-
-
-def cmd_cost(a):
-    rows = [json.loads(x) for x in (ROOT / "videos" / VID / "gemini-usage.jsonl").read_text().splitlines() if x.strip()]
-    rows = [r for r in rows if str(r.get("note", "")).startswith("short/")]
-    usd = sum(r["usd"] or 0 for r in rows)
-    print(f"Short TTS：{len(rows)} 次合成，輸入 {sum(r['in_tok'] for r in rows)} tok、輸出 {sum(r['out_tok'] for r in rows)} tok，"
-          f"US${usd:.4f}{'（含估算）' if any(r.get('estimated') for r in rows) else ''}")
+    import tts as V
+    sents = [s for g in spec()["segments"] for s in g["sentences"]]
+    rep = V.synth_sentences(sents, OUT / "audio", filter(None, a.only.split(",")), a.force)
+    for g in spec()["segments"]:
+        print(g["id"], " ".join(f"{s['id']}={rep[s['id']]['dur']:.2f}" for s in g["sentences"] if s["id"] in rep))
 
 
 # ---------------- 時間軸 ----------------
@@ -88,14 +45,13 @@ def cmd_timeline(a):
     sp = spec()
     rp = OUT / "audio/report.json"
     rep = json.loads(rp.read_text()) if rp.exists() else {}
-    import tts_gemini as G
+    import tts as V
     from textutil import units
-    v = json.loads((ROOT / "config/voice.json").read_text())["narrator"]
+    v = V.load_voice()
     est = []
-    for g in sp["segments"]:            # 只認內容與語氣都對得上的實測；其餘用語速估算（--estimate）
+    for g in sp["segments"]:            # 只認內容與聲音設定都對得上的實測；其餘用語速估算（--estimate）
         for s in g["sentences"]:
-            style = s.get("style") or sp.get("style") or v.get("style", "")
-            k = G.key_of(s["say"], v["voice"], v["model"], style + "|gemini")
+            k = V.key_of(V.spoken(s), v)
             cache = OUT / "audio/cache" / f"{k}.wav"
             if rep.get(s["id"], {}).get("key") != k and cache.exists():
                 with wave.open(str(cache)) as w:
@@ -283,7 +239,7 @@ def cmd_keyframes(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["tts", "timeline", "render", "package", "cost", "keyframes"])
+    ap.add_argument("cmd", choices=["tts", "timeline", "render", "package", "keyframes"])
     ap.add_argument("--only", default="")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--estimate", action="store_true")

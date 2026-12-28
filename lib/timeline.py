@@ -30,12 +30,12 @@ def build(vid: str, estimate: bool):
     spec = load_script(vid)
     rep = {}
     rp0 = out_dir(vid) / "audio/report.json"
-    if estimate and rp0.exists():   # 旁白只合成了一部分（每日上限）：有音檔的用實測，其餘用估算×實測比例
+    if estimate and rp0.exists():   # 旁白只合成了一部分：有音檔的用實測，其餘用估算×實測比例
         rep = json.loads(rp0.read_text())
     if not estimate:
         rp = out_dir(vid) / "audio/report.json"
         if not rp.exists():
-            sys.exit("沒有 out/<id>/audio/report.json；先跑 tts_gemini.py，或加 --estimate。")
+            sys.exit("沒有 out/<id>/audio/report.json；先跑 tts.py，或加 --estimate。")
         rep = json.loads(rp.read_text())
     gap = spec.get("gap", 0.25)
     default_pad = spec.get("scene_pad", [0.15, 0.4])
@@ -60,7 +60,7 @@ def build(vid: str, estimate: bool):
                 d = round(units(s.get("say") or s["display"]) / EST_UPM * 60 * ratio, 3)
             else:
                 if s["id"] not in rep:
-                    sys.exit(f"{s['id']} 沒有音檔；先跑 tts_gemini.py。")
+                    sys.exit(f"{s['id']} 沒有音檔；先跑 tts.py。")
                 d = rep[s["id"]]["dur"]
             sents.append({**s, "start": round(t - s0, 3), "end": round(t - s0 + d, 3), "abs": round(t, 3)})
             cues.append((t, t + d, s["display"], s.get("speaker", "narrator")))

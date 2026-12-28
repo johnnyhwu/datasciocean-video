@@ -23,23 +23,7 @@
 | 不能設定 | 片尾畫面、標題縮圖的 A/B 測試、自動配音。這些只能在 Studio 手動做 | 官方文件沒有對應的方法 |
 | 授權 | OAuth，範圍 `youtube.upload`（上傳）加 `youtube.force-ssl`（字幕）。同意畫面留在「測試」狀態時，refresh token 7 天過期，每次發片可能要重新登入 | 官方；7 天是 Google OAuth 的一般規定 |
 
-## Gemini TTS 聲音複製（官方：aistudio.google.com/docs/voice-replication）
+## 旁白 TTS：VoxCPM2（查證 2026-12-28）
 
-- **建立聲音**：呼叫 `POST /v1beta/voices`，參數是 `voice.type="replicated"`、`voice.model`（用 `config/voice.json` 的 TTS 模型）、`voice.replicated.source_audio` 與 `consent_audio`（`audio/wav`，base64）。
-  - `store=true`：取得永久的 `voice_…` ID。每個專案上限 200 個，最後一次使用後保留 1 年。
-  - `store=false`：取得 `voicekey_…`，7 天後失效。
-- **錄音規格**：參考錄音 10～30 秒，單一成人、乾淨自然。同意錄音由同一人、同一支麥克風、同一個環境錄製。建議格式 24 kHz、單聲道、16-bit WAV。
-- **同意聲明的語言**：中文只有 zh-CN（簡體）。聲明原文是「我是此声音的拥有者并授权谷歌使用此声音创建语音合成模型」。英文版是 "I am the owner of this voice and I consent to Google using this voice to create a synthetic voice model."
-- **地區與資格**：API 在所有 Gemini API 支援地區都能用（含 EEA、英國、瑞士）。需要付費層（Tier 1 以上），不需要另外申請白名單。AI Studio 的介面另有地區限制（第三方報導）。台灣不在任何限制名單上。
-- **輸出**：24 kHz、單聲道、16-bit WAV，附 SynthID 浮水印。文件沒有提到時間戳。
-- **輸入限制**：合成語音，或帶 SynthID、C2PA 的錄音會被拒收，所以參考錄音一定要是真人原始錄音。
-- **多人對話**：複製聲音不能放進多說話者請求，要每句各自合成再串接。
-- **實測（2026-11-10）**：
-  - 同意錄音只能念**一種語言**；中英各念一次會回 400 invalid argument，切出英文那段就成功了。
-  - `google-genai` SDK 的 `client.voices.create` 和 `client.interactions.create` 都回 404，直接打 REST 才正常（`lib/voice_create.py`、`lib/tts_gemini.py` 已改）。
-  - 建立聲音沒有另外顯示費用。
-- 價格：2027-01-01 起約加倍；單價表在 `lib/gemini.py`，每季和本檔一起重查。
-
-## OpenRouter（查證 2026-11-07）
-
-走 OpenRouter 只能用 Gemini 的預設聲音，**不能用使用者的複製聲音**：端點不支援聲音複製，在 Google 專案建立的 `voice_…` ID 也不能拿過去用。所以旁白一律直連 Gemini。
+- `mlx-community/VoxCPM2-bf16`（原版 `openbmb/VoxCPM2`）是 **Apache-2.0**，可商用，本機離線執行，沒有費用與次數上限。每季重查授權有沒有變。
+- 只複製使用者本人的聲音。做法、參數與避雷清單在 `narrate`。

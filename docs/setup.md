@@ -8,6 +8,7 @@
 uv sync                 # Python 3.12，套件在 .venv/，快取在 .uv-cache/
 ```
 
+- 模型權重（TTS、語音辨識、聲紋）放共用的 `~/.cache/huggingface`，程式預設離線讀取。新機器第一次用前加 `HF_HUB_OFFLINE=0` 跑一次下載。需要 Apple Silicon 與 Metal GPU。
 - ffmpeg：用 `imageio-ffmpeg` 附帶的靜態檔（`.venv` 內），程式透過 `lib/paths.py: ffmpeg()` 取得。系統沒有 ffmpeg，也不需要裝。
 - 字型：`assets/fonts/` 的 Noto Sans CJK TC（OFL）。Manim 在行程內用 `manimpango.register_font` 註冊，不放到 `~/.fonts`。
 
@@ -39,6 +40,7 @@ M=<主 clone 的絕對路徑>
 git submodule update --init --remote concept-wiki   # 接續做到一半的影片時，改 checkout 它 state.json 的 wiki_commit
 ln -s "$M/.venv" .venv                              # 共用 venv；之後的 uv 指令都帶 UV_NO_SYNC=1，避免改到主 clone
 ln -s "$M/.env" .env; ln -s "$M/secrets" secrets; ln -s "$M/.sysdeps" .sysdeps; ln -s "$M/assets/music" assets/music
+ln -s "$M/assets/voice" assets/voice              # 旁白的參考錄音，合成 TTS 才需要
 ln -s "$M"/assets/sfx/*.wav assets/sfx/          # 逐檔連結；assets/sfx/ 已存在，連整個資料夾會變成 assets/sfx/sfx
 ```
 
@@ -58,4 +60,4 @@ uv run python lib/cleanup.py <id> --go   # 真的刪
 ```
 
 - **時機**：影片定版、已排程、PR 合併之後，由 Root Main Agent 在移動 `out/<id>` 之前執行。Repo Agent 只跑預演，把結果寫進 PR。
-- **刪了就沒有快取**：旁白音檔也會刪，之後要改成片就得重新合成（TTS 每次結果不同，也要再付費）。還可能再改就先不要跑 `--go`。
+- **刪了就沒有快取**：旁白音檔也會刪，之後要改成片就得重新合成（TTS 每次結果不同）。還可能再改就先不要跑 `--go`。

@@ -2,6 +2,8 @@
 
 # 逐字稿正規化規則(Gemini TTS 版)
 
+> 存檔參考:實測數字來自舊引擎 Gemini。本 repo 已改用 VoxCPM2,寫法以 `rules/pronunciation.md` 與 `narrate` 為準。
+
 逐字稿是 single source of truth。這裡列的是**寫稿時就要用的寫法**,
 不是事後再套一層轉換 —— Gemini 幾乎什麼都唸得對,需要改寫的情況
 少到直接寫進稿子最簡單。

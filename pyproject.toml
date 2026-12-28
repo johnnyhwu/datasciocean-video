@@ -13,11 +13,12 @@ dependencies = [
     "opencc-python-reimplemented>=0.1.7",
     "imageio-ffmpeg>=0.5",
     "pyyaml>=6",
-    "google-genai>=1.0",
     "mlx-audio==0.5.1",
     "google-api-python-client>=2.202.0",
     "google-auth-oauthlib>=1.5.0",
     "pypdfium2>=5.15.2",
+    "torch>=2.6",
+    "transformers>=5",
 ]
 
 [dependency-groups]
