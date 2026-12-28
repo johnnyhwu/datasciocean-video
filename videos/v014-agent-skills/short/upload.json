@@ -1,7 +1,7 @@
 {
  "video": "out/v014-agent-skills/short/short-yt.mp4",
- "title": "幫 AI 寫規則檔，其實不是教知識，是釘住順序 #Shorts",
- "description": "幫 AI 寫工作規則檔（SKILL.md），很多人以為在教它新知識，其實它多半不是不懂，是步驟順序搞錯。\n真實結帳案例：要查使用者、設定、個人檔案三樣資料，得先拿到使用者才能查個人檔案。直接塞舊紀錄給 AI，它等前兩個都回來才往下查，花 915 毫秒超時（上限 800 毫秒）；整理成 Skill 給它，拿到使用者立刻往下查，約 712 毫秒過關。兩版都會同時查，在我們看來，它缺的不是語法知識，是把順序釘住。\n論文拆了 528 組紀錄（同一套 Codex、LLM 標註）也發現：靠補知識的只佔 4.5%，超過六成五（65.7%）都是靠釘住步驟。\n\n▶ 完整 15 分鐘動畫（你的 SKILL.md 可能寫錯重點：拆開 528 組 AI 執行紀錄才發現）：\n（長片上傳後補連結）\n\n#Shorts #AIAgent #AgentSkill #SKILLmd #LLM #DataSciOcean",
+ "title": "寫 SKILL.md 真的有用嗎？治得好粗心，治不好判斷力 #Shorts",
+ "description": "現在很多人用 AI 寫程式，流行寫一份叫 Skill（SKILL.md）的工作說明書，以為規則寫清楚，AI 就不會犯錯。\n論文《Demystifying Agent Skills》在終端機與工具操作任務上實測對照「什麼都不給」vs「給 Skill」，從失敗紀錄裡可以看到兩種完全不同的錯：\n・粗心失誤大幅下降：環境沒弄好 5.3% → 0.2%（幾乎消失）、輸出格式不符 7.4% → 3.2%（減半以上）。\n・當下判斷幾乎沒動：演算法邏輯寫錯 8.3% → 7.4%；就算 Skill 模板裡本來就有 Verify 段落，只做靜態檢查、沒實際跑過也只從 12.5% → 11.7%。\n背後原因：528 組對照紀錄（同一套 Codex 加 GPT-5.3-Codex、LLM 裁判標註）拆解顯示，靠「補新知識」幫忙的只有 4.5%，超過六成五（65.7%）靠的是「把固定步驟釘死」。所以 Skill 治得好粗心，治不好判斷力。\n\n▶ 完整 15 分鐘動畫（你的 SKILL.md 可能寫錯重點：拆開 528 組 AI 執行紀錄才發現）：\n（長片上傳後補連結）\n\n原始論文：Demystifying Agent Skills: Why They Work-Until They Don't（arXiv 2608.14036）\n\n#Shorts #AIAgent #AgentSkill #SKILLmd #LLM #DataSciOcean",
  "language": "zh-TW",
  "category_id": 28,
  "tags": [
@@ -9,7 +9,7 @@
   "AI Agent",
   "Agent Skill",
   "SKILL.md",
-  "Codex",
+  "Demystifying Agent Skills",
   "LLM",
   "DataSci Ocean"
  ],

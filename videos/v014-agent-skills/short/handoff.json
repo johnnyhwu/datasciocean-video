@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "video_id": "v014-agent-skills",
- "title": "幫 AI 寫規則檔，其實不是教知識，是釘住順序",
+ "title": "寫 SKILL.md 真的有用嗎？治得好粗心，治不好判斷力",
  "mp4_path": "out/v014-agent-skills/short/short-social.mp4",
- "duration_sec": 55.7,
+ "duration_sec": 94.87,
  "long_video_url": "",
  "yt_short_url": "",
- "ig_caption": "幫 AI 寫工作規則檔（SKILL.md），以為在教它新知識？其實它多半不是不懂，是順序搞錯。\n\n真實結帳案例：要查使用者、設定、個人檔案，得先拿到使用者才能查個人檔案。\n直接塞舊紀錄給 AI，它傻等前兩個都回來才往下查，915 毫秒超時；\n整理成 Skill 給它，拿到使用者立刻往下查，約 712 毫秒過關。\n兩版其實都會同時查，在我們看來，它缺的不是語法知識，是把順序釘住。\n\n528 組紀錄（LLM 裁判標註）裡，靠補知識只佔 4.5%，超過六成五（65.7%）都是靠釘住步驟。\n\n你也在幫 AI 寫規則檔嗎？完整 15 分鐘動畫拆解它何時有用、何時幫倒忙，在 YouTube 搜尋「DataSci Ocean Agent Skill」。\n\n#AIAgent #AgentSkill #CodingAgent #LLM #AI #DataSciOcean",
- "threads_text": "幫 AI 寫工作規則檔（SKILL.md），以為在教它新知識？其實它多半不是不懂，是順序搞錯。\n\n真實結帳案例：兩版都會同時查，直接塞舊紀錄卻傻等，915 毫秒超時；整理成 Skill 拿到使用者立刻往下查，約 712 毫秒過關。\n\n528 組紀錄（LLM 標註）裡，靠補知識只有 4.5%，超過六成五（65.7%）都是靠釘住步驟。",
+ "ig_caption": "寫一份 SKILL.md 工作說明書給 AI，它就不會再犯錯嗎？\n\n論文《Demystifying Agent Skills》拿終端機與工具操作任務做實測，對照「什麼都不給」vs「給 Skill」，從失敗紀錄裡可以看到兩種完全不同的錯：\n\n✅ 治得好「粗心」：\n・環境沒弄好：5.3% → 0.2%（幾乎消失）\n・輸出格式不符：7.4% → 3.2%（少了一半以上）\n\n❌ 治不好「當下判斷」：\n・演算法邏輯寫錯：8.3% → 7.4%（幾乎沒動）\n・模板裡本來就有 Verify 段落，只做靜態檢查、沒實際跑過仍只從 12.5% → 11.7%\n\n為什麼會這樣？研究把 528 組對照紀錄（Codex + GPT-5.3-Codex，LLM 裁判標註）拆開來看：真正靠「補新知識」幫上忙的只有 4.5%，超過六成五（65.7%）靠的其實是「把固定步驟釘死」。\n\n固定步驟寫死很有用，但要 AI 自己判斷對不對，光靠說明書不夠。\n\n想知道這篇論文完整拆解了哪些實驗、怎麼挑案例寫 Skill 才不會越寫越糟？完整 15 分鐘動畫在 YouTube 搜尋「DataSci Ocean Agent Skill」（連結放留言區／主頁）。\n\n#AIAgent #AgentSkill #SKILLmd #CodingAgent #LLM #AI #DataSciOcean",
+ "threads_text": "寫一份 SKILL.md 給 AI，它就不會犯錯嗎？論文《Demystifying Agent Skills》拿終端機任務實測，結果反差超大：\n\n✅ 粗心幾乎消失：環境失誤 5.3%→0.2%、格式不符 7.4%→3.2%\n❌ 判斷力幾乎沒動：演算法錯 8.3%→7.4%、有 Verify 段落沒實際跑過仍是 12.5%→11.7%\n\n因為 528 組對照（LLM 標註）裡，靠補新知識只有 4.5%，65.7% 是靠把固定步驟釘死。Skill 治得好粗心，治不好判斷力。",
  "threads_reply_text": "完整 15 分鐘動畫解說（你的 SKILL.md 可能寫錯重點：拆開 528 組 AI 執行紀錄才發現）：\n（長片上傳後補連結）",
- "created_at": "2026-12-28T20:33:35+08:00"
+ "created_at": "2026-12-29T01:17:08+08:00"
 }

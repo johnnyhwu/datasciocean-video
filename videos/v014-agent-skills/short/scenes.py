@@ -1,13 +1,14 @@
-"""v014 衍生 Short（沿用 v012 產線）（9:16，1080×1920）：Dark Terminal Editorial × Bento，複用 ../world.py 元件庫。
+"""v014 衍生 Short v3（9:16，1080×1920）：Dark Terminal Editorial × Bento，複用 ../world.py 元件庫。
 
-三個場景類別：Main（共用前段 k1–k7）＋ OutroYT（左下角相關影片）＋ OutroSocial（YouTube 搜尋＋留言區）。
+三個場景類別：Main（共用前段 k1–k11）＋ OutroYT（左下角相關影片）＋ OutroSocial（YouTube 搜尋＋留言區）。
+主軸：起承轉合完整版「治得好粗心，治不好判斷力」＋ 論文點名 ＋ 4.5% vs 65.7% 原因拆解。
 
-v2 版面紀律（使用者回饋：播放中有元素重疊破版）：
-- 每拍最多 2 張主卡片；卡片＝card()：底框＋所有內容包成同一個頂層 VGroup，不用 overlap_ok。
+版面紀律：
+- 每拍最多 2–3 張主卡片；卡片＝card()：底框＋所有內容包成同一個頂層 VGroup。
 - 卡片內距左右 ≥ 0.30、上下 ≥ 0.25；獨立元件之間 ≥ 0.35；換場先 FadeOut 清場，再進下一拍。
 - 自動檢查每 7 格（0.23 秒，含轉場中）：① 安全區 ② 任兩個可見頂層物件 bbox 重疊 ③ 間距 < 0.33 ④ 卡片內距。
   結果寫 out/<id>/short/layout-<場景>.txt，必須零違規。
-渲染：uv run python videos/v014-agent-skills/short/build.py render -q h
+渲染：DYLD_FALLBACK_LIBRARY_PATH="$PWD/.sysdeps/lib" uv run python videos/v014-agent-skills/short/build.py render -q h
 """
 import json
 import os
@@ -15,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from world import *  # noqa: E402,F401,F403   （kit 在 16:9 預設下載入：字級單位與長片一致）
+from world import *  # noqa: E402,F401,F403
 
 SDIR = Path(__file__).resolve().parent
 
@@ -34,12 +35,12 @@ CX = (SAFE["l"] + SAFE["r"]) / 2          # 安全區水平中心（-0.475）
 CW = 7.1                                   # 主卡片寬度（x ∈ [-4.025, 3.075]）
 PADX, PADY, GAP = 0.30, 0.25, 0.35
 IL, IR = CX - CW / 2 + PADX, CX + CW / 2 - PADX   # 卡片內容可用的左右界（-3.725, 2.775）
+IW = IR - IL                               # 6.50
 CAP_Y = -3.5
-CAPF = 0.062                               # 字幕字級（約 63 px 字高）
+CAPF = 0.060                               # 字幕字級（手機清晰大字）
 THUMB = SDIR.parent / "thumbs" / "A.png"
 LOGO = ROOT / "assets/brand/logo.png"
 HDR_Y = 5.45
-
 
 
 def btxt(s, frac, color=C_WHITE, t2c=None, max_w=None, mono=False):
@@ -50,10 +51,17 @@ def btxt(s, frac, color=C_WHITE, t2c=None, max_w=None, mono=False):
 
 
 def cap_mob(lines):
-    ts = VGroup(*[btxt(l, CAPF, C_WHITE, {k: v for k, v in HL.items() if k in l}) for l in lines])
-    ts.arrange(DOWN, buff=0.18)
-    box = RoundedRectangle(corner_radius=0.24, width=max(t.width for t in ts) + 0.7, height=ts.height + 0.46)\
-        .set_fill("#04060B", 0.86).set_stroke(CARD_STROKE, 2.2)
+    def non_overlap(l):
+        keys = [k for k in sorted(HL, key=len, reverse=True) if k in l]
+        kept = []
+        for k in keys:
+            if not any(k in prev for prev in kept):
+                kept.append(k)
+        return {k: HL[k] for k in kept}
+    ts = VGroup(*[btxt(l, CAPF, C_WHITE, non_overlap(l), max_w=CW - 0.7) for l in lines])
+    ts.arrange(DOWN, buff=0.16)
+    box = RoundedRectangle(corner_radius=0.24, width=max(t.width for t in ts) + 0.64, height=ts.height + 0.42)\
+        .set_fill("#04060B", 0.88).set_stroke(CARD_STROKE, 2.2)
     ts.move_to(box)
     return VGroup(box, ts)
 
@@ -84,7 +92,6 @@ def card(h, top, stroke=CARD_STROKE, fill=CARD_BG, fill_op=0.92, stroke_w=2.6, l
 
 
 def in_top(c, y_off=0.0):
-    """卡片內第一列（標題列）的 y：距上框 PADY。"""
     return c.card_box.get_top()[1] - PADY - y_off
 
 
@@ -96,49 +103,20 @@ def put_tr(m, c, dy=0.0):
     return m.move_to([IR - m.width / 2, in_top(c) - m.height / 2 - dy, 0])
 
 
-def tile_grid(center, rows=6, cols=10, w=0.26, h=0.17, gap=0.05, color=C_RED):
-    c = np.array(center, dtype=float)
-    g = VGroup()
-    W, H = cols * w + (cols - 1) * gap, rows * h + (rows - 1) * gap
-    for r in range(rows):
-        for k in range(cols):
-            g.add(RoundedRectangle(corner_radius=0.035, width=w, height=h).set_fill(color, 0.55).set_stroke(color, 1.2)
-                  .move_to(c + np.array([-W / 2 + w / 2 + k * (w + gap), H / 2 - h / 2 - r * (h + gap), 0])))
-    return g
-
-
-def fn_chip(s, color=C_SUB, stroke=CARD_STROKE, w=2.5, h=0.58):
-    b = RoundedRectangle(corner_radius=0.1, width=w, height=h).set_fill(CARD_BG2, 1).set_stroke(stroke, 2.2)
-    t = Text(s, font=MONO, font_size=30, color=color, weight=BOLD)
-    if t.width > w - 0.4:
-        t.scale_to_fit_width(w - 0.4)
-    t.move_to(b)
-    return VGroup(b, t)
-
-
-def data_pack(w=2.7, h=0.66, color="#64748B"):
-    b = RoundedRectangle(corner_radius=0.08, width=w, height=h).set_fill(color, 0.85).set_stroke(DARK_BG, 1.5)
-    rows = VGroup(*[Line([-w / 2 + 0.25, 0, 0], [w / 2 - 0.25 - 0.5 * (i % 2), 0, 0]).set_stroke("#CBD5E1", 3, opacity=0.6)
-                    for i in range(3)]).arrange(DOWN, buff=0.12).move_to(b)
-    return VGroup(b, rows)
-
-
-def pill(text, color, frac=0.042, txt=None, fill_op=0.22):
-    return pill_badge(text, color, fill_op, frac, txt or color)
-
-
-def term_box(w, h, lines, pos, accent=C_GREEN, code_h=None):
-    box = RoundedRectangle(corner_radius=0.16, width=w, height=h).set_fill(CARD_BG2, 1).set_stroke(accent, 2.0).move_to(pos)
+def term_box(w, h, lines, pos, accent=C_SKILL, code_h=None):
+    box = RoundedRectangle(corner_radius=0.16, width=w, height=h).set_fill(CARD_BG2, 1).set_stroke(accent, 2.2).move_to(pos)
     dots = VGroup(*[Dot(radius=0.065, color=c) for c in ("#FF5F56", "#FFBD2E", "#27C93F")]).arrange(RIGHT, buff=0.12)\
-        .move_to(box.get_corner(UL) + np.array([0.42, -0.22, 0]))
-    code = VGroup(*[Text(s, font=MONO, font_size=28, color=accent if i == 0 else C_WHITE) for i, s in enumerate(lines)])\
-        .arrange(DOWN, aligned_edge=LEFT, buff=0.12)
-    avail_h = h - 0.5 - 0.2          # 圓點列下方
-    code.scale_to_fit_height(min(code_h or avail_h, avail_h))
-    if code.width > w - 0.7:
-        code.scale_to_fit_width(w - 0.7)
-    code.move_to([box.get_left()[0] + 0.35 + code.width / 2, box.get_bottom()[1] + 0.2 + avail_h / 2, 0])
-    return box, dots, code
+        .move_to(box.get_corner(UL) + np.array([0.46, -0.24, 0]))
+    code = VGroup(*[Text(s, font=MONO, font_size=26, color=accent if i == 0 else C_WHITE) for i, s in enumerate(lines)])\
+        .arrange(DOWN, aligned_edge=LEFT, buff=0.14)
+    avail_h = h - 0.56 - 0.22
+    if code.height > (code_h or avail_h):
+        code.scale_to_fit_height(min(code_h or avail_h, avail_h))
+    if code.width > w - 0.65:
+        code.scale_to_fit_width(w - 0.65)
+    code.move_to([box.get_left()[0] + 0.34 + code.width / 2, box.get_bottom()[1] + 0.22 + avail_h / 2, 0])
+    return VGroup(box, dots, code)
+
 
 # ---------------- 場景基底 ----------------
 def _fade_ins(anims):
@@ -167,17 +145,16 @@ class ShortScene(MovingCameraScene):
         self.cap_base = [m for _, m in self.caps]
         self.cap_live = [m.copy().set_opacity(0) for m in self.cap_base]
         self.cap_layer = VGroup(*self.cap_live)
-        self.cap_layer.nocheck = True        # 字幕另外檢查（只看正在顯示的那一條）
+        self.cap_layer.nocheck = True
         self.cap_layer.set_z_index(200)
         self.cap_idx = -1
         self.cap_t0 = 0.0
         self.cap_vis = None
         self.add(self.cap_layer)
         self._n = 0
-        self.cap_layer.add_updater(lambda m, dt: self._tick(dt))   # mobject updater → 每格重畫，不被烘進靜態背景
+        self.cap_layer.add_updater(lambda m, dt: self._tick(dt))
 
     def get_time_progression(self, run_time, *a, **kw):
-        """同 kit.Timed：先把 run_time 對齊整數格再減半格，避免浮點誤差多畫一格。"""
         fps = config.frame_rate
         return super().get_time_progression((max(1, round(run_time * fps)) - .5) / fps, *a, **kw)
 
@@ -212,10 +189,9 @@ class ShortScene(MovingCameraScene):
         fps = config.frame_rate
         target = round(t * fps)
         if target > self.f:
-            # 等待期間先藏起這一拍要淡入的物件（它們常先被 add 進卡片，否則會先露出來、再從透明淡入＝閃一下）
             hidden, seen = [], set()
             fam = [x for an in _fade_ins(anims) for x in an.mobject.get_family() if isinstance(x, VMobject)]
-            for x in fam:                       # 先全部記下原始不透明度（同一物件只記一次），再一起藏
+            for x in fam:
                 if id(x) in seen:
                     continue
                 seen.add(id(x))
@@ -239,7 +215,6 @@ class ShortScene(MovingCameraScene):
             self._dedupe()
 
     def _dedupe(self):
-        """進場動畫（FadeIn／GrowFromCenter…）會把卡片裡的子物件另外加成頂層；播完就拿掉重複的那份。"""
         inner = set()
         for m in self.mobjects:
             for sm in m.get_family()[1:]:
@@ -249,7 +224,6 @@ class ShortScene(MovingCameraScene):
             self.remove(*dup)
 
     def clear(self, t, mobs, run=0.2):
-        """換場：舊元件完整淡出（之後才進下一拍）。"""
         self.at(t, *[FadeOut(m) for m in mobs], run_time=run, sfx="swoosh", gain=0.3)
 
     def finish(self):
@@ -347,25 +321,14 @@ def lab(m, name):
     return m
 
 
-
-
-def bar_pair(c, y, ratio, col, w=None, x0=None):
-    x0 = IL if x0 is None else x0
-    w = (IR - x0) if w is None else w
-    bg = RoundedRectangle(corner_radius=0.17, width=w, height=0.34).set_fill("#1E293B", 1).set_stroke(width=0)\
-        .move_to([x0 + w / 2, y, 0])
-    fw = max(0.34, w * ratio)
-    fg = RoundedRectangle(corner_radius=0.17, width=fw, height=0.34).set_fill(col, 0.95).set_stroke(width=0)\
-        .move_to([x0 + fw / 2, y, 0])
-    return bg, fg
-
-
-
-# ---------------- v014 Short 專屬 ----------------
+# ---------------- v014 Short v3 專屬 ----------------
 HL = {  # 字幕上色
-    "規則檔": C_SKILL, "新知識": C_KNOW, "順序搞錯": C_AMBER, "使用者": C_SKILL, "個人檔案": C_GREEN,
-    "915 毫秒": C_RED, "超時": C_RED, "712 毫秒": C_GREEN, "過關": C_GREEN, "把順序釘住": C_AMBER,
-    "4.5%": C_KNOW, "超過六成五": C_SKILL, "釘住步驟": C_SKILL, "何時有用": C_GREEN, "幫倒忙": C_RED,
+    "Skill": C_SKILL, "SKILL.md": C_SKILL, "Demystifying Agent Skills": C_SKILL,
+    "粗心": C_GREEN, "當下判斷": C_RED, "判斷力": C_RED,
+    "5.3% → 0.2%": C_GREEN, "幾乎消失": C_GREEN, "7.4% → 3.2%": C_GREEN, "少了一半以上": C_GREEN,
+    "8.3%": C_RED, "7.4%": C_RED, "幾乎沒動": C_RED, "12.5%": C_RED, "11.7%": C_RED,
+    "528 組": C_AMBER, "4.5%": C_KNOW, "補新知識": C_KNOW, "超過六成五": C_SKILL, "65.7%": C_SKILL, "把固定步驟釘死": C_SKILL,
+    "治得好粗心": C_GREEN, "治不好判斷力": C_RED, "光靠說明書不夠": C_RED,
     "左下角": C_AMBER, "留言區": C_AMBER, "DataSci Ocean": C_AMBER,
 }
 
@@ -380,22 +343,50 @@ def long_len():
     return f"{m} 分 {s} 秒"
 
 
-def hdr_of(s, t2c=None, frac=0.062):
+def hdr_of(s, t2c=None, frac=0.056):
     return lab(btxt(s, frac, C_WHITE, t2c or {}, max_w=CW), "hdr").move_to([CX, HDR_Y, 0])
+
+
+def compare_row(y, title, val_raw, val_skill, col, vmax=13.0):
+    """兩條橫條對比（Raw 灰 vs Skill 亮色），固定在 [IL, IR] 內。回傳 (標籤＋數字組, Raw條, Skill條)。"""
+    lbl = btxt(title, 0.036, C_WHITE, max_w=3.55)
+    lbl.move_to([IL + lbl.width / 2, y + 0.26, 0])
+    num = btxt(f"{val_raw}% → {val_skill}%", 0.038, col, max_w=2.75)
+    num.move_to([IR - num.width / 2, y + 0.26, 0])
+    bw = IW - 1.15
+    bx0 = IL + 1.15
+    t_raw = btxt("Raw", 0.026, C_SUB)
+    t_raw.move_to([IL + t_raw.width / 2, y - 0.12, 0])
+    t_sk = btxt("Skill", 0.026, col)
+    t_sk.move_to([IL + t_sk.width / 2, y - 0.42, 0])
+
+    rw = max(0.18, bw * (val_raw / vmax))
+    sw = max(0.18, bw * (val_skill / vmax))
+    bg1 = RoundedRectangle(corner_radius=0.08, width=bw, height=0.20).set_fill("#1E293B", 0.7).set_stroke(width=0)\
+        .move_to([bx0 + bw / 2, y - 0.12, 0])
+    b1 = RoundedRectangle(corner_radius=0.08, width=rw, height=0.20).set_fill(GREY, 0.85).set_stroke(width=0)\
+        .move_to([bx0 + rw / 2, y - 0.12, 0])
+    bg2 = RoundedRectangle(corner_radius=0.08, width=bw, height=0.20).set_fill("#1E293B", 0.7).set_stroke(width=0)\
+        .move_to([bx0 + bw / 2, y - 0.42, 0])
+    b2 = RoundedRectangle(corner_radius=0.08, width=sw, height=0.20).set_fill(col, 0.95).set_stroke(width=0)\
+        .move_to([bx0 + sw / 2, y - 0.42, 0])
+    b1.pass_ok = b2.pass_ok = bg1.pass_ok = bg2.pass_ok = True
+    head = lab(VGroup(lbl, num, t_raw, t_sk, bg1, bg2), f"row_{title}")
+    return head, b1, b2
 
 
 def end_state():
     """Main 最後一格＝兩個片尾的第一格：長片縮圖＋完整版看點＋片長。"""
-    hdr = lab(btxt("幫 AI 寫規則檔必看", 0.058, C_WHITE, {"規則檔": C_SKILL, "必看": C_AMBER}, max_w=CW).move_to([CX, HDR_Y, 0]), "end_hdr")
+    hdr = lab(btxt("Demystifying Agent Skills 完整拆解", 0.048, C_WHITE, {"完整拆解": C_AMBER, "Demystifying Agent Skills": C_SKILL}, max_w=CW).move_to([CX, HDR_Y, 0]), "end_hdr")
     img = ImageMobject(str(THUMB)).set_resampling_algorithm(RESAMPLING_ALGORITHMS["bicubic"])
     img.width = 3.25
     img.move_to([CX, hdr.get_bottom()[1] - GAP - 0.11 - img.height / 2, 0])
     frame = RoundedRectangle(corner_radius=0.12, width=img.width + 0.12, height=img.height + 0.12)\
         .set_fill(opacity=0).set_stroke(C_AMBER, 3.2).move_to(img)
     thumb = lab(Group(img, frame), "thumb")
-    chips = VGroup(pill_badge("① 什麼時候真的有用？", C_GREEN, .22, 0.044, C_WHITE),
-                   pill_badge("② 什麼時候反而幫倒忙？", C_RED, .22, 0.044, C_WHITE),
-                   pill_badge("③ 規則檔該拿什麼寫？", C_SKILL, .22, 0.044, C_WHITE)).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
+    chips = VGroup(pill_badge("① 該拿成功還是失敗案例寫？", C_GREEN, .22, 0.042, C_WHITE),
+                   pill_badge("② 塞到 100 個 Skill 會怎樣？", C_RED, .22, 0.042, C_WHITE),
+                   pill_badge("③ 到底有沒有贏過什麼都不給？", C_SKILL, .22, 0.042, C_WHITE)).arrange(DOWN, buff=0.34, aligned_edge=LEFT)
     if chips.width > CW - 0.2:
         chips.scale_to_fit_width(CW - 0.2)
     chips.move_to([CX, frame.get_bottom()[1] - GAP - 0.02 - chips.height / 2, 0])
@@ -406,37 +397,7 @@ def end_state():
     return dict(hdr=hdr, thumb=thumb, play=frame, ttl=ttl, chips=chips)
 
 
-LANE_X0, MSU = IL + 1.55, 0.00475          # 時間條起點、每毫秒幾單位（0–915 毫秒）
-
-
-def mx(ms):
-    return LANE_X0 + ms * MSU
-
-
-def lanes(c, prof_from, col, name, total):
-    """一張時間條卡：三條服務＋800 上限線。回傳 (卡片, 三條, 個人檔案條, 總時間字)。"""
-    top = c.card_box.get_top()[1]
-    t = put_tl(btxt(name, 0.046, C_WHITE), c)
-    num = btxt(total, 0.050, col)
-    put_tr(num, c, 0.04).shift(LEFT * 0.12)
-    rows = []
-    for i, (nm, a, b, cc) in enumerate((("使用者", 0, 337, C_SKILL), ("設定", 0, 540, GREY), ("個人檔案", prof_from, prof_from + 375, col))):
-        y = top - 1.22 - 0.62 * i
-        l = btxt(nm, 0.034, C_SUB)
-        l.move_to([IL + l.width / 2, y, 0])
-        bar = RoundedRectangle(corner_radius=0.09, width=(b - a) * MSU, height=0.4).set_fill(cc, 0.85).set_stroke(width=0)
-        bar.move_to([mx((a + b) / 2), y, 0])
-        bar.pass_ok = True
-        rows.append((l, bar))
-    lim = DashedLine([mx(800), top - 0.95, 0], [mx(800), top - 2.62, 0], dash_length=0.1).set_stroke(C_WHITE, 3)
-    lim.pass_ok = True
-    lt = btxt("上限 800", 0.030, C_WHITE)
-    lt.move_to([mx(800), top - 2.90, 0])
-    c.add(t, lim, lt, *[l for l, _ in rows])
-    return rows, num
-
-
-# ================= Main：共用前段 =================
+# ================= Main：共用前段（k1–k11） =================
 class Main(ShortScene):
     SEG = "main"
 
@@ -444,111 +405,176 @@ class Main(ShortScene):
         A, E = self.A, self.E
         lxx, rxx = CX - 1.75, CX + 1.75
 
-        # ---------- 拍 1（k1）：第 0 幀就是完整構圖，路人秒懂痛點 ----------
-        h1 = hdr_of("幫 AI 寫規則檔，都在做白工？", {"規則檔": C_SKILL, "白工": C_AMBER}, 0.052)
-        ctop = h1.get_bottom()[1] - GAP - 0.1
-        c1 = card(6.8, ctop, label="hook_card")
-        yt1, yb1 = c1.card_box.get_top()[1], c1.card_box.get_bottom()[1]
-        doc = skill_doc(P(0, 0), 0.78, 4)
-        doc.move_to([CX, yt1 - PADY - 0.20 - doc.height / 2, 0])
-        myth = lab(pill_badge("✗  以為在教新知識", C_KNOW, .20, 0.046, C_KNOW), "myth")
-        myth.move_to([CX, doc.get_bottom()[1] - 0.50 - myth.height / 2, 0])
-        truth = lab(pill_badge("✓  其實是步驟順序錯", C_SKILL, .24, 0.050, C_WHITE), "truth")
-        truth.move_to([CX, myth.get_bottom()[1] - 0.36 - truth.height / 2, 0])
-        vs_l = lab(pill_badge("915 ms  超時", C_RED, .20, 0.042, C_RED), "vs_l")
-        vs_r = lab(pill_badge("約 712 ms  過關", C_GREEN, .20, 0.042, C_GREEN), "vs_r")
-        vs_row = lab(VGroup(vs_l, vs_r).arrange(RIGHT, buff=0.38), "vs_row")
-        vs_row.move_to([CX, yb1 + PADY + 0.25 + vs_row.height / 2, 0])
-        c1.add(doc, myth, truth, vs_row)
+        # ---------- 拍 1（k1）：第 0 幀完整構圖（SKILL.md 鉤子＋反差預告，垂直居中平衡） ----------
+        h1 = hdr_of("寫 SKILL.md，AI 就不會犯錯？", {"SKILL.md": C_SKILL, "不會犯錯": C_AMBER}, 0.052)
+        ctop = h1.get_bottom()[1] - GAP - 0.08
+        c1 = card(6.2, ctop, label="hook_card")
+        doc = lab(skill_doc(P(0, 0), 0.82, 4), "doc")
+        p_good = lab(pill_badge("✓  治得好粗心｜環境錯 5.3% → 0.2%", C_GREEN, .22, 0.042, C_GREEN), "p_good")
+        if p_good.width > IW - 0.45:
+            p_good.scale_to_fit_width(IW - 0.45)
+        p_bad = lab(pill_badge("✗  治不好判斷力｜演算法錯 8.3% → 7.4%", C_RED, .22, 0.042, C_RED), "p_bad")
+        if p_bad.width > IW - 0.45:
+            p_bad.scale_to_fit_width(IW - 0.45)
+        sub_h = lab(btxt("實測對比：不給 Skill vs 給 SKILL.md 錯誤率", 0.032, C_SUB, max_w=IW), "sub_h")
+        VGroup(doc, p_good, p_bad, sub_h).arrange(DOWN, buff=0.40).move_to(c1.card_box)
+        c1.add(doc, p_good, p_bad, sub_h)
         self.add(h1, c1)
-        self.at(A("k1", 0.05), Indicate(doc, scale_factor=1.06, color=C_SKILL), run_time=0.55)
-        self.at(A("k1", 0.35), Indicate(myth, scale_factor=1.08, color=C_KNOW), run_time=0.55, sfx="thud", gain=0.4)
-        self.at(A("k1", 0.68), myth.animate.set_opacity(0.35), Indicate(truth, scale_factor=1.10, color=C_AMBER), Indicate(vs_r, scale_factor=1.08, color=C_GREEN), run_time=0.65, sfx="ding", gain=0.45)
-        self.clear(E("k1", 0.12), [h1, c1], run=0.18)
+        self.at(A("k1", 0.06), Indicate(doc, scale_factor=1.06, color=C_SKILL), run_time=0.55)
+        self.at(A("k1", 0.45), Indicate(p_good, scale_factor=1.06, color=C_GREEN), run_time=0.55, sfx="ding", gain=0.40)
+        self.at(A("k1", 0.72), Indicate(p_bad, scale_factor=1.06, color=C_RED), run_time=0.55, sfx="thud", gain=0.42)
+        self.clear(E("k1", 0.10), [h1, c1], run=0.18)
 
-        # ---------- 拍 2（k2）：結帳例子——三個服務與唯一規則 ----------
-        h2 = hdr_of("真實結帳例子：查三樣資料", {"三樣資料": C_SKILL}, 0.054)
-        c2 = card(6.2, ctop, label="svc_card")
-        yb, yt = c2.card_box.get_bottom()[1], c2.card_box.get_top()[1]
-        web = window(P(CX, yt - 1.0), 3.6, 1.15, "網站結帳", C_WHITE)
-        web.move_to([CX, yt - PADY - 0.12 - web.height / 2, 0])
-        ns = [box(2.5, 1.0, cc, "#121C2E", 1, P(x, y), .16, 3) for x, y, cc in
-              ((lxx, yt - 2.95, C_SKILL), (rxx, yt - 2.95, GREY), (lxx, yb + 1.05, C_GREEN))]
-        nt = [btxt(s, 0.046, C_WHITE).move_to(b) for s, b in zip(("使用者", "設定", "個人檔案"), ns)]
-        nodes = [VGroup(b, t) for b, t in zip(ns, nt)]
-        ar = arrow(ns[0].get_bottom() + DOWN * .1, ns[2].get_top() + UP * .1, C_AMBER, 7)
-        idt = btxt("先拿使用者", 0.046, C_AMBER)
-        idt.move_to([ar.get_right()[0] + 0.35 + idt.width / 2, ar.get_y(), 0])
-        c2.add(web)
+        # ---------- 拍 2（k2）：點名論文《Demystifying Agent Skills》＋終端機實測 ----------
+        h2 = hdr_of("論文實測拆解", {"實測拆解": C_AMBER}, 0.056)
+        c2 = card(6.2, ctop, label="paper_card", stroke=C_SKILL)
+        yt2, yb2 = c2.card_box.get_top()[1], c2.card_box.get_bottom()[1]
+        tag_p = lab(pill_badge("RESEARCH PAPER", C_SKILL, .18, 0.034, C_SKILL), "tag_p")
+        tag_p.move_to([CX, yt2 - PADY - 0.14 - tag_p.height / 2, 0])
+        ptitle = lab(VGroup(btxt("Demystifying", 0.064, C_WHITE), btxt("Agent Skills", 0.064, C_SKILL)).arrange(DOWN, buff=0.12), "ptitle")
+        ptitle.move_to([CX, tag_p.get_bottom()[1] - 0.30 - ptitle.height / 2, 0])
+        tbox = lab(term_box(IW - 0.2, 2.05, [
+            "$ eval --bench terminal-tasks",
+            "> compare: Raw vs SKILL.md",
+            "> paired runs: 528"
+        ], [CX, ptitle.get_bottom()[1] - 0.38 - 1.025, 0], accent=C_SKILL), "tbox")
+        scope = lab(pill_badge("終端機與工具操作任務實測", C_AMBER, .20, 0.042, C_AMBER), "scope")
+        if scope.width > IW:
+            scope.scale_to_fit_width(IW)
+        scope.move_to([CX, yb2 + PADY + 0.16 + scope.height / 2, 0])
+        c2.add(tag_p, ptitle)
         self.at(A("k2", 0.0, 0.02), FadeIn(h2), FadeIn(c2), run_time=0.35, sfx="pop", gain=0.35)
-        for i, f in enumerate((0.20, 0.30, 0.42)):
-            c2.add(nodes[i])
-            self.at(A("k2", f), FadeIn(nodes[i], scale=1.12), run_time=0.30, sfx="click", gain=0.35)
+        self.at(A("k2", 0.32))
+        c2.add(tbox)
+        self.at(A("k2", 0.32), FadeIn(tbox, scale=1.04), run_time=0.45, sfx="click", gain=0.35)
         self.at(A("k2", 0.65))
-        c2.add(ar, idt)
-        self.at(A("k2", 0.65), GrowArrow(ar) if isinstance(ar, Arrow) else FadeIn(ar), FadeIn(idt), run_time=0.45, sfx="ding", gain=0.4)
+        c2.add(scope)
+        self.at(A("k2", 0.65), FadeIn(scope, scale=1.06), run_time=0.40, sfx="ding", gain=0.40)
         self.clear(E("k2", 0.12), [h2, c2], run=0.18)
 
-        # ---------- 拍 3（k3–k5）：同一題兩種排法＋點破關鍵 ----------
-        h3 = hdr_of("同一題，兩種排法", {"兩種排法": C_AMBER})
-        c3 = card(3.3, ctop, label="tape_card", stroke=C_RED)
-        r3, n3 = lanes(c3, 540, C_RED, "塞舊紀錄", "915 毫秒")
-        c4 = card(3.3, c3.card_box.get_bottom()[1] - GAP, label="skill_card", stroke=C_GREEN)
-        r4, n4 = lanes(c4, 337, C_GREEN, "給 Skill", "約 712 毫秒")
-        self.at(A("k3", 0.0, 0.02), FadeIn(h3), FadeIn(c3), run_time=0.35, sfx="pop", gain=0.35)
+        # ---------- 拍 3（k3–k5）：實驗對照（Raw vs Skill）＋兩種完全不同的錯 ----------
+        h3 = hdr_of("失敗紀錄裡的兩種錯", {"兩種錯": C_AMBER}, 0.056)
+        c_exp = card(1.55, ctop, label="exp_card", stroke=CARD_STROKE)
+        p_raw = lab(pill_badge("什麼都不給 (Raw)", GREY, .24, 0.038, C_WHITE), "p_raw")
+        p_vs = lab(btxt("VS", 0.044, C_AMBER), "p_vs")
+        p_sk = lab(pill_badge("給 SKILL.md", C_SKILL, .24, 0.038, C_WHITE), "p_sk")
+        exp_row = lab(VGroup(p_raw, p_vs, p_sk).arrange(RIGHT, buff=0.24), "exp_row")
+        if exp_row.width > IW:
+            exp_row.scale_to_fit_width(IW)
+        exp_row.move_to(c_exp.card_box)
+        c_exp.add(exp_row)
 
-        def run_bars(c, rows, k, f0, f1, f2, num):
-            self.at(A(k, f0))
-            c.add(rows[0][1], rows[1][1])
-            self.at(A(k, f0), GrowFromEdge(rows[0][1], LEFT), GrowFromEdge(rows[1][1], LEFT), run_time=0.7, sfx="slide", gain=0.35)
-            self.at(A(k, f1))
-            c.add(rows[2][1])
-            self.at(A(k, f1), GrowFromEdge(rows[2][1], LEFT), run_time=0.7, sfx="slide", gain=0.35)
-            c.add(num)
-            self.at(A(k, f2), FadeIn(num, scale=1.08), run_time=0.35, sfx="thud" if k == "k3" else "ding", gain=0.45)
+        c_slip = card(2.25, c_exp.card_box.get_bottom()[1] - GAP, label="slip_card", stroke=C_GREEN)
+        s_ttl = lab(put_tl(btxt("① 粗心失誤", 0.048, C_GREEN), c_slip, 0.06), "s_ttl")
+        s_sub = lab(put_tr(btxt("像清單漏打勾", 0.036, C_SUB), c_slip, 0.10), "s_sub")
+        s_p1 = pill_badge("✓ 環境沒裝好", C_GREEN, .18, 0.038, C_WHITE)
+        s_p2 = pill_badge("✓ 輸出漏欄位", C_GREEN, .18, 0.038, C_WHITE)
+        s_row = lab(VGroup(s_p1, s_p2).arrange(RIGHT, buff=0.35), "s_row")
+        if s_row.width > IW - 0.40:
+            s_row.scale_to_fit_width(IW - 0.40)
+        s_row.move_to([CX, c_slip.card_box.get_bottom()[1] + PADY + 0.18 + s_row.height / 2, 0])
+        c_slip.add(s_ttl, s_sub, s_row)
 
-        run_bars(c3, r3, "k3", 0.12, 0.48, 0.76, n3)
-        self.at(A("k4", 0.0, 0.02), FadeIn(c4), run_time=0.35, sfx="pop", gain=0.35)
-        run_bars(c4, r4, "k4", 0.18, 0.42, 0.72, n4)
+        c_jud = card(2.25, c_slip.card_box.get_bottom()[1] - GAP, label="judge_card", stroke=C_RED)
+        j_ttl = lab(put_tl(btxt("② 當下判斷", 0.048, C_RED), c_jud, 0.06), "j_ttl")
+        j_sub = lab(put_tr(btxt("臨場選錯路", 0.036, C_SUB), c_jud, 0.10), "j_sub")
+        j_p1 = pill_badge("? 演算法邏輯對不對", C_RED, .18, 0.036, C_WHITE)
+        j_p2 = pill_badge("? 測試夠不夠嚴格", C_RED, .18, 0.036, C_WHITE)
+        j_row = lab(VGroup(j_p1, j_p2).arrange(RIGHT, buff=0.28), "j_row")
+        if j_row.width > IW - 0.40:
+            j_row.scale_to_fit_width(IW - 0.40)
+        j_row.move_to([CX, c_jud.card_box.get_bottom()[1] + PADY + 0.18 + j_row.height / 2, 0])
+        c_jud.add(j_ttl, j_sub, j_row)
 
-        gapbox = RoundedRectangle(corner_radius=0.09, width=(540 - 337) * MSU - 0.08, height=0.4).set_fill(C_AMBER, 0.25).set_stroke(C_AMBER, 3)
-        gapbox.move_to([mx((337 + 540) / 2) - 0.04, r3[2][1].get_y(), 0])
-        gt = btxt("空等", 0.032, C_AMBER).move_to(gapbox)
-        gp = VGroup(gapbox, gt)
-        gp.pass_ok = True
-        h4 = hdr_of("缺的不是知識，是把順序釘住", {"順序釘住": C_AMBER}, 0.052)
-        c3.add(gp)
-        self.at(A("k5", 0.25), FadeIn(gp, scale=1.18), run_time=0.4, sfx="click", gain=0.4)
-        self.at(A("k5", 0.65), FadeOut(h3), run_time=0.18)
-        self.at(A("k5", 0.65) + 0.2, FadeIn(h4), run_time=0.3, sfx="ding", gain=0.4)
-        self.at(A("k5", 0.85), Indicate(gp, scale_factor=1.12, color=C_AMBER), run_time=0.45)
-        self.clear(E("k5", 0.16), [h4, c3, c4], run=0.18)
+        self.at(A("k3", 0.0, 0.02), FadeIn(h3), FadeIn(c_exp), run_time=0.35, sfx="pop", gain=0.35)
+        self.at(A("k3", 0.45), Indicate(p_vs, scale_factor=1.2, color=C_AMBER), run_time=0.45, sfx="click", gain=0.35)
+        self.at(A("k4", 0.0, 0.02), FadeIn(c_slip, shift=UP * 0.15), run_time=0.40, sfx="pop", gain=0.38)
+        self.at(A("k4", 0.55), Indicate(s_row, scale_factor=1.05, color=C_GREEN), run_time=0.45, sfx="click", gain=0.35)
+        self.at(A("k5", 0.0, 0.02), FadeIn(c_jud, shift=UP * 0.15), run_time=0.40, sfx="pop", gain=0.38)
+        self.at(A("k5", 0.50), Indicate(j_row, scale_factor=1.05, color=C_RED), run_time=0.45, sfx="thud", gain=0.40)
+        self.clear(E("k5", 0.12), [h3, c_exp, c_slip, c_jud], run=0.18)
 
-        # ---------- 拍 4（k6）：一組簡單數字驗證 ----------
-        h5 = hdr_of("528 組紀錄驗證結果", {"528 組": C_AMBER}, 0.056)
+        # ---------- 拍 4（k6–k8）：強烈反差數據（粗心大幅下降 vs 判斷幾乎沒動） ----------
+        h4 = hdr_of("加上 Skill 後的強烈反差", {"強烈反差": C_AMBER}, 0.054)
+        c_good = card(3.25, ctop, label="good_card", stroke=C_GREEN)
+        gt = lab(put_tl(btxt("粗心失誤", 0.044, C_GREEN), c_good, 0.04), "gt")
+        gb = lab(put_tr(pill_badge("大幅下降", C_GREEN, .22, 0.032, C_GREEN), c_good, 0.01), "gb")
+        gt.set_y(gb.get_y())
+        c_good.add(gt, gb)
+        gtop = c_good.card_box.get_top()[1]
+        g1_h, g1_r, g1_s = compare_row(gtop - 1.38, "環境沒弄好", 5.3, 0.2, C_GREEN)
+        g2_h, g2_r, g2_s = compare_row(gtop - 2.46, "輸出格式不符", 7.4, 3.2, C_GREEN)
+
+        c_bad = card(3.25, c_good.card_box.get_bottom()[1] - GAP, label="bad_card", stroke=C_RED)
+        bt = lab(put_tl(btxt("當下判斷", 0.044, C_RED), c_bad, 0.04), "bt")
+        bb = lab(put_tr(pill_badge("幾乎沒動", C_RED, .22, 0.032, C_RED), c_bad, 0.01), "bb")
+        bt.set_y(bb.get_y())
+        c_bad.add(bt, bb)
+        btop = c_bad.card_box.get_top()[1]
+        b1_h, b1_r, b1_s = compare_row(btop - 1.38, "演算法邏輯寫錯", 8.3, 7.4, C_RED)
+        b2_h, b2_r, b2_s = compare_row(btop - 2.46, "有驗證仍沒實際跑", 12.5, 11.7, C_RED)
+
+        self.at(A("k6", 0.0, 0.02), FadeIn(h4), FadeIn(c_good), run_time=0.32, sfx="pop", gain=0.35)
+        c_good.add(g1_h, g1_r, g1_s)
+        self.at(A("k6", 0.14), FadeIn(g1_h), GrowFromEdge(g1_r, LEFT), GrowFromEdge(g1_s, LEFT), run_time=0.55, sfx="ding", gain=0.40)
+        self.at(A("k6", 0.56))
+        c_good.add(g2_h, g2_r, g2_s)
+        self.at(A("k6", 0.56), FadeIn(g2_h), GrowFromEdge(g2_r, LEFT), GrowFromEdge(g2_s, LEFT), run_time=0.55, sfx="ding", gain=0.40)
+
+        self.at(A("k7", 0.0, 0.02), FadeIn(c_bad, shift=UP * 0.12), run_time=0.32, sfx="pop", gain=0.38)
+        c_bad.add(b1_h, b1_r, b1_s)
+        self.at(A("k7", 0.25), FadeIn(b1_h), GrowFromEdge(b1_r, LEFT), GrowFromEdge(b1_s, LEFT), run_time=0.55, sfx="thud", gain=0.45)
+
+        self.at(A("k8", 0.28))
+        c_bad.add(b2_h, b2_r, b2_s)
+        self.at(A("k8", 0.28), FadeIn(b2_h), GrowFromEdge(b2_r, LEFT), GrowFromEdge(b2_s, LEFT), run_time=0.60, sfx="thud", gain=0.45)
+        self.clear(E("k8", 0.14), [h4, c_good, c_bad], run=0.18)
+
+        # ---------- 拍 5（k9）：背後原因——528 組對照（4.5% 補新知識 vs 65.7% 釘住固定步驟） ----------
+        h5 = hdr_of("為什麼會這樣？528 組拆解", {"528 組": C_AMBER}, 0.052)
         c5 = card(6.6, ctop, label="tower_card")
-        note = B("528 組配對・同一套 Codex・LLM 標註", 0.030, C_SUB)
+        note = lab(btxt("528 組配對・Codex (GPT-5.3-Codex)・LLM 標註", 0.028, C_SUB, max_w=IW), "note")
         note.move_to([CX, c5.card_box.get_bottom()[1] + PADY + 0.12 + note.height / 2, 0])
-        base = note.get_top()[1] + 0.85
-        tall = tower(P(rxx, base), 65.7, C_SKILL, 3.0, 2.3, unit=4)
-        low = tower(P(lxx, base), 4.5, C_KNOW, 3.0, 2.3, unit=1.5)
-        nb = btxt("65.7%", 0.072, C_SKILL).move_to([rxx, tall.get_top()[1] + 0.45, 0])
-        na = btxt("4.5%", 0.080, C_KNOW).move_to([lxx, low.get_top()[1] + 0.48, 0])
-        la = B("補知識", 0.044).move_to([lxx, base - 0.42, 0])
-        lb = B("釘住步驟", 0.044).move_to([rxx, base - 0.42, 0])
+        base = note.get_top()[1] + 0.88
+        tall = lab(tower(P(rxx, base), 65.7, C_SKILL, 3.0, 2.3, unit=4), "tall")
+        low = lab(tower(P(lxx, base), 4.5, C_KNOW, 3.0, 2.3, unit=1.5), "low")
+        nb = lab(btxt("65.7%", 0.072, C_SKILL).move_to([rxx, tall.get_top()[1] + 0.45, 0]), "nb")
+        na = lab(btxt("4.5%", 0.080, C_KNOW).move_to([lxx, low.get_top()[1] + 0.48, 0]), "na")
+        la = lab(B("補新知識", 0.044).move_to([lxx, base - 0.42, 0]), "la")
+        lb = lab(B("釘住固定步驟", 0.042).move_to([rxx, base - 0.42, 0]), "lb")
         c5.add(low, na, la, note)
-        self.at(A("k6", 0.0, 0.02), FadeIn(h5), FadeIn(c5), run_time=0.35, sfx="pop", gain=0.35)
-        self.at(A("k6", 0.32), Indicate(na, scale_factor=1.15, color=C_KNOW), run_time=0.5, sfx="thud", gain=0.4)
-        self.at(A("k6", 0.58))
+        self.at(A("k9", 0.0, 0.02), FadeIn(h5), FadeIn(c5), run_time=0.35, sfx="pop", gain=0.35)
+        self.at(A("k9", 0.34), Indicate(na, scale_factor=1.15, color=C_KNOW), run_time=0.45, sfx="thud", gain=0.40)
+        self.at(A("k9", 0.52))
         c5.add(tall, nb, lb)
-        self.at(A("k6", 0.58), GrowFromEdge(tall, DOWN), FadeIn(nb, scale=1.12), FadeIn(lb), run_time=0.65, sfx="ding", gain=0.45)
-        self.clear(E("k6", 0.14), [h5, c5], run=0.18)
+        self.at(A("k9", 0.52), GrowFromEdge(tall, DOWN), FadeIn(nb, scale=1.12), FadeIn(lb), run_time=0.65, sfx="ding", gain=0.45)
+        self.clear(E("k9", 0.14), [h5, c5], run=0.18)
 
-        # ---------- 拍 5（k7）：收成長片縮圖（＝片尾起始畫面） ----------
+        # ---------- 拍 6（k10）：一句帶走總結卡 ----------
+        h6 = hdr_of("一句話看懂 Skill 的邊界", {"邊界": C_AMBER}, 0.054)
+        c_ok = card(2.85, ctop, label="ok_card", stroke=C_GREEN)
+        ok_b = lab(pill_badge("✓  治得好粗心", C_GREEN, .24, 0.054, C_GREEN), "ok_b")
+        ok_b.move_to([CX, c_ok.card_box.get_top()[1] - PADY - 0.30 - ok_b.height / 2, 0])
+        ok_t = lab(btxt("把固定步驟寫死，很有用", 0.044, C_WHITE, max_w=IW), "ok_t")
+        ok_t.move_to([CX, c_ok.card_box.get_bottom()[1] + PADY + 0.32 + ok_t.height / 2, 0])
+        c_ok.add(ok_b, ok_t)
+
+        c_no = card(2.85, c_ok.card_box.get_bottom()[1] - GAP, label="no_card", stroke=C_RED)
+        no_b = lab(pill_badge("✗  治不好判斷力", C_RED, .24, 0.054, C_RED), "no_b")
+        no_b.move_to([CX, c_no.card_box.get_top()[1] - PADY - 0.30 - no_b.height / 2, 0])
+        no_t = lab(btxt("判斷對不對，光靠說明書不夠", 0.044, C_WHITE, max_w=IW), "no_t")
+        no_t.move_to([CX, c_no.card_box.get_bottom()[1] + PADY + 0.32 + no_t.height / 2, 0])
+        c_no.add(no_b, no_t)
+
+        self.at(A("k10", 0.0, 0.02), FadeIn(h6), FadeIn(c_ok, shift=UP * 0.12), run_time=0.40, sfx="ding", gain=0.42)
+        self.at(A("k10", 0.45), FadeIn(c_no, shift=UP * 0.12), run_time=0.40, sfx="thud", gain=0.45)
+        self.clear(E("k10", 0.12), [h6, c_ok, c_no], run=0.18)
+
+        # ---------- 拍 7（k11）：收成長片縮圖（＝片尾起始畫面） ----------
         es = end_state()
-        self.at(A("k7", 0.0, 0.02), FadeIn(es["hdr"]), FadeIn(es["thumb"]), run_time=0.3, sfx="pop", gain=0.35)
-        self.at(A("k7", 0.25), LaggedStart(*[FadeIn(c) for c in es["chips"]], lag_ratio=0.5), run_time=1.4, sfx="tick", gain=0.35)
-        self.at(A("k7", 0.85), FadeIn(es["ttl"]), run_time=0.35, sfx="ding", gain=0.45)
+        self.at(A("k11", 0.0, 0.02), FadeIn(es["hdr"]), FadeIn(es["thumb"]), run_time=0.30, sfx="pop", gain=0.35)
+        self.at(A("k11", 0.25), LaggedStart(*[FadeIn(c) for c in es["chips"]], lag_ratio=0.5), run_time=1.35, sfx="tick", gain=0.35)
+        self.at(A("k11", 0.80), FadeIn(es["ttl"]), run_time=0.35, sfx="ding", gain=0.45)
         self.finish()
 
 
@@ -570,26 +596,26 @@ class OutroYT(_Outro):
         A = self.A
         es = self.base()
         ry = es["ttl"].get_bottom()[1] - GAP - 0.3
-        arrow = Arrow(start=np.array([-3.0, ry, 0]), end=np.array([-3.85, -4.2, 0]), buff=0, color=C_AMBER,
-                      stroke_width=26, max_tip_length_to_length_ratio=0.32, max_stroke_width_to_length_ratio=20, tip_length=0.6)
-        arrow.label = "arrow"
+        arr = Arrow(start=np.array([-3.0, ry, 0]), end=np.array([-3.85, -4.2, 0]), buff=0, color=C_AMBER,
+                    stroke_width=26, max_tip_length_to_length_ratio=0.32, max_stroke_width_to_length_ratio=20, tip_length=0.6)
+        arr.label = "arrow"
         rel = lab(pill_badge("相關影片", C_AMBER, .22, 0.046, C_AMBER), "rel")
-        rel.move_to([-2.55 + rel.width / 2, ry, 0])   # 標籤→箭頭→左下角連成一線；字幕留在原位（ux 第 2 輪）
-        self.at(A("oy", 0.0, 0.17), GrowArrow(arrow), FadeIn(rel), Indicate(es["play"], scale_factor=1.0, color=C_AMBER),
+        rel.move_to([-2.55 + rel.width / 2, ry, 0])
+        self.at(A("oy", 0.0, 0.17), GrowArrow(arr), FadeIn(rel), Indicate(es["play"], scale_factor=1.0, color=C_AMBER),
                 run_time=0.45, sfx="pop", gain=0.5)
-        d = (arrow.get_end() - arrow.get_start())
+        d = (arr.get_end() - arr.get_start())
         d = d / np.linalg.norm(d) * 0.09
         t = A("oy", 0.0, 0.66)
         end = self.seg["duration"]
         while t + 0.5 < end - 0.05:
-            self.at(t, arrow.animate(rate_func=there_and_back).shift(-d), run_time=0.5)
+            self.at(t, arr.animate(rate_func=there_and_back).shift(-d), run_time=0.5)
             t += 0.58
         self.finish()
 
 
 class OutroSocial(_Outro):
     SEG = "outro_social"
-    FADE_TTL = True          # 社群版連「完整動畫・片長」一起讓位給搜尋列
+    FADE_TTL = True
 
     def construct(self):
         A = self.A
@@ -600,15 +626,14 @@ class OutroSocial(_Outro):
         mag = VGroup(Circle(radius=0.17).set_stroke("#0F172A", 5), Line(ORIGIN, np.array([0.16, -0.16, 0])).set_stroke("#0F172A", 6)
                      .shift(np.array([0.17, -0.17, 0]))).scale(0.8)
         mag.move_to([bar.get_left()[0] + PADX + 0.12 + mag.width / 2, bar.get_y(), 0])
-        yt = Text("YouTube", font=FONT, weight=BOLD, font_size=fs(0.036), color="#64748B").next_to(mag, RIGHT, buff=0.22)
         q = Text("DataSci Ocean", font=FONT, weight=BOLD, font_size=fs(0.046), color="#0F172A").next_to(mag, RIGHT, buff=0.3)
-        mag.nocheck = True       # 搜尋列整組長出來時，放大鏡和框一起縮放，過程中內距必然小於門檻（靜止後內距正常）
-        sbar = Group(bar, mag)     # ux 第 2 輪：右側小 logo 手機上看不清，拿掉
+        mag.nocheck = True
+        sbar = Group(bar, mag)
         sbar.card_box = bar
         sbar.label = "searchbar"
         com = lab(pill_badge("完整動畫連結 → 留言區", C_AMBER, .22, 0.040, C_AMBER), "comment")
-        com.move_to([CX, bar.get_bottom()[1] - 0.34 + 0.0 - com.height / 2, 0])
-        self.at(A("os", 0.0, 0.17), GrowFromCenter(sbar), run_time=0.3, sfx="pop", gain=0.45)   # 淡入的半透明白條像空膠囊殘影，改成長出來
+        com.move_to([CX, bar.get_bottom()[1] - 0.34 - com.height / 2, 0])
+        self.at(A("os", 0.0, 0.17), GrowFromCenter(sbar), run_time=0.3, sfx="pop", gain=0.45)
         sbar.add(q)
         self.at(A("os", 0.2), AddTextLetterByLetter(q), run_time=0.7, sfx="tick", gain=0.35)
         self.at(A("os", 0.62), FadeIn(com), Indicate(es["play"], scale_factor=1.0, color=C_AMBER), run_time=0.4, sfx="ding", gain=0.5)

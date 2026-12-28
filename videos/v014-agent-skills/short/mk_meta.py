@@ -11,44 +11,56 @@ LONG = ""        # 例：https://youtu.be/xxxx（尚未上傳）
 YT = ""
 TL = json.loads((H / "timeline.json").read_text())
 MIN = round(json.loads((H.parent / "timeline.json").read_text())["duration"] / 60)
-TITLE = "幫 AI 寫規則檔，其實不是教知識，是釘住順序"
+TITLE = "寫 SKILL.md 真的有用嗎？治得好粗心，治不好判斷力"
 LT = json.loads((H.parent / "upload.json").read_text())["title"]
 link = LONG or "（長片上傳後補連結）"
 up = {
     "video": f"out/{V}/short/short-yt.mp4", "title": f"{TITLE} #Shorts",
-    "description": f"""幫 AI 寫工作規則檔（SKILL.md），很多人以為在教它新知識，其實它多半不是不懂，是步驟順序搞錯。
-真實結帳案例：要查使用者、設定、個人檔案三樣資料，得先拿到使用者才能查個人檔案。直接塞舊紀錄給 AI，它等前兩個都回來才往下查，花 915 毫秒超時（上限 800 毫秒）；整理成 Skill 給它，拿到使用者立刻往下查，約 712 毫秒過關。兩版都會同時查，在我們看來，它缺的不是語法知識，是把順序釘住。
-論文拆了 528 組紀錄（同一套 Codex、LLM 標註）也發現：靠補知識的只佔 4.5%，超過六成五（65.7%）都是靠釘住步驟。
+    "description": f"""現在很多人用 AI 寫程式，流行寫一份叫 Skill（SKILL.md）的工作說明書，以為規則寫清楚，AI 就不會犯錯。
+論文《Demystifying Agent Skills》在終端機與工具操作任務上實測對照「什麼都不給」vs「給 Skill」，從失敗紀錄裡可以看到兩種完全不同的錯：
+・粗心失誤大幅下降：環境沒弄好 5.3% → 0.2%（幾乎消失）、輸出格式不符 7.4% → 3.2%（減半以上）。
+・當下判斷幾乎沒動：演算法邏輯寫錯 8.3% → 7.4%；就算 Skill 模板裡本來就有 Verify 段落，只做靜態檢查、沒實際跑過也只從 12.5% → 11.7%。
+背後原因：528 組對照紀錄（同一套 Codex 加 GPT-5.3-Codex、LLM 裁判標註）拆解顯示，靠「補新知識」幫忙的只有 4.5%，超過六成五（65.7%）靠的是「把固定步驟釘死」。所以 Skill 治得好粗心，治不好判斷力。
 
 ▶ 完整 {MIN} 分鐘動畫（{LT}）：
 {link}
 
+原始論文：Demystifying Agent Skills: Why They Work-Until They Don't（arXiv 2608.14036）
+
 #Shorts #AIAgent #AgentSkill #SKILLmd #LLM #DataSciOcean""",
     "language": "zh-TW", "category_id": 28,
-    "tags": ["Shorts", "AI Agent", "Agent Skill", "SKILL.md", "Codex", "LLM", "DataSci Ocean"],
+    "tags": ["Shorts", "AI Agent", "Agent Skill", "SKILL.md", "Demystifying Agent Skills", "LLM", "DataSci Ocean"],
     "contains_synthetic_media": False, "long_video_url": LONG,
     "related_video_note": "長片排程公開後，請在 YouTube Studio 把這支 Short 的「相關影片」設為 v014 長片（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）；長片還是私人時選單裡找不到",
 }
 ho = {
     "schema_version": 1, "video_id": V, "title": TITLE, "mp4_path": f"out/{V}/short/short-social.mp4",
     "duration_sec": round(TL["totals"]["outro_social"], 2), "long_video_url": LONG, "yt_short_url": YT,
-    "ig_caption": f"""幫 AI 寫工作規則檔（SKILL.md），以為在教它新知識？其實它多半不是不懂，是順序搞錯。
+    "ig_caption": f"""寫一份 SKILL.md 工作說明書給 AI，它就不會再犯錯嗎？
 
-真實結帳案例：要查使用者、設定、個人檔案，得先拿到使用者才能查個人檔案。
-直接塞舊紀錄給 AI，它傻等前兩個都回來才往下查，915 毫秒超時；
-整理成 Skill 給它，拿到使用者立刻往下查，約 712 毫秒過關。
-兩版其實都會同時查，在我們看來，它缺的不是語法知識，是把順序釘住。
+論文《Demystifying Agent Skills》拿終端機與工具操作任務做實測，對照「什麼都不給」vs「給 Skill」，從失敗紀錄裡可以看到兩種完全不同的錯：
 
-528 組紀錄（LLM 裁判標註）裡，靠補知識只佔 4.5%，超過六成五（65.7%）都是靠釘住步驟。
+✅ 治得好「粗心」：
+・環境沒弄好：5.3% → 0.2%（幾乎消失）
+・輸出格式不符：7.4% → 3.2%（少了一半以上）
 
-你也在幫 AI 寫規則檔嗎？完整 {MIN} 分鐘動畫拆解它何時有用、何時幫倒忙，在 YouTube 搜尋「DataSci Ocean Agent Skill」。
+❌ 治不好「當下判斷」：
+・演算法邏輯寫錯：8.3% → 7.4%（幾乎沒動）
+・模板裡本來就有 Verify 段落，只做靜態檢查、沒實際跑過仍只從 12.5% → 11.7%
 
-#AIAgent #AgentSkill #CodingAgent #LLM #AI #DataSciOcean""",
-    "threads_text": """幫 AI 寫工作規則檔（SKILL.md），以為在教它新知識？其實它多半不是不懂，是順序搞錯。
+為什麼會這樣？研究把 528 組對照紀錄（Codex + GPT-5.3-Codex，LLM 裁判標註）拆開來看：真正靠「補新知識」幫上忙的只有 4.5%，超過六成五（65.7%）靠的其實是「把固定步驟釘死」。
 
-真實結帳案例：兩版都會同時查，直接塞舊紀錄卻傻等，915 毫秒超時；整理成 Skill 拿到使用者立刻往下查，約 712 毫秒過關。
+固定步驟寫死很有用，但要 AI 自己判斷對不對，光靠說明書不夠。
 
-528 組紀錄（LLM 標註）裡，靠補知識只有 4.5%，超過六成五（65.7%）都是靠釘住步驟。""",
+想知道這篇論文完整拆解了哪些實驗、怎麼挑案例寫 Skill 才不會越寫越糟？完整 {MIN} 分鐘動畫在 YouTube 搜尋「DataSci Ocean Agent Skill」（連結放留言區／主頁）。
+
+#AIAgent #AgentSkill #SKILLmd #CodingAgent #LLM #AI #DataSciOcean""",
+    "threads_text": """寫一份 SKILL.md 給 AI，它就不會犯錯嗎？論文《Demystifying Agent Skills》拿終端機任務實測，結果反差超大：
+
+✅ 粗心幾乎消失：環境失誤 5.3%→0.2%、格式不符 7.4%→3.2%
+❌ 判斷力幾乎沒動：演算法錯 8.3%→7.4%、有 Verify 段落沒實際跑過仍是 12.5%→11.7%
+
+因為 528 組對照（LLM 標註）裡，靠補新知識只有 4.5%，65.7% 是靠把固定步驟釘死。Skill 治得好粗心，治不好判斷力。""",
     "threads_reply_text": f"完整 {MIN} 分鐘動畫解說（{LT}）：\n{link}",
     "created_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
 }
