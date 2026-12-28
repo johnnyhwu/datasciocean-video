@@ -56,29 +56,30 @@ def sc01(k):
     out = [rock_bg(C_SKILL, P(-3, 1), 1)]
     if S.at("h1"):
         out += [skill_doc(P(-2.7, .1), 1.45, 4), climber(P(3.9, -.6), 1.35, "happy", "hold", flip=True), books(P(1.35, -1.6), 5, 1.05)]
-    elif S.span("h2", "h4"):
+    elif S.at("h2"):
+        out += [skill_doc(P(-3.1, .1), 1.35, 4), books(P(0.4, -1.55), 6, 1.15), lbl("新知識", P(0.4, 1.75), C_KNOW, .052), climber(P(4.1, -.6), 1.3, "think", "hold", flip=True)]
+    elif S.span("h3", "h5"):
         base = -1.52
         out.append(quiet(Line(P(-4.6, base), P(4.6, base)).set_stroke(ROCK_E, 4)))
-        out.append(tower(P(-2.4, base), 65.7, C_SKILL, 3.65, 2.3) if S.at("h4") else tower(P(-2.4, base), 65.7, C_SKILL, 3.65, 2.3, ghost=True))
-        if S.at("h4"):
+        out.append(tower(P(-2.4, base), 65.7, C_SKILL, 3.65, 2.3) if S.at("h5") else tower(P(-2.4, base), 65.7, C_SKILL, 3.65, 2.3, ghost=True))
+        if S.at("h5"):
             out += [big("65.7%", P(-2.4, 2.63), C_SKILL, .085), lbl("固定步驟", P(-2.4, base - .42), C_WHITE, .048)]
         else:
-            out.append(big("？", P(-2.4, -.04), GREY, .11))
-        out += [tower(P(2.4, base), 4.5, C_KNOW, 3.65, 2.3), big("4.5%", P(2.4, base + 1.0), C_KNOW, .10), lbl("補知識", P(2.4, base - .42), C_WHITE, .048)]
-        if S.on("h3"):
-            out.append(foot("528 組配對・LLM 裁判標註"))
-    elif S.at("h5"):
+            out.append(big("？", P(-2.4, .45), GREY, .11))
+        if S.on("h4"):
+            out += [tower(P(2.4, base), 4.5, C_KNOW, 3.65, 2.3), big("4.5%", P(2.4, base + 1.0), C_KNOW, .10), lbl("補知識", P(2.4, base - .42), C_WHITE, .048)]
+        else:
+            out += [tower(P(2.4, base), 4.5, C_KNOW, 3.65, 2.3, ghost=True), big("？", P(2.4, .45), GREY, .11)]
+        out.append(foot("528 組配對・LLM 裁判標註"))
+    elif S.at("h6"):
         out += [filling(peg_wall(P(0, -.25), 100, 20, 1.22, h=4.0)), pill("5 個 → 100 個", C_SKILL, P(0, 2.45), .052)]
-    elif S.span("h6", "h7"):
+    elif S.at("h7"):
         base = -1.8
         out.append(quiet(Line(P(-4.8, base), P(4.8, base)).set_stroke(ROCK_E, 4)))
-        for x, t, a, bb, c in ((0 if S.at("h6") else -2.5, "選準率", 29.6, 3.3, C_RED), (2.5, "成功率", 36.4, 39.3, "#A8BCD6"))[:1 if S.at("h6") else 2]:
+        for x, t, a, bb, c in ((-2.5, "選準率", 29.6, 3.3, C_RED), (2.5, "成功率", 36.4, 39.3, "#A8BCD6")):
             col = VGroup(vb(x - .7, base, a, .085, GREY, 1.15), vb(x + .7, base, bb, .085, c, 1.15), T("5 個", .040, C_SUB).move_to(P(x - .7, base - .32)), T("100 個", .040, C_SUB).move_to(P(x + .7, base - .32)), B(t, .052, C_WHITE).move_to(P(x, base - .95)))
-            if c == C_RED:
-                col.add(B("約 1／9", .046, C_RED).move_to(P(x + .95, base + 3.3 * .085 + .46)))
             out.append(trav(col))
-        if S.at("h7"):
-            out.append(big("為什麼？", P(-.6, 1.9), C_AMBER, .068))
+        out.append(big("為什麼？", P(-.2, 1.9), C_AMBER, .068))
     else:
         out += [quiet(Line(P(-5.6, -1.9), P(5.6, -1.9)).set_stroke(ROCK_E, 4)),
                 climber(P(-4.3, -.55), 1.0, "happy", "hold"), skill_doc(P(-2.45, -.45), .72, 3, title=False),
@@ -642,10 +643,10 @@ def sc07(k):
         m1.add(climber(m1.peak + P(.05, .78), .6, "happy", "stand"))
         out += [quiet(VGroup(Polygon(m1.peak + P(.05, 1.15), P(-5.2, -1.68), P(0, -1.68)).set_fill("#FFF7DA", .07).set_stroke(width=0))), m1,
                 *([VGroup(fade(m2, .4), fog(3.7, -.65))] if S.on("g17") else [])]
-        t = "同一套 Codex" if S.at("g16") else "同一批題目"
+        t = "非盲測裁判" if S.at("g16") else "同一批題目"
         out.append(lbl(t, P(-2.6, -2.08), C_WHITE, .050))
         if S.at("g16"):
-            out += [judge(P(3.3, .05), 1.3), lbl("LLM 標註", P(3.3, -1.95), C_WHITE, .050), foot("528 組應都來自同一套 Codex・裁判不是盲測")]
+            out += [judge(P(3.3, .05), 1.3), lbl("LLM 標註", P(3.3, -1.95), C_WHITE, .050), foot("528 組（Codex 設定）・未全數人工複核")]
         if S.on("g17"):
             out.append(quiet(VGroup(CurvedArrow(P(-4.7, .1), P(-3.3, 1.5), angle=-1.3, tip_length=.22), CurvedArrow(P(-1.6, 1.35), P(-.5, -.3), angle=-1.1, tip_length=.22)).set_color(C_SKILL).set_stroke(width=6)))
         if S.at("g18"):

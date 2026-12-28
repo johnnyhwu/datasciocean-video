@@ -318,8 +318,8 @@ def m_spin(frac=.3, rt=1.6):
 
 
 MOTIONS = {
-    "h1": both(m_pulse("SKILL.md", .3), m_hop(.7)), "h2": m_pulse("4.5%", .75, 1.2), "h3": m_pulse("？", .55, 1.3), "h4": both(m_pulse("65.7%", .35, 1.15), m_pulse("固定步驟", .8, 1.15)),
-    "h5": m_pulse("100個", .75, 1.12), "h6": both(m_pulse("3.3%", .35, 1.2), m_pulse("39.3%", .8, 1.2)), "h8": both(m_hop(.35), m_hop(.7, i=1)),
+    "h1": both(m_pulse("SKILL.md", .3), m_hop(.7)), "h2": m_pulse("新知識", .55, 1.15), "h3": m_pulse("？", .55, 1.25), "h4": m_pulse("4.5%", .75, 1.2),
+    "h5": both(m_pulse("65.7%", .35, 1.15), m_pulse("固定步驟", .8, 1.15)), "h6": m_pulse("5個→100個", .75, 1.12), "h8": both(m_hop(.35), m_hop(.7, i=1)),
     "b1": m_hop(.6), "b2": m_hop(.65, 2), "b4": m_shake(.6), "b8": both(m_pulse("Workflowmemory", .35), m_pulse("Workflowmemory", .8, 1.06)), "b10": m_hop(.75, i=2),
     "b11": m_pulse("SKILL.md", .7), "b12": m_hop(.65), "b14": m_pulse("只差包裝", .7), "b15": m_pulse("＝", .6, 1.3), "b16": m_all(.45),
     "b17": m_pulse("驗證程式", .65), "b18": both(m_nudge("我做完了", .3, UP * .2), m_shake(.7)),
@@ -351,10 +351,8 @@ MOTIONS = {
     "g20": both(m_hop(.4), m_hop(.4, i=1)), "g21": both(m_pulse("行為差在哪", .6, 1.12), m_hop(.8)),
     "r3": m_pulse("釘住步驟", .7, 1.12), "r5": m_pulse("治粗心", .6, 1.12), "r6": m_pulse("run-tests", .6, 1.1), "r7": m_pulse("從成功寫起", .6, 1.1),
     # 對齊定稿句（motion_check.py 檢查）
-    "h5": m_pulse("5個→100個", .75, 1.12),
-    "h6": m_pulse("選準率", .7, 1.15),
-    "h7": m_pulse("成功率", .4, 1.15),
-    "h9": both(m_hop(.35), m_hop(.745, i=1)),
+    "h7": both(m_pulse("選準率", .3, 1.12), m_pulse("成功率", .65, 1.15), m_pulse("為什麼？", .85, 1.15)),
+    "h9": both(m_hop(.35), m_hop(.82, i=1)),
     "b3": m_pulse("Agent", .3, 1.15),
     "b5": m_pulse("Raw", .35, 1.15),
     "b6": m_hop(.6),
@@ -399,9 +397,9 @@ MOTIONS = {
     "r4": m_hop(.6),
     "r8": m_pulse("先合併太像的", .6, 1.12),
 }
-SLOW = {k: 1.6 for k in "h4 h6 b10 c5 c7 c14 c16 c23 c27 d4 d8 d16 e5 e6 e8 e10 e11 e17 e18 e20 f4 f6 f8 f9 f12 f14 f20 g6 g7 g12 g14 g20 g21 r4".split()} | {"h5": 3.6, "f1": 4.2}
+SLOW = {k: 1.6 for k in "h5 h7 b10 c5 c7 c14 c16 c23 c27 d4 d8 d16 e5 e6 e8 e10 e11 e17 e18 e20 f4 f6 f8 f9 f12 f14 f20 g6 g7 g12 g14 g20 g21 r4".split()} | {"h6": 3.6, "f1": 4.2}
 SFX = {
-    "h2": ("pop", .35), "h4": ("ding", .4), "h5": ("tick", .35), "h6": ("scratch", .35), "h9": ("pop", .35),
+    "h4": ("pop", .35), "h5": ("ding", .4), "h6": ("tick", .35), "h7": ("scratch", .35), "h9": ("pop", .35),
     "b6": ("slide", .35), "b9": ("pop", .35), "b10": ("ding", .35), "b14": ("click", .35), "b18": ("thud", .4),
     "c3": ("thud", .35), "c5": ("tick", .4), "c6": ("click", .45), "c11": ("click", .35), "c14": ("thud", .45), "c16": ("ding", .4), "c19": ("click", .35),
     "c23": ("pop", .4), "c27": ("ding", .4), "c33": ("scratch", .35), "d4": ("thud", .4), "d8": ("tick", .4), "d11": ("ding", .35), "d13": ("thud", .35), "d16": ("thud", .35),

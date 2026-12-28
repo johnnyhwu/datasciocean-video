@@ -11,13 +11,14 @@ LONG = ""        # 例：https://youtu.be/xxxx（尚未上傳）
 YT = ""
 TL = json.loads((H / "timeline.json").read_text())
 MIN = round(json.loads((H.parent / "timeline.json").read_text())["duration"] / 60)
-TITLE = "寫 SKILL.md 教 AI 新知識？只有 4.5% 靠這個"
+TITLE = "幫 AI 寫規則檔，其實不是教知識，是釘住順序"
 LT = json.loads((H.parent / "upload.json").read_text())["title"]
 link = LONG or "（長片上傳後補連結）"
 up = {
     "video": f"out/{V}/short/short-yt.mp4", "title": f"{TITLE} #Shorts",
-    "description": f"""很多人寫 SKILL.md 想教 AI 新知識，可是 528 組執行紀錄由 LLM 裁判標下來，真正靠補知識幫上忙的只有 4.5%；最大宗的 65.7%，是把步驟釘住。
-真實案例：React 結帳要問三個服務。直接塞舊紀錄的那版，等兩個都回來才往下查，915 毫秒，超過 800 毫秒上限；給 Skill 的那版，使用者一回來就查，大約 712 毫秒，測試全過。兩版都會用同時跑的語法，在我們看來，差在順序。
+    "description": f"""幫 AI 寫工作規則檔（SKILL.md），很多人以為在教它新知識，其實它多半不是不懂，是步驟順序搞錯。
+真實結帳案例：要查使用者、設定、個人檔案三樣資料，得先拿到使用者才能查個人檔案。直接塞舊紀錄給 AI，它等前兩個都回來才往下查，花 915 毫秒超時（上限 800 毫秒）；整理成 Skill 給它，拿到使用者立刻往下查，約 712 毫秒過關。兩版都會同時查，在我們看來，它缺的不是語法知識，是把順序釘住。
+論文拆了 528 組紀錄（同一套 Codex、LLM 標註）也發現：靠補知識的只佔 4.5%，超過六成五（65.7%）都是靠釘住步驟。
 
 ▶ 完整 {MIN} 分鐘動畫（{LT}）：
 {link}
@@ -31,20 +32,23 @@ up = {
 ho = {
     "schema_version": 1, "video_id": V, "title": TITLE, "mp4_path": f"out/{V}/short/short-social.mp4",
     "duration_sec": round(TL["totals"]["outro_social"], 2), "long_video_url": LONG, "yt_short_url": YT,
-    "ig_caption": f"""很多人寫 SKILL.md 想教 AI 新知識，真正靠補知識幫上忙的，只有 4.5%。
+    "ig_caption": f"""幫 AI 寫工作規則檔（SKILL.md），以為在教它新知識？其實它多半不是不懂，是順序搞錯。
 
-528 組執行紀錄由 LLM 裁判標下來，最大宗的 65.7%，是把步驟釘住：先做什麼、什麼順序、中間檢查什麼。
+真實結帳案例：要查使用者、設定、個人檔案，得先拿到使用者才能查個人檔案。
+直接塞舊紀錄給 AI，它傻等前兩個都回來才往下查，915 毫秒超時；
+整理成 Skill 給它，拿到使用者立刻往下查，約 712 毫秒過關。
+兩版其實都會同時查，在我們看來，它缺的不是語法知識，是把順序釘住。
 
-真實案例：React 結帳要問三個服務。塞舊紀錄的那版等兩個都回來才往下查，915 毫秒超過上限；給 Skill 的那版，使用者一回來就查，約 712 毫秒，測試全過。兩版都會用同時跑的語法，在我們看來，差在順序。
+528 組紀錄（LLM 裁判標註）裡，靠補知識只佔 4.5%，超過六成五（65.7%）都是靠釘住步驟。
 
-那有 Skill，真的贏過什麼都不給嗎？完整 {MIN} 分鐘動畫在 YouTube 搜尋「DataSci Ocean Agent Skill」。
+你也在幫 AI 寫規則檔嗎？完整 {MIN} 分鐘動畫拆解它何時有用、何時幫倒忙，在 YouTube 搜尋「DataSci Ocean Agent Skill」。
 
 #AIAgent #AgentSkill #CodingAgent #LLM #AI #DataSciOcean""",
-    "threads_text": """很多人寫 SKILL.md 想教 AI 新知識，真正靠補知識幫上忙的，只有 4.5%。
+    "threads_text": """幫 AI 寫工作規則檔（SKILL.md），以為在教它新知識？其實它多半不是不懂，是順序搞錯。
 
-528 組執行紀錄由 LLM 裁判標下來，最大宗的 65.7%，是把步驟釘住。
+真實結帳案例：兩版都會同時查，直接塞舊紀錄卻傻等，915 毫秒超時；整理成 Skill 拿到使用者立刻往下查，約 712 毫秒過關。
 
-同一題 React 結帳，兩版都會用同時跑的語法，一版 915 毫秒超過上限，一版約 712 毫秒過關。在我們看來，差在順序。""",
+528 組紀錄（LLM 標註）裡，靠補知識只有 4.5%，超過六成五（65.7%）都是靠釘住步驟。""",
     "threads_reply_text": f"完整 {MIN} 分鐘動畫解說（{LT}）：\n{link}",
     "created_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
 }

@@ -207,8 +207,8 @@ def cmd_keyframes(a):
     kd.mkdir(parents=True, exist_ok=True)
     main = T["segments"]["main"]
     sents = main["sentences"]
-    trans = [s["end"] + 0.06 + 0.14 for s in sents[:-1]
-             if s["id"] in ("k2", "k3", "k6")]          # 換場：淡出進行到一半（scenes.py 的 clear 點）
+    trans = [s["end"] + 0.14 + 0.09 for s in sents[:-1]
+             if s["id"] in ("k1", "k2", "k5", "k6")]          # 換場：淡出進行到一半（scenes.py 的 clear 點）
     n = 0
     for seg, name in FINAL.items():
         tot = main["duration"] + T["segments"][seg]["duration"]

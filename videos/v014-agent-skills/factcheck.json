@@ -1,20 +1,16 @@
 {
  "sentences": {
   "h1": {
-   "tag": "card_claim",
-   "refs": [
-    "agent-skill-procedural-anchor#c2"
-   ],
+   "tag": "framing",
+   "refs": [],
    "verdict": "pass",
-   "note": ""
+   "note": "開場業界普遍現象與痛點提問，未捏造數據或扭曲論文結論"
   },
   "h2": {
-   "tag": "card_claim",
-   "refs": [
-    "agent-skill-procedural-anchor#c4"
-   ],
+   "tag": "framing",
+   "refs": [],
    "verdict": "pass",
-   "note": ""
+   "note": "承接 h1 的常見直覺鋪陳"
   },
   "h3": {
    "tag": "card_claim",
@@ -23,54 +19,53 @@
     "agent-skill-fixes-slips-not-judgment#c3"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "528 組對應同任務三條件配對；LLM 標註／非盲測等結論性限定於 c21、g16 口語交代"
   },
   "h4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": "忠實對應「補充缺少的領域知識只佔 4.5%」"
+  },
+  "h5": {
    "tag": "card_claim",
    "refs": [
     "agent-skill-procedural-anchor#c1",
     "agent-skill-procedural-anchor#c4"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "65.7% > 65%，「超過六成五」準確且補出精確數字"
   },
-  "h5": {
+  "h6": {
    "tag": "card_claim",
    "refs": [
     "agent-skill-library-precision-vs-success#c2"
    ],
    "verdict": "pass",
-   "note": ""
-  },
-  "h6": {
-   "tag": "card_claim",
-   "refs": [
-    "agent-skill-library-precision-vs-success#c3",
-    "agent-skill-library-precision-vs-success#c4"
-   ],
-   "verdict": "pass",
-   "note": "3.3／29.6＝0.111，已講明是「原本的大約九分之一」"
+   "note": "5 到 100 忠實對應卡上庫大小範圍"
   },
   "h7": {
    "tag": "card_claim",
    "refs": [
     "agent-skill-library-precision-vs-success#c4",
-    "agent-skill-library-precision-vs-success#c1"
+    "agent-skill-library-precision-vs-success#c5"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "「翻出一堆不相關的，成功率卻幾乎沒掉」保守對應 c5 與 c4（36.4% → 39.3%）"
   },
   "h8": {
    "tag": "framing",
    "refs": [],
    "verdict": "pass",
-   "note": ""
+   "note": "開場核心提問，未作實驗斷言"
   },
   "h9": {
    "tag": "framing",
    "refs": [],
    "verdict": "pass",
-   "note": ""
+   "note": "轉場與懸念鋪陳"
   },
   "b1": {
    "tag": "fixed_line",
@@ -121,7 +116,7 @@
     "agent-skill-procedural-anchor#c3"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "忠實對應「清理過的執行紀錄，直接附進指令」"
   },
   "b8": {
    "tag": "card_claim",
@@ -301,7 +296,7 @@
     "agent-skill-procedural-anchor#c7"
    ],
    "verdict": "pass",
-   "note": "「改成同時查」由「等使用者和設定都回來」與「也用了 Promise.all」推得"
+   "note": "對應原文「把使用者和設定改成平行」與「也用了 Promise.all」"
   },
   "c13": {
    "tag": "card_claim",
@@ -333,7 +328,7 @@
     "agent-skill-procedural-anchor#c6"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "保留「平均大約 712 毫秒」，忠實對應原文"
   },
   "c17": {
    "tag": "card_claim",
@@ -386,7 +381,7 @@
     "agent-skill-procedural-anchor#c4"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "65.7%、4.5%、約 14.6 倍皆直接出自卡上原文"
   },
   "c24": {
    "tag": "card_claim",
@@ -970,7 +965,7 @@
     "agent-skill-library-precision-vs-success#c9"
    ],
    "verdict": "pass",
-   "note": "明確區分真實執行與離線語意比對"
+   "note": "明確區分真實執行與離線語意比對（embedding 檢索）"
   },
   "f18": {
    "tag": "card_claim",
@@ -1039,7 +1034,7 @@
     "agent-skill-gain-vs-raw-uncertain#c4"
    ],
    "verdict": "pass",
-   "note": "對應「達到顯著」"
+   "note": "白話對應「達到顯著」（95% 信賴區間不含 0）"
   },
   "g6": {
    "tag": "card_claim",
@@ -1055,7 +1050,7 @@
     "agent-skill-gain-vs-raw-uncertain#c5"
    ],
    "verdict": "pass",
-   "note": ""
+   "note": "忠實對應「95% 信賴區間 −2.27 到 +7.95，跨過 0，不顯著」"
   },
   "g8": {
    "tag": "card_claim",
@@ -2356,7 +2351,7 @@
    "tag": "framing",
    "refs": [],
    "verdict": "pass",
-   "note": ""
+   "note": "h7 新增畫面字"
   },
   "等全部": {
    "tag": "card_claim",
