@@ -79,6 +79,7 @@
 | 做影片（任何步驟） | `.agents/skills/make-video/SKILL.md`，它再指到各步驟的 skill |
 | 做衍生 Short（長片定案後） | `.agents/skills/make-short/SKILL.md` |
 | 成效追蹤、回顧、修改規則 | `.agents/skills/retrospective/SKILL.md`；改進實驗登記與驗收 `state/experiments.md` |
+| 批次修已公開影片的說明欄（先得到使用者同意） | `lib/fix_descriptions.py` 開頭說明：`--backup` → 預演 → `--confirm`，並在 `state/experiments.md` 登記 |
 | 品質標竿、歷史範例、頻道識別 | `docs/quality-benchmarks.md` |
 | 工作原則完整版、子代理派法 | `docs/working-principles.md` |
 | 卡的格式、怎麼用卡 | `rules/card-format.md`；錨點寫法 `rules/from-social-media/anchor-writing-rules.md` |
@@ -98,13 +99,13 @@ concept-wiki/     submodule，唯讀
 config/           style.json、voice.json、zh-cn-terms.yaml
 rules/            卡格式、語速、固定句、發音、外部規則；from-social-media/、from-podcast/ 寫稿參考
 lib/              kit.py（Manim 工具箱）、state.py、tts_gemini.py、timeline.py、render.py（含 Blender 片段剪入／降級）、mix.py、upload.py、
-                  short_upload.py、analytics.py…；checks/（claims、fonts、humanizer、sheet、seams、frames、filmstrip、stt、fingerprint、uxpack、board）；test_*.py
+                  short_upload.py、analytics.py、fix_descriptions.py（批次修舊片說明欄）…；checks/（claims、fonts、humanizer、sheet、seams、frames、filmstrip、stt、fingerprint、uxpack、board）；test_*.py
 assets/           fonts/（OFL）、brand/、music-library.yaml、sfx-library.yaml；music/、sfx/、voice/ 不進 git
 secrets/          YouTube OAuth（不進 git，不讀出）
 videos/<id>/      文字產物：state.json、plan.md、design.md、prose.md（v3）、script.json、factcheck.json、timeline.json、world.py、board.py、
                   scenes.py、thumb.py、review/、upload.json、publish-receipt.json、short/handoff.json（可選 short-2/）、d7.json、d28.json
 out/<id>/         音檔、渲染、成片、blender/（選用 3D 片段與縮圖）、short/（不進 git）
-state/            inventory.md、performance.md／.json（供根目錄 analytics）、experiments.md（改進實驗與驗收）；cards.yaml 首次 `state.py card` 時產生
+state/            inventory.md、performance.md／.json（供根目錄 analytics）、experiments.md（改進實驗與驗收）、ops/（線上批次改動的改前備份與明細）；cards.yaml 首次 `state.py card` 時產生
 docs/             quality-benchmarks、working-principles、setup、voice-recording、youtube-upload、mascot/
 ```
 
