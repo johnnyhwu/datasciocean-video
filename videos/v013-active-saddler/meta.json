@@ -1,0 +1,24 @@
+{
+ "video_id": "v013-active-saddler",
+ "title": "讓 AI 修 Agent：每個補丁貴 45%，修到同分卻從 1,360 砍到 298 美元",
+ "long": {
+  "youtube_id": "bB8npnCwCiI",
+  "url": "https://youtu.be/bB8npnCwCiI",
+  "duration": "13:04",
+  "privacy": "private",
+  "scheduled_at": "2027-01-01T09:00+08:00"
+ },
+ "short": {
+  "youtube_id": "FR1K-cvyTiM",
+  "url": "https://youtube.com/shorts/FR1K-cvyTiM",
+  "duration_sec": 54.63,
+  "privacy": "private",
+  "scheduled_at": "2027-01-02T09:00+08:00",
+  "related_video": "待長片 2027-01-01 公開後於 Studio 綁定"
+ },
+ "blog_url": "https://datasciocean.com/paper-intro/active-saddler/",
+ "approved_at": "2026-12-28",
+ "d7": "2027-01-08",
+ "d28": "2027-01-29",
+ "tts_cost_usd": 0.182
+}
