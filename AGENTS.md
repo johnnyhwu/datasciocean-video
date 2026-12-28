@@ -74,6 +74,8 @@
 | 用 3D（Blender、`ThreeDScene`） | `.agents/skills/animate/references/3d.md` |
 | 成效追蹤、回顧、修改規則 | `.agents/skills/retrospective/SKILL.md`、`state/experiments.md` |
 | 批次修已公開影片的說明欄（先得到使用者同意） | `lib/fix_descriptions.py` 開頭說明 |
+| 重包裝已公開影片的標題與縮圖（先得到使用者同意） | `lib/repackage.py` 開頭說明 |
+| 查題目有沒有人搜（選題必做） | `select-topic` 的「需求四題」、`lib/demand.py` |
 | 頻道識別、參考哪支舊片 | `docs/quality-benchmarks.md` |
 | 卡的格式與錨點寫法 | `rules/card-format.md`、`rules/from-social-media/anchor-writing-rules.md` |
 | 片長字數、固定句、發音 | `rules/speech-rate.md`、`rules/fixed-lines.md`、`rules/pronunciation.md` |
@@ -92,7 +94,7 @@
 concept-wiki/     submodule，唯讀
 config/           style.json、voice.json（TTS 模型、參考錄音與參數）、zh-cn-terms.yaml
 rules/ docs/      見上表
-lib/              kit.py（Manim 工具箱）、state、tts（VoxCPM2）、timeline、render、mix、package、upload、short_upload、analytics、cleanup…；
+lib/              kit.py（Manim 工具箱）、state、tts（VoxCPM2）、timeline、render、mix、package、upload、short_upload、analytics、demand（選題需求）、fix_descriptions／repackage（已公開影片）、cleanup…；
                   checks/（claims、fonts、humanizer、sheet、seams、frames、filmstrip、stt、fingerprint、uxpack、board）；test_*.py
 assets/           fonts/（OFL）、brand/、music-library.yaml、sfx-library.yaml；music/、sfx/*.wav、voice/ 不進 git
 videos/<id>/      文字產物（進 git）；ID 格式 v<三位數>-<主題 slug>

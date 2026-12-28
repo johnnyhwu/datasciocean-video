@@ -52,3 +52,16 @@ class ThumbC(Scene):
         t1 = tbig("23 個工具", 96, C_WHITE).move_to(RIGHT * 3.7 + UP * 1.0)
         t2 = tbig("只用 5 個", 104, C_GREEN).move_to(RIGHT * 3.7 + DOWN * 0.8)
         self.add(wall, t1, t2)
+
+
+class ThumbD(Scene):
+    """重包裝（E6，2026-12-28）：同一個模型、同一批題目的每題花費對撞（h1～h4）。"""
+
+    def construct(self):
+        self.camera.background_color = DARK_BG
+        self.add(dark_canvas(C_RED, LEFT * 3.4))
+        self.add(tbig("成功率幾乎一樣", 104, C_WHITE).move_to(UP * 2.75))
+        for x, name, val, col, fill in ((-3.35, "Claude Code", "$0.152", C_RED, C_RED_BG), (3.35, "Pi", "$0.030", C_GREEN, C_GREEN_BG)):
+            self.add(bento_card(6.2, 4.6, stroke=col, fill=fill, fill_op=1, pos=RIGHT * x + DOWN * 1.05, stroke_w=8))
+            self.add(tbig(name, 66, C_WHITE).move_to([x, .45, 0]), tbig(val, 118, col, mono=True).move_to([x, -1.15, 0]),
+                     tbig("每題", 50, C_SUB).move_to([x, -2.6, 0]))

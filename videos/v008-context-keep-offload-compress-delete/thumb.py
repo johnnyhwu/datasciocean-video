@@ -63,3 +63,16 @@ class ThumbC(Scene):
         bins.move_to(RIGHT * 2.85 + DOWN * 0.75)
         hdr = big("留？存？壓？刪？", 96, C_WHITE).move_to(UP * 2.75 + RIGHT * 0.4)
         self.add(cl, blk, bins, hdr)
+
+
+class ThumbD(Scene):
+    """重包裝（E6，2026-12-28）：context 滿了，三個大按鈕不知道按哪個（h4、h12、p6～p10）。"""
+
+    def construct(self):
+        self.camera.background_color = DARK_BG
+        self.add(dark_canvas(C_RED, UP * 2.2))
+        full = RoundedRectangle(corner_radius=0.2, width=12.6, height=1.95).set_fill(C_RED, 1).set_stroke(C_WHITE, 6).move_to(UP * 2.35)
+        self.add(full, big("塞滿了！按哪個？", 100, C_WHITE).move_to(full))
+        for x, s, col in ((-4.3, "留", C_GREEN), (0, "壓", C_AMBER), (4.3, "刪", C_RED)):
+            b = RoundedRectangle(corner_radius=0.3, width=3.9, height=3.9).set_fill(col, 0.16).set_stroke(col, 9).move_to(RIGHT * x + DOWN * 1.3)
+            self.add(b, big(s, 200, col).move_to(b))

@@ -41,3 +41,15 @@ class Thumb(Scene):
         form = VGroup(sig, f).arrange(RIGHT, buff=.45)
         form.move_to([-2.2, -.75, 0])
         self.add(big, form)
+
+
+class ThumbD(Scene):
+    """重包裝（E6，2026-12-28）：同一份正確答案，一路排第 1、另一路沒撈到，結果被擠下去（t3～t8、t12～t13）。"""
+
+    def construct(self):
+        self.camera.background_color = BG
+        hdr = VGroup(B("正確答案", .17, TXT_STRONG), B("輸了？", .17, "#FFD45C")).arrange(RIGHT, buff=.35).move_to([0, 2.5, 0])
+        self.add(hdr)
+        for x, top, bot, col, fill in ((-3.35, "向量搜尋", "第 1 名", "#34D399", "#0C2923"), (3.35, "全文搜尋", "沒撈到", "#FF6B7B", "#2A121B")):
+            box = RoundedRectangle(corner_radius=.25, width=6.1, height=4.3).set_fill(fill, 1).set_stroke(col, 8).move_to([x, -1.15, 0])
+            self.add(box, B(top, .085, TXT_STRONG).move_to([x, .2, 0]), B(bot, .175, col).move_to([x, -1.65, 0]))

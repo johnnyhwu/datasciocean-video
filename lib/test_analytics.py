@@ -153,5 +153,36 @@ class RelatedVideoTest(Base):
         self.assertNotIn("⚠️", self.printed(analytics.show_overview, o))
 
 
+class ReachTest(unittest.TestCase):
+    HEAD = "date,channel_id,video_id,video_thumbnail_impressions,video_thumbnail_impressions_ctr\n"
+
+    def test_reissued_report_replaces_instead_of_adding(self):
+        old, new = self.HEAD + "20261201,c,A,100,0.01\n20261201,c,B,5,0\n", self.HEAD + "20261201,c,A,110,0.02\n"
+        for files in ([("t1", old), ("t2", new)], [("t2", new), ("t1", old)]):     # 和讀檔順序無關
+            rows = analytics.merge_reports(files)
+            self.assertEqual(rows[("20261201", "A")], (110.0, 0.02))
+            self.assertEqual(rows[("20261201", "B")], (5.0, 0.0))
+
+    def test_window_is_inclusive(self):
+        rows = {("20261201", "A"): (100, .01), ("20261202", "A"): (100, .03), ("20261203", "A"): (999, 1)}
+        got = analytics.reach_window(rows, date(2026, 12, 1), date(2026, 12, 2))["A"]
+        self.assertEqual(got, {"impressions": 200, "clicks": 4, "ctr": .02, "days": 2})
+
+    def test_pooled_ctr_gate(self):
+        pool = analytics.pooled_ctr([{"impressions": 1900, "clicks": 19}, {"impressions": 99, "clicks": 0}])
+        self.assertFalse(pool["enough"])
+        self.assertIn("樣本不足", analytics.fmt_ctr(pool))
+        pool = analytics.pooled_ctr([{"impressions": 1900, "clicks": 60}, {"impressions": 100, "clicks": 0}])
+        self.assertEqual((pool["enough"], pool["ctr"]), (True, .03))      # 總點擊 ÷ 總曝光，不是各片平均
+        self.assertIn("可以判讀", analytics.fmt_ctr(pool))
+        self.assertIn("樣本不足", analytics.fmt_ctr(analytics.pooled_ctr([])))
+
+    def test_wilson(self):
+        lo, hi = analytics.wilson(0, 100)
+        self.assertEqual(lo, 0)
+        self.assertAlmostEqual(hi, .037, places=3)
+        self.assertIsNone(analytics.wilson(0, 0))
+
+
 if __name__ == "__main__":
     unittest.main()

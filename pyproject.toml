@@ -28,6 +28,9 @@ dev = [
 # 渲染需要 cairo（pycairo 在 macOS 沒有 wheel）：scripts/setup.sh 會先把 cairo 裝進專案內的 .sysdeps/
 render = ["manim==0.22.1"]
 
+[tool.pytest.ini_options]
+testpaths = ["lib"]   # 不跑 concept-wiki submodule 自己的測試（唯讀，環境也不同）
+
 [tool.uv]
 cache-dir = ".uv-cache"
 default-groups = ["render", "dev"]
