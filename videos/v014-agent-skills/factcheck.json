@@ -1,0 +1,2625 @@
+{
+ "sentences": {
+  "h1": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h2": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4",
+    "agent-skill-fixes-slips-not-judgment#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1",
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c3",
+    "agent-skill-library-precision-vs-success#c4"
+   ],
+   "verdict": "pass",
+   "note": "3.3／29.6＝0.111，已講明是「原本的大約九分之一」"
+  },
+  "h7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4",
+    "agent-skill-library-precision-vs-success#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h8": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h9": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b1": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b2": {
+   "tag": "illustration",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b3": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b4": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3",
+    "agent-skill-distill-from-successes#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b6": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": "「剪過的錄影帶」對應「清理過的執行紀錄」"
+  },
+  "b9": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3",
+    "agent-skill-gain-vs-raw-uncertain#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c3": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c4": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-procedural-anchor#c1",
+    "agent-skill-procedural-anchor#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c5": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-procedural-anchor#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1",
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c8": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6",
+    "agent-skill-procedural-anchor#c7"
+   ],
+   "verdict": "pass",
+   "note": "「改成同時查」由「等使用者和設定都回來」與「也用了 Promise.all」推得"
+  },
+  "c13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c18": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c20": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c21": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4",
+    "agent-skill-fixes-slips-not-judgment#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c22": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c23": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c24": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c5"
+   ],
+   "verdict": "pass",
+   "note": "約三成＝29.8%"
+  },
+  "c25": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c26": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": "範圍已在畫面小字：26 個 Terminal-Bench 2.0 任務・Gemini CLI"
+  },
+  "c27": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": "範圍已在畫面小字"
+  },
+  "c28": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c29": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": "範圍正確；小字已標 Gemini CLI、Terminal-Bench 2.0"
+  },
+  "c30": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c31": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c10"
+   ],
+   "verdict": "pass",
+   "note": "旁白與字條都有保留"
+  },
+  "c32": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c33": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d2": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d3": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d4": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c1",
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4",
+    "agent-skill-fixes-slips-not-judgment#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": "3.2／7.4 約 43%，「少了一半以上」成立"
+  },
+  "d13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d14": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c7",
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d20": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d21": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d22": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d23": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c11"
+   ],
+   "verdict": "pass",
+   "note": "對應「10.0% 是指引被誤用或忽略」，分母已講明"
+  },
+  "d24": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d25": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d26": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e3": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e4": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-distill-from-successes#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e5": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-distill-from-successes#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e6": {
+   "tag": "illustration",
+   "refs": [
+    "agent-skill-distill-from-successes#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c3",
+    "agent-skill-distill-from-successes#c4"
+   ],
+   "verdict": "pass",
+   "note": "搭配 e10「12 場比較」與畫面小字（2 種配比×2 種 Agent×3 組考題），範圍無放大"
+  },
+  "e10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": "跨框架反例已在 e13–e15 口語交代"
+  },
+  "e12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": "忠實對應原文「不如不寫」；−7 pp 與「我們自己算的」改置畫面小字"
+  },
+  "e13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5",
+    "agent-skill-gain-vs-raw-uncertain#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5",
+    "agent-skill-gain-vs-raw-uncertain#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5",
+    "agent-skill-gain-vs-raw-uncertain#c9"
+   ],
+   "verdict": "pass",
+   "note": "62% 對 56%，「高一點」寫法保守，畫面有精確數字"
+  },
+  "e16": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c7",
+    "agent-skill-distill-from-successes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8"
+   ],
+   "verdict": "pass",
+   "note": "範圍已在畫面小字：Gemini CLI・Terminal-Bench 2.0・3 成功 2 失敗"
+  },
+  "e19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e20": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e21": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f1": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f3": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "生活比喻；5 對應實驗的庫大小"
+  },
+  "f4": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "生活比喻；100 對應實驗的庫大小"
+  },
+  "f5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2"
+   ],
+   "verdict": "pass",
+   "note": "範圍已在畫面小字：只在 SkillsBench 上測"
+  },
+  "f6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2",
+    "agent-skill-library-precision-vs-success#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4",
+    "agent-skill-library-precision-vs-success#c1"
+   ],
+   "verdict": "pass",
+   "note": "3.3／29.6＝0.111，對應原文「掉了近 9 倍」，強度合適"
+  },
+  "f9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c8"
+   ],
+   "verdict": "pass",
+   "note": "已交代是我們的看法，小字也註明論文沒有分析"
+  },
+  "f14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c8"
+   ],
+   "verdict": "pass",
+   "note": "承接 f13「在我們看來」"
+  },
+  "f15": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9",
+    "agent-skill-library-precision-vs-success#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c3",
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": "明確區分真實執行與離線語意比對"
+  },
+  "f18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": "已補「庫一變大」，小字註明庫最小→100 個"
+  },
+  "f19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": "忠實對應原文「只從 96.6% 掉到 93.2%」，畫面已標數字"
+  },
+  "f20": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f21": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "board.py 三張成績單的對照條為 50、40、56，和原文一致"
+  },
+  "g3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c4",
+    "agent-skill-fixes-slips-not-judgment#c3"
+   ],
+   "verdict": "pass",
+   "note": "已講清楚是換一筆帳，不再暗示前面各組併入"
+  },
+  "g4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c4"
+   ],
+   "verdict": "pass",
+   "note": "對應「達到顯著」"
+  },
+  "g6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1",
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": "對應「優勢很可能存在，但沒有達到顯著」，強度合適"
+  },
+  "g9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g10": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g11": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g12": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": "範圍已在畫面小字：同一套 Codex 設定・按題數加權"
+  },
+  "g13": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": "已用「我們」交代自算且無誤差範圍"
+  },
+  "g14": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1"
+   ],
+   "verdict": "pass",
+   "note": "對應「大小高度取決於你拿什麼案例去做它」"
+  },
+  "g16": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4",
+    "agent-skill-fixes-slips-not-judgment#c3"
+   ],
+   "verdict": "pass",
+   "note": "LLM 標註、非盲測、未全數人工複核三項結論性限定皆已口語交代；單一 Codex 設定已見畫面小字"
+  },
+  "g17": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g18": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1",
+    "agent-skill-gain-vs-raw-uncertain#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g19": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g20": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "g21": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r1": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1"
+   ],
+   "verdict": "pass",
+   "note": "對應「優勢很可能存在」；不顯著已在 g6、g7 說過"
+  },
+  "r2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r4": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r5": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r6": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r7": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "r8": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "z1": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  }
+ },
+ "screen": {
+  "？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "指令": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "新知識": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "結帳": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "我做完了": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "記得驗證": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "踩雷筆記": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "能照著執行嗎？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "完整文章在說明欄": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "5 樣": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "100 樣": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "新任務？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Skill": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "有 Skill": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "SKILL.md": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "執行環境": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "什麼都不給": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Raw": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Workflow memory": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "同一批紀錄": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "只差包裝": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "補知識": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "4.5%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "65.7%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "528 組配對": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "528 組": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "LLM 裁判": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "LLM 標註": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "程序錨點": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1",
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "固定步驟": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1",
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "釘住步驟": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1",
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "先後": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "順序": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "檢查": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "約三成": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "使用者": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "設定": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "個人檔案": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "id": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "915 毫秒": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "上限 800": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "712 毫秒": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Promise.all": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "短計畫": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "50.0%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "47.7%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "79.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "公開知識": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "內部規則": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "操作": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "除錯": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "跑服務": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "驗證程式": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "粗心": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "安裝順序": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "路徑": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "欄位": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "判斷": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "環境沒弄好": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "5.3%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "5.3% → 0.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "輸出格式": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "3.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "7.4%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c4",
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "演算法寫錯": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "8.3%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "沒實際跑過": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "12.5%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "11.7%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "## Verify": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "npm install": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "npm run build": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "確認結果正確": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "測試": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成功": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c9",
+    "agent-skill-distill-from-successes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "失敗": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c9",
+    "agent-skill-distill-from-successes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "10%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "沒有 Skill": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "什麼時候不該用": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "五筆紀錄": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "全成功": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "全失敗": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "12 格全贏": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "6 格全輸": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "62%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "基準線 56%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Codex": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5",
+    "agent-skill-gain-vs-raw-uncertain#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Gemini CLI": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5",
+    "agent-skill-gain-vs-raw-uncertain#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "有標籤": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "74.6%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "沒標籤": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "40.0%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "30 格": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "24 格": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "從成功寫起": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "5 個": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "100 個": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1 個正解": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "正解": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "選準率": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "29.6% → 3.3%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成功率": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "36.4% → 39.3%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "54.3%～73.6%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "分母變大": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "太像": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "很像": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "70.5% → 53.4%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "差很多": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "96.6% → 93.2%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "先合併太像的": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "token": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Skill － 錄影帶": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+6.06": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Skill － 不給": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+2.84": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "跨過零": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "只跑一次": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "全失敗也算": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每題 5 次": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "66%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "55%": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "我們自己算的": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "同一批題目": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "同一套 Codex": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "行為差在哪": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "語意比對": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "528 組配對・LLM 裁判標註": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c4"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "Skill 庫 5 個 → 100 個・SkillsBench・真實執行": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c1",
+    "agent-skill-library-precision-vs-success#c2",
+    "agent-skill-library-precision-vs-success#c4"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "上限 800 毫秒": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "提醒了一個坑／沒被用到／幫倒忙：論文未列各自比例": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c5"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "26 個 Terminal-Bench 2.0 任務・Gemini CLI": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "Codex 產生的經驗搬到 Gemini CLI": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c9",
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "只在 SkillsBench 上測": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c1"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "我們從數字做的推論，論文沒有分析 Agent 實際怎麼翻": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c8"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "離線的語意檢索（embedding）": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "Skill 的平均差距（百分點）與 95% 信賴區間・528 組": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c4",
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "加權平均是我們自己算的，沒有信賴區間": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "同一套 Codex 設定・按題數加權": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c7"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "一組考題": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "run-tests": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "為什麼？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "等全部": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "先發動": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c6",
+    "agent-skill-procedural-anchor#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "可能看過": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "治粗心，不治判斷": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Agent": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "還不能打包票": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1",
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "很可能有": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "正解的比例": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "2 × 2 × 3": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "2 種成功為主的配比 × 2 種 Agent × 3 組考題": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c3",
+    "agent-skill-distill-from-successes#c4"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "和「什麼都不給」比": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c4",
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "原料": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "和不給一樣好": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-gain-vs-raw-uncertain#c5"
+   ],
+   "verdict": "pass",
+   "note": "零線標籤"
+  },
+  "約 1／9": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c4",
+    "agent-skill-library-precision-vs-success#c1"
+   ],
+   "verdict": "pass",
+   "note": "3.3／29.6＝0.111；對應原文「掉了近 9 倍」"
+  },
+  "平均約 −7 百分點": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": "小字已註明平均是我們自己算的"
+  },
+  "最極端的一格": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "成功為主": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "灰＝什麼都不給・藍＝有 Skill・528 組配對": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-fixes-slips-not-judgment#c3",
+    "agent-skill-fixes-slips-not-judgment#c4",
+    "agent-skill-fixes-slips-not-judgment#c5"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "・平均是我們自己算的": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "Gemini CLI・Terminal-Bench 2.0・3 成功 2 失敗": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c8",
+    "agent-skill-distill-from-successes#c3"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "庫有 100 個 Skill 時，正解有被碰到的比例": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c5"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "語意檢索第一名就是正解的比例・灰＝庫最小、彩色＝100 個": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-library-precision-vs-success#c2",
+    "agent-skill-library-precision-vs-success#c3",
+    "agent-skill-library-precision-vs-success#c9"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "論文沒有測，這是我們的判斷": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-procedural-anchor#c11"
+   ],
+   "verdict": "pass",
+   "note": "board.py foot 小字"
+  },
+  "12 場全贏": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "6 場全輸": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "還不如不寫": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "24／30": {
+   "tag": "card_claim",
+   "refs": [
+    "agent-skill-distill-from-successes#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  }
+ },
+ "warmup_map": [
+  {
+   "step": "機器人空手爬沒爬過的岩壁",
+   "card": "agent-skill-procedural-anchor#c3",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "整捲錄影帶塞給它",
+   "card": "agent-skill-procedural-anchor#c3",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "路線卡／打好的一排岩釘",
+   "card": "agent-skill-procedural-anchor#c1, agent-skill-procedural-anchor#c2, agent-skill-procedural-anchor#c3",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "選錯山，釘得再牢也沒用",
+   "card": "agent-skill-fixes-slips-not-judgment#c1",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "全是叉叉的地圖",
+   "card": "agent-skill-distill-from-successes#c6",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "掛滿的工具牆，一抓一大把",
+   "card": "agent-skill-library-precision-vs-success#c4, agent-skill-library-precision-vs-success#c5",
+   "ok": true,
+   "note": ""
+  }
+ ],
+ "figures": []
+}

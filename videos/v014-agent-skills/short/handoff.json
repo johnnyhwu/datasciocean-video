@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "video_id": "v014-agent-skills",
+ "title": "寫 SKILL.md 教 AI 新知識？只有 4.5% 靠這個",
+ "mp4_path": "out/v014-agent-skills/short/short-social.mp4",
+ "duration_sec": 56.77,
+ "long_video_url": "",
+ "yt_short_url": "",
+ "ig_caption": "很多人寫 SKILL.md 想教 AI 新知識，真正靠補知識幫上忙的，只有 4.5%。\n\n528 組執行紀錄由 LLM 裁判標下來，最大宗的 65.7%，是把步驟釘住：先做什麼、什麼順序、中間檢查什麼。\n\n真實案例：React 結帳要問三個服務。塞舊紀錄的那版等兩個都回來才往下查，915 毫秒超過上限；給 Skill 的那版，使用者一回來就查，約 712 毫秒，測試全過。兩版都會用同時跑的語法，在我們看來，差在順序。\n\n那有 Skill，真的贏過什麼都不給嗎？完整 15 分鐘動畫在 YouTube 搜尋「DataSci Ocean Agent Skill」。\n\n#AIAgent #AgentSkill #CodingAgent #LLM #AI #DataSciOcean",
+ "threads_text": "很多人寫 SKILL.md 想教 AI 新知識，真正靠補知識幫上忙的，只有 4.5%。\n\n528 組執行紀錄由 LLM 裁判標下來，最大宗的 65.7%，是把步驟釘住。\n\n同一題 React 結帳，兩版都會用同時跑的語法，一版 915 毫秒超過上限，一版約 712 毫秒過關。在我們看來，差在順序。",
+ "threads_reply_text": "完整 15 分鐘動畫解說（你的 SKILL.md 可能寫錯重點：拆開 528 組 AI 執行紀錄才發現）：\n（長片上傳後補連結）",
+ "created_at": "2026-12-28T18:06:37+08:00"
+}
