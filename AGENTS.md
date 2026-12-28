@@ -23,7 +23,7 @@
 
 - **v3 預設（v013 起）**：
   - **講稿**：長片目標 12～16 分鐘（硬上限 18 分／約 3,600 單位）；兩階段寫稿（`prose.md` 口語散文 → `script.json` 句段）；核心章四拍（誤解 → 比喻 → 本質 → 驗證，禁止連續兩句報表唸數字，保留口語過渡與 Open Loops）；`lib/checks/humanizer.py` 閘門＋出聲自唸（`write-script`）。
-  - **動畫**：連續空間運鏡（`MovingCameraScene`／`ThreeDScene`）× 物理隱喻 × 極簡字數（同時畫面字詞 ≤ 6、語意色碼），**禁止 Bento 文字卡當主舞臺**；選用 Blender MCP 混合管線（3D 縮圖＋每片 2～3 段約 10 秒高光鏡頭，`render.py` 用 FFmpeg 剪入），沒有本機 Blender 自動降級為 `ThreeDScene`（`plan-video` 第 4 節、`animate`）。
+  - **動畫**：連續空間運鏡（`MovingCameraScene`／`ThreeDScene`）× 物理隱喻 × 極簡字數（同時畫面字詞 ≤ 6、語意色碼），**禁止 Bento 文字卡當主舞臺**；選用 Blender MCP 混合管線（3D 縮圖＋每片 2～3 段約 10 秒高光鏡頭，`render.py` 用 FFmpeg 剪入），沒有本機 Blender 自動降級為 `ThreeDScene`（`plan-video` 第 4 節、`animate`）。使用者指定全片 3D 時走 `animate`「全片 Blender 3D」（v013）。
 - **前一代標竿 `videos/v006-bash-vs-typed-tools/`（v2）**：Dark Terminal Editorial × Bento（v002–v012 預設）；v013 起只沿用它的節奏（演完留白 `hold`、漸進揭露）、聚焦章數、小元件與極簡高對比縮圖。
 - **可選模式**：主題本質是單一連續管線時，可用 v001「一張大圖＋鏡頭平移」（v3 的連續空間就是它的延伸），於關卡 2 說明。v003／v005 是道具與敘事參考，v004 是反面教材。
 - **頻道識別**：開場先丟問題、收尾三點回顧＋片尾動畫、複製聲音旁白、錘錘與單一強調色；**每支都要不同**的結構由 `lib/checks/fingerprint.py` 比對最近 5 支（防 YouTube「重複內容」政策）。

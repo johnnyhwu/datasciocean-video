@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "video_id": "v013-active-saddler",
+ "title": "同樣讓 AI 修 Agent，一種燒 1,360 美元，一種只花 298？",
+ "mp4_path": "out/v013-active-saddler/short/short-social.mp4",
+ "duration_sec": 54.63,
+ "long_video_url": "https://youtu.be/bB8npnCwCiI",
+ "yt_short_url": "https://youtube.com/shorts/FR1K-cvyTiM",
+ "ig_caption": "同樣讓 AI 自動去修一個 Agent，同樣修到 58.5% 的準確率（GAIA2 測驗）：照隨機排好的順序修要 1,360 美元，每輪重新挑題修只要 298 美元。\n\n更怪的是，便宜的那邊每個補丁還貴 45%。它多花了幾個 LLM Session 看哪些毛病還沒修好，但錢就花在還沒修好的弱點上。\n\n要注意：論文證明的是「修到同樣準確率花得更少」，不是整場跑完一定比較省。\n\n完整 13 分鐘動畫在 YouTube 搜尋「DataSci Ocean」。\n\n#AIAgent #Harness #LLM #AI #DataSciOcean",
+ "threads_text": "同樣讓 AI 自動去修一個 Agent，同樣修到 58.5% 的準確率：一種燒掉 1,360 美元，另一種只花 298 美元。\n\n更怪的是，便宜的那邊每個補丁還貴 45%。差別不在怎麼修，在先修哪一題。\n\n（論文證明的是「修到同樣準確率花得更少」，不是整場跑完一定比較省。）",
+ "threads_reply_text": "完整 13 分鐘動畫解說（讓 AI 修 Agent：每個補丁貴 45%，修到同分卻從 1,360 砍到 298 美元）：\nhttps://youtu.be/bB8npnCwCiI",
+ "created_at": "2026-12-28T10:50:00+08:00"
+}

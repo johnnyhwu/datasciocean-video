@@ -1,0 +1,19 @@
+{
+ "video": "out/v013-active-saddler/short/short-yt.mp4",
+ "title": "同樣讓 AI 修 Agent，一種燒 1,360 美元，一種只花 298？ #Shorts",
+ "description": "同樣讓 AI 自動去修一個 Agent，同樣修到 58.5% 的準確率（GAIA2 測驗），照事先排好的隨機順序修要 1,360 美元，每輪重新挑題修只要 298 美元。\n更怪的是，便宜的那邊每個補丁還貴 45%：它多花了幾個 LLM Session 看哪些毛病還沒修好，但錢就花在還沒修好的弱點上。\n要注意：論文證明的是「修到同樣準確率花得更少」，不是整場跑完一定比較省。\n\n▶ 完整 13 分鐘動畫：https://youtu.be/bB8npnCwCiI\n▶ 完整文章：https://datasciocean.com/paper-intro/active-saddler/\n\n#AIAgent #LLM #Harness",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "Shorts",
+  "AI Agent",
+  "Harness",
+  "ActiveSaddler",
+  "LLM",
+  "AI 省錢",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "long_video_url": "https://youtu.be/bB8npnCwCiI",
+ "related_video_note": "長片定版並排程公開（或 Unlisted）後，請在 YouTube Studio 把這支 Short 的「相關影片」設為 v013 長片；長片還是私人時選單裡找不到"
+}

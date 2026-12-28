@@ -1,0 +1,1874 @@
+{
+ "sentences": {
+  "h1": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1",
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：畫面已加小字「GAIA2・驗證集」，58.5% 對應 c1「同樣驗證集準確率…GAIA2 達到 58.5%」與 c8；細節規格型限定放畫面即可"
+  },
+  "h2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1",
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "「燒掉 1,360」在 h1「同樣修到 58.5%」的語境下＝達到 58.5% 的累計兩端成本，與 c8 一致；基準標示見 h1"
+  },
+  "h3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1",
+    "activesaddler-cost-per-patch-vs-accuracy#c8",
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "1360/298≈4.56，c8 寫約 4.6 倍，「四倍多」不誇大；同一優化器（c1 比較對象）、同一模型（c13 任務 Agent 與優化器都用 gpt-5.5）"
+  },
+  "h4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：screen 拿掉 GAIA2 後，同一場 h1 畫面「GAIA2・驗證集」仍標明基準，+45% 對應 c4 GAIA2 11.44 對 7.87 美元（貴約 45%）；TB2 是 68%，不可拿到 TB2 段落沿用。「每個補丁」是優化器端費用，細節規格放說明欄"
+  },
+  "h5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1",
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "單價貴、同準確率便宜四倍多，與 c1/c8 一致"
+  },
+  "h6": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1",
+    "activesaddler-cost-per-patch-vs-accuracy#c5"
+   ],
+   "verdict": "pass",
+   "note": "只換選題（overview c1）、差異來自 rollout 分配（cost c5）"
+  },
+  "b1": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "第 2 輪：已改回 intro-1 模板「這裡是 DataSci Ocean。這集要講的是{主題}。」，{主題}=Agent 先修哪一題"
+  },
+  "b2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c2"
+   ],
+   "verdict": "pass",
+   "note": "外殼＝Prompt、工具介面與控制邏輯"
+  },
+  "b3": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "Harness 為業界慣用語；「很流行讓 AI 自己去改」屬業界背景，無數據"
+  },
+  "b4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c2",
+    "activesaddler-curriculum-overview-results#c3"
+   ],
+   "verdict": "pass",
+   "note": "拿到執行紀錄後更新、AutoSaddler 診斷失敗"
+  },
+  "b5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c3"
+   ],
+   "verdict": "pass",
+   "note": "產生候選補丁、驗收並合成下一版外殼"
+  },
+  "b6": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c3"
+   ],
+   "verdict": "pass",
+   "note": "完全不動底層優化器，只換最外層課程策略"
+  },
+  "b7": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c4"
+   ],
+   "verdict": "pass",
+   "note": "每輪最多跑 3 道題"
+  },
+  "b8": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": "rollout＝把一道題完整執行一次，教科書級定義，未碰論文數字"
+  },
+  "b9": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c3"
+   ],
+   "verdict": "pass",
+   "note": "優化器評估候選外殼時的執行也計入預算、跑到同一 rollout 預算才停"
+  },
+  "b9b": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場提問"
+  },
+  "b10": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：移到 c10 之後、c11 之前；GAIA2＝模擬手機環境的通用助理，與 c13 一致"
+  },
+  "b10b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：89 個真實命令列任務與 c13 一致；畫面 Terminal-Bench 2.0、89 題、考場牌 TB2 皆對應 c13"
+  },
+  "c1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "直覺做法鋪陳，無數據"
+  },
+  "c2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": "作者自建兩種先易後難課程（類別準確率排序、題目準確率排序）；「論文作者」指論文方，不是我們的內部用語"
+  },
+  "c3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c11",
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": "先用基礎外殼在訓練集跑 5 次量準確率再排序；類別／題目兩種"
+  },
+  "c4": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "生活比喻"
+  },
+  "c5": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "生活比喻"
+  },
+  "c6": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": "外殼一演化，題目的價值就跟著變"
+  },
+  "c7": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c5"
+   ],
+   "verdict": "pass",
+   "note": "還沒修好就換題、很多缺陷要回頭再修"
+  },
+  "c8": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c5"
+   ],
+   "verdict": "pass",
+   "note": "已修好的卻還在佔預算"
+  },
+  "c9": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c6"
+   ],
+   "verdict": "pass",
+   "note": "一道訓練題在跑之前不會告訴你暴露哪個弱點"
+  },
+  "c10": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c6"
+   ],
+   "verdict": "pass",
+   "note": "同一缺陷可能出現在好幾道題裡"
+  },
+  "c11": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「結果呢」接回 c2–c3 的先易後難課表（中間插入 b10/b10b 考場介紹不影響指涉）；花 5 次全量評估、幾乎沒贏過隨機與 c7 一致"
+  },
+  "c12": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：GAIA2 55.9、55.7 對 55.4，與 c7 一致"
+  },
+  "c13": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：TB2 類別排序 70.8 輸隨機 72.5；TB2 40 題限定於 g9 口語交代"
+  },
+  "c14": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c8"
+   ],
+   "verdict": "pass",
+   "note": "外殼一演化，事先量好的難度就過時了"
+  },
+  "d1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場＋引入 bandit 說法"
+  },
+  "d2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c3"
+   ],
+   "verdict": "pass",
+   "note": "臂＝可反覆選、拉下去才知道報酬的選項"
+  },
+  "d3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c3"
+   ],
+   "verdict": "pass",
+   "note": "拉一支臂＝挑一批題目跑，報酬＝幫外殼修掉多少弱點"
+  },
+  "d4": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "第 4 輪：抽屜＝臂的比喻鋪陳，無事實主張"
+  },
+  "d5": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "工具箱比喻，無數據"
+  },
+  "d6": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "工具箱比喻；「十幾格」是比喻內的修辭，不是實驗數字"
+  },
+  "d7": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5",
+    "activesaddler-failure-pattern-arms#c10"
+   ],
+   "verdict": "pass",
+   "note": "tnxtee 是回信題（c10 回信漏結語與簽名），屬類別臂案例"
+  },
+  "d7b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5"
+   ],
+   "verdict": "pass",
+   "note": "tnxtee 和另外 10 道題同屬 category-time 臂"
+  },
+  "d8": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5"
+   ],
+   "verdict": "pass",
+   "note": "第一批時間類題目過關後嚴重度 0.62→0.12"
+  },
+  "d9": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：已刪「後來」，「總共被選中 3 次、回信題（tnxtee）一次都沒被抽到」與 c5 一致"
+  },
+  "d9b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5"
+   ],
+   "verdict": "pass",
+   "note": "優化器根本沒有機會修它"
+  },
+  "d10": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "Open loop 轉場"
+  },
+  "d11": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c6"
+   ],
+   "verdict": "pass",
+   "note": "單題臂版本維持 75 個獨立臂"
+  },
+  "d12": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 2 輪：已改為「第 31 輪修好了，可是這個修復後來又弄丟了」，不再加弄丟的因果；畫面改成那格由綠變紅，與 c6 一致"
+  },
+  "d13": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c6"
+   ],
+   "verdict": "pass",
+   "note": "超過 10 輪沒重跑、排序器判斷「這個臂最近修好了」"
+  },
+  "d14": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c6"
+   ],
+   "verdict": "pass",
+   "note": "排名第 6→第 52，直到優化結束都沒再被選中"
+  },
+  "d15": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c1"
+   ],
+   "verdict": "pass",
+   "note": "臂切在失敗症狀層級"
+  },
+  "d15b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c4"
+   ],
+   "verdict": "pass",
+   "note": "P8 跨 App 彙整前沒有把來源列舉完整"
+  },
+  "d16": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c4"
+   ],
+   "verdict": "pass",
+   "note": "導致數字答案錯誤、橫跨 4 道題、GAIA2 長出 35 個臂"
+  },
+  "d17": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c10"
+   ],
+   "verdict": "pass",
+   "note": "漏掉規定的結語與本名簽名；第 3 輪 Hook 觸發條件只認單行草稿"
+  },
+  "d18": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c10"
+   ],
+   "verdict": "pass",
+   "note": "模型產出多行回覆、題目照樣失敗；第 5 輪（＝兩輪後）再被瞄準，擴大到多行後過關"
+  },
+  "d19": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c7"
+   ],
+   "verdict": "fix",
+   "note": "第 3 輪：c7 的失敗命中率分母是「所有輪次」（抽到的 mini-batch 至少一題仍未解決的輪次比例），旁白「每次拉臂時」把分母換成拉臂（PULL）輪次，分母不符。建議改：「量一量每一輪抽到的那批題目裡，有多常至少還有一題沒修好，」"
+  },
+  "d20": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c7"
+   ],
+   "verdict": "pass",
+   "note": "GAIA2 比類別臂 +16.5 pp、比單題臂 +35.3 pp"
+  },
+  "e1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉場提問"
+  },
+  "e2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c1",
+    "activesaddler-llm-arm-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": "只看殘餘失敗率／過關率決定優先度的樸素做法"
+  },
+  "e3": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "考試猜對比喻"
+  },
+  "e4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": "題目重跑剛好過關，但沒下過針對它的補丁"
+  },
+  "e5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": "補丁修好 mini-batch 卻讓驗證集退化而被回滾"
+  },
+  "e5b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": "外殼裡其實沒有這個修復"
+  },
+  "e6": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c1",
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": "讓 LLM 讀完整證據替臂評分；排序器是分析 Session"
+  },
+  "e6b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": "先讀懂最新外殼改了什麼"
+  },
+  "e7": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": "調閱各臂歷史、評四個維度"
+  },
+  "e8": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": "嚴重度＝目前外殼下是否仍活躍；可修復性＝能否靠外殼介入修好"
+  },
+  "e9": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4",
+    "activesaddler-llm-arm-scoring#c5"
+   ],
+   "verdict": "pass",
+   "note": "泛化廣度；副作用風險越高越糟、平均時取反向"
+  },
+  "e10": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c10"
+   ],
+   "verdict": "pass",
+   "note": "P8 前三次被抽中時題目重跑都剛好過關、沒有產生補丁"
+  },
+  "e11": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c10"
+   ],
+   "verdict": "pass",
+   "note": "排序器看懂這種暫時的成功證據力很弱"
+  },
+  "e11b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c10"
+   ],
+   "verdict": "pass",
+   "note": "執行本來就隨機、也沒有補丁直接處理它"
+  },
+  "e12": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c10"
+   ],
+   "verdict": "pass",
+   "note": "持續給高優先度；同一模式出現在更多題目上後再次被選中"
+  },
+  "e13": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c10"
+   ],
+   "verdict": "pass",
+   "note": "補丁被接受，最佳驗證集準確率 61.5%→63.1%"
+  },
+  "e14": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c5"
+   ],
+   "verdict": "pass",
+   "note": "不貪婪地挑最高分"
+  },
+  "s1": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c5"
+   ],
+   "verdict": "pass",
+   "note": "四軸等權平均、溫度 0.15 的 Softmax 隨機抽樣；「平均」未提風險取反向已在 e9 交代"
+  },
+  "s1b": {
+   "tag": "illustration",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "旁白「舉個例子，假設」；0.80／0.35 為卡上說明用數值，論文未公布分項分數的限定已由「假設」口語交代"
+  },
+  "s1c": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "分差 0.45 在溫度 0.15 下放大成約 20 倍機率比（說明用算例，承接 s1b 的「假設」）"
+  },
+  "s2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "95.3%→「大約 95%」、4.7%→「將近 5%」，取整不改意思"
+  },
+  "e15": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c7",
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "評分規則不准把已過關的臂硬壓成零分、保留 Softmax 低機率尾巴"
+  },
+  "e16": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c7"
+   ],
+   "verdict": "pass",
+   "note": "讓修好的臂偶爾被抽回來檢查有沒有被後續補丁改壞"
+  },
+  "e17": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c15",
+    "activesaddler-llm-arm-scoring#c16"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：EMA 追蹤殘餘失敗率（c15），「過關率的移動平均」為其互補說法；「只看過關」對應 c16"
+  },
+  "e17b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c15"
+   ],
+   "verdict": "pass",
+   "note": "第 3 輪：GAIA2 落後完整版 3.1 pp；只在 GAIA2 測的限定由句中「GAIA2」交代"
+  },
+  "e18": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c14"
+   ],
+   "verdict": "pass",
+   "note": "第 3 輪：拿掉排序器＝每個臂給一樣的分數（Softmax 下均勻抽），畫面「同分」一致"
+  },
+  "e18b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c14"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：GAIA2 −4.5（比完整版 59.8，與 e17b 的 −3.1 同基準，「更掉」成立）、TB2 −7.5，幾乎打回 AutoSaddler 水準；長條落在隨機基準虛線 55.4 附近（59.8−4.5=55.3）與「幾乎打回」一致"
+  },
+  "f1": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c2",
+    "activesaddler-explore-pull-draw#c3"
+   ],
+   "verdict": "pass",
+   "note": "回頭重訪已知失敗（PULL）"
+  },
+  "f1b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c2",
+    "activesaddler-explore-pull-draw#c3"
+   ],
+   "verdict": "pass",
+   "note": "去跑沒見過的題目找新弱點（DRAW）"
+  },
+  "f2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1",
+    "activesaddler-explore-pull-draw#c8"
+   ],
+   "verdict": "pass",
+   "note": "固定每 5 輪探索一次是論文比較對象；「常見的寫法」屬呈現層背景，未捏造數據"
+  },
+  "f3": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "轉轍器比喻"
+  },
+  "f4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1",
+    "activesaddler-explore-pull-draw#c2"
+   ],
+   "verdict": "pass",
+   "note": "固定排程幾乎與還剩多少弱點無關、事前寫死無法隨比例調整"
+  },
+  "f5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c4"
+   ],
+   "verdict": "pass",
+   "note": "讀狀態的唯讀 Session；第一把尺：還有沒有明顯值得修、尚未解決的已知模式"
+  },
+  "f6": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c2",
+    "activesaddler-explore-pull-draw#c4"
+   ],
+   "verdict": "pass",
+   "note": "已知失敗大多解決就去探（c2）；第二把尺：對整個失敗面掌握夠不夠、前期別過度利用（c4）"
+  },
+  "f6b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c4"
+   ],
+   "verdict": "pass",
+   "note": "Prompt 刻意不給公式或門檻"
+  },
+  "f7": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": "GAIA2 第 2 輪：池中 2 個臂且來自同一道題，選 DRAW"
+  },
+  "f8": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 7 輪 8 個臂選 PULL；第 24 輪臂池幾乎枯竭轉 DRAW"
+  },
+  "f9": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": "第 30 輪全新、嚴重的臂，選 PULL"
+  },
+  "f10": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：「我們量了一下」把論文的實驗統計說成我們做的測量，歸因錯誤（c1 為實驗結果）。建議改：「論文量了一下：它決定回頭修的那些時刻，手上還沒解決的毛病，」｜已照建議改為「論文量了一下…」→ pass"
+  },
+  "f10b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：卡上是單一彙總比值 2.0 倍，「通常是」多加了分布面的說法（大多數時刻都約兩倍），卡上沒有。建議改：「在 GAIA2 上，是它出去探索時的兩倍；」。畫面 2.0×、TB2 6.9× 通過｜已照建議改為「是它出去探索時的兩倍」→ pass"
+  },
+  "f11": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：固定每 5 輪探索一次為 0.8（GAIA2）與 1.3 倍（TB2，畫面小字），「兩邊差不多」對應 c1「幾乎與還剩多少弱點無關」"
+  },
+  "f11b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1",
+    "activesaddler-explore-pull-draw#c2"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：固定排程不讀狀態、幾乎與還剩多少弱點無關（c1），事前寫死的排程無法隨比例調整（c2）"
+  },
+  "f12": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c8"
+   ],
+   "verdict": "pass",
+   "note": "拿掉探索控制器、改成固定每 5 輪探索一次"
+  },
+  "f12b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：GAIA2 −4.5、TB2 −8.3（畫面小字）與 c8 一致"
+  },
+  "f13": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c11",
+    "activesaddler-explore-pull-draw#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：刪掉 f13b 後觸發條件只剩「所有題目都探過一輪」，漏了 c12 的另一半「每個既有臂都至少被重訪過一次」；且 c12 是「重新具備進入 DRAW 的資格」，「會被放回來重跑」說成必定重跑，比卡強（c13 限定：機率性、不保證覆蓋）。建議改：「另外，等所有題目都探過一輪、每支臂也都至少被重新抽回來看過一次，早就過關的題就能重新被抽回來跑，」｜已改：f13「等所有題目都探過一輪、每支臂也都至少重訪過一次，」＋新句 f13c「早就過關的題，就有機會被抽回來重跑，」（兩個條件都在、機率性用「有機會」）→ pass"
+  },
+  "f14b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c11",
+    "activesaddler-explore-pull-draw#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：抓被後來補丁改壞的成功題、不必每次全量重跑（c11、c12）；機率性限定依賴 f13 改成「就能重新被抽回來」，若 f13 不改，本句請改「有機會抓到那些……」"
+  },
+  "g1": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1",
+    "activesaddler-cost-per-patch-vs-accuracy#c4"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：+45% 為 GAIA2 每補丁優化器端費用（c4 11.44 對 7.87），GAIA2 情境已由 h1 畫面「GAIA2・驗證集」與 g5 建立"
+  },
+  "g2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c2"
+   ],
+   "verdict": "pass",
+   "note": "抽取、評分、探索三種 LLM Session"
+  },
+  "g2b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c2"
+   ],
+   "verdict": "pass",
+   "note": "優化器端成本一定上升"
+  },
+  "g3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c5",
+    "activesaddler-cost-per-patch-vs-accuracy#c6"
+   ],
+   "verdict": "pass",
+   "note": "「至少在 GAIA2 上」比 c5 更保守，符合 c5 對 TB2 的限定與 c6"
+  },
+  "g3b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c5",
+    "activesaddler-cost-per-patch-vs-accuracy#c6"
+   ],
+   "verdict": "pass",
+   "note": "單次 rollout 成本大致相當"
+  },
+  "g4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c5"
+   ],
+   "verdict": "pass",
+   "note": "差異主要來自 rollout 被分配到哪裡"
+  },
+  "g4b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c10",
+    "activesaddler-llm-arm-scoring#c11"
+   ],
+   "verdict": "pass",
+   "note": "把 rollout 導向更有用的目標（c10）、預算往未解決弱點集中（scoring c11）"
+  },
+  "g5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "GAIA2 298 美元達到 58.5%"
+  },
+  "g5b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8",
+    "activesaddler-cost-per-patch-vs-accuracy#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 3 輪：「原本隨機順序跑的那一組」＝固定隨機順序的 AutoSaddler（c1 比較對象）；1,360 美元才到 58.5%、花到 1,838 美元還停在那裡與 c8 一致"
+  },
+  "g6": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1"
+   ],
+   "verdict": "pass",
+   "note": "結論性限定口語說出"
+  },
+  "g6b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1"
+   ],
+   "verdict": "pass",
+   "note": "沒有宣稱整體支出一定下降"
+  },
+  "g7": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": "同一優化器、同一 rollout 預算、只換選題"
+  },
+  "g7b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": "GAIA2 +4.4、TB2 +7.5 pp"
+  },
+  "g8": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c12"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：已改「一套人工打造的 Harness」，TB2 測試集 80.0% 對 Terminus-KIRA 69.2% 與 c12 一致；40 題限定在 g9 口語交代"
+  },
+  "g9": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1",
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：TB2 測試集 40 題、每題 2.5 pp，結論性限定口語說出"
+  },
+  "g9b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1",
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "300 題、來自沒看過的 Universe（分布外）"
+  },
+  "g10": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c14"
+   ],
+   "verdict": "pass",
+   "note": "實驗全在基準環境、沒有偵測 reward hacking／specification gaming 的機制（「刷分」為口語翻譯）"
+  },
+  "g10b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c14"
+   ],
+   "verdict": "pass",
+   "note": "自動接受或晉升一個更新不構成上線核准"
+  },
+  "r1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "收尾轉場"
+  },
+  "r2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": "選題本身就是優化維度"
+  },
+  "r3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c1",
+    "activesaddler-llm-arm-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": "症狀層級的臂＋LLM 讀證據評分分得出真修好與運氣好"
+  },
+  "r4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": "依未解決弱點多寡切換，而非固定排程"
+  },
+  "r5": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "blog-1 原文"
+  },
+  "s1x": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": "Softmax 的一般性質（分數越高機率越大）以輪盤比喻，未碰論文數字或比較"
+  },
+  "s1y": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c5"
+   ],
+   "verdict": "pass",
+   "note": "c5：溫度越低越集中在高分臂；低分臂仍有機會的另一半由後面 s1b～e16 交代"
+  },
+  "f9b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1",
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": "c1：弱點多時傾向 PULL、少時傾向 DRAW；「看得出來」承接 c6 真實軌跡，下一句 f10 立即給 2.0×／6.9× 的量化佐證，不構成從四個點過度推論。「毛病」對應未解決弱點"
+  },
+  "d4b": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪新句：類別臂與單題臂是論文的兩個比較對象；「最直覺的」為口語框景"
+  },
+  "f13c": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c12",
+    "activesaddler-explore-pull-draw#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪查核員建議改寫的後半句（重新具備 DRAW 資格、機率性）；畫面「再跑一輪」已登記"
+  }
+ },
+ "screen": {
+  "58.5%": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "GAIA2 驗證集；基準標示見 h1"
+  },
+  "$1,360": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "$298": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "$1,838": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "隨機順序": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "動態選題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每個補丁": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+45%": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c4"
+   ],
+   "verdict": "pass",
+   "note": "GAIA2 數字；基準標示見 h4"
+  },
+  "先修哪一題": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "承諾句關鍵詞"
+  },
+  "Harness": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "AutoSaddler": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "ActiveSaddler": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每輪 ≤ 3 題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "rollout": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "上限": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GAIA2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Terminal-Bench": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "建議畫面寫 Terminal-Bench 2.0；visual 小字 89 題對應 c13"
+  },
+  "隨機": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7",
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": "c1 畫面標籤（c7）；第 4 輪另用於 sc08 長條隨機基準虛線，位置 55.4＝GAIA2 固定隨機順序 AutoSaddler（c1）"
+  },
+  "先易後難": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "跑 5 次": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "複習表": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "比喻標籤"
+  },
+  "55.9": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "55.7": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "55.4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "70.8": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "72.5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "過時": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "臂": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "類別": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "單題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "回信題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "時間類": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0.62 → 0.12": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "選中 3 次": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "75": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "行事曆題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "6 → 52": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "症狀": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "P8": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "4 題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "35": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Hook": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+16.5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+35.3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "過了沒": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "沒補丁": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "被撤回": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "嚴重度": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "可修": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "廣度": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "風險": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "61.5% → 63.1%": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "溫度 0.15": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "X 0.80": {
+   "tag": "illustration",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "s1b 旁白已說「舉個例子，假設」"
+  },
+  "Y 0.35": {
+   "tag": "illustration",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "同上"
+  },
+  "約 20 倍": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "95%": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "95.3% 取整"
+  },
+  "5%": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c6"
+   ],
+   "verdict": "pass",
+   "note": "4.7% 取整（e15 亦用）"
+  },
+  "EMA": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "56.7%": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c15"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "−3.1": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c15"
+   ],
+   "verdict": "pass",
+   "note": "e17b：EMA 落後完整版 3.1 pp（GAIA2）"
+  },
+  "−4.5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c14",
+    "activesaddler-explore-pull-draw#c8"
+   ],
+   "verdict": "pass",
+   "note": "e18b 對應 scoring c14、f12b 對應 pull-draw c8，兩處都是 GAIA2 −4.5"
+  },
+  "−7.5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "修舊傷": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "探新雷": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "每 5 輪": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "第 2 輪": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "第 7 輪": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "第 24 輪": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "第 30 輪": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "2.0×": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "6.9×": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0.8×": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1.3×": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "−8.3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "再跑一輪": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c12"
+   ],
+   "verdict": "pass",
+   "note": "相當於再跑一個 epoch"
+  },
+  "同樣準確率": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+4.4": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+7.5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "80.0": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "69.2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c12"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "40 題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "300 題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "≠ 上線": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c14"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "01 選題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "02 症狀＋評分": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-failure-pattern-arms#c1",
+    "activesaddler-llm-arm-scoring#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "03 看狀態": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "完整文章／在說明欄": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "blog 提示的畫面字"
+  },
+  "GAIA2・驗證集": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c1",
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "h1 基準標示"
+  },
+  "Terminal-Bench 2.0": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "b10b 基準全名"
+  },
+  "Terminus-KIRA": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c12"
+   ],
+   "verdict": "pass",
+   "note": "g8 人工打造 TB2 外殼名稱"
+  },
+  "同分": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c14"
+   ],
+   "verdict": "pass",
+   "note": "e18：每個臂給一樣的分數"
+  },
+  "人工打造": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c12"
+   ],
+   "verdict": "pass",
+   "note": "g8：KRAFTON AI 與 Ludo Robotics 人工打造的 Terminus-KIRA"
+  },
+  "89 題": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "b10b visual 小字；c13 為 89 個真實命令列任務"
+  },
+  "TB2 6.9×": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：PULL/DRAW 未解決臂數比，TB2 6.9 倍"
+  },
+  "TB2 1.3×": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c1"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：固定每 5 輪探索，TB2 1.3 倍"
+  },
+  "TB2 −8.3": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-explore-pull-draw#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：拿掉探索控制器 TB2 −8.3 pp"
+  },
+  "TB2 −7.5": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-llm-arm-scoring#c14"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：拿掉臂優先排序器 TB2 −7.5 pp"
+  },
+  "TB2": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-curriculum-overview-results#c13"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：Terminal-Bench 2.0 縮寫（考場牌、旗幟）"
+  },
+  "仍": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：g5b 塔頂旗「仍 58.5%」：AutoSaddler 花到 1,838 美元還停在 58.5%"
+  },
+  "仍 58.5%": {
+   "tag": "card_claim",
+   "refs": [
+    "activesaddler-cost-per-patch-vs-accuracy#c8"
+   ],
+   "verdict": "pass",
+   "note": "第 4 輪：同上，旗面完整字串"
+  }
+ },
+ "warmup_map": [
+  {
+   "step": "回信題（tnxtee）與另 10 題同屬時間類，嚴重度 0.62→0.12、臂被選 3 次卻沒抽到它",
+   "card": "activesaddler-failure-pattern-arms#c5",
+   "ok": true
+  },
+  {
+   "step": "行事曆題（4bytkx）第 31 輪修好又弄丟、超過 10 輪沒重跑、排名 6→52",
+   "card": "activesaddler-failure-pattern-arms#c6",
+   "ok": true
+  },
+  {
+   "step": "P8 跨 App 彙整前沒把來源列完整，橫跨 4 題",
+   "card": "activesaddler-failure-pattern-arms#c4",
+   "ok": true
+  },
+  {
+   "step": "回信題第 3 輪 Hook 只認單行 → 第 5 輪放寬到多行後過關",
+   "card": "activesaddler-failure-pattern-arms#c10",
+   "ok": true
+  },
+  {
+   "step": "P8 前三次剛好過關仍給高分 → 補丁把 61.5% 推到 63.1%",
+   "card": "activesaddler-llm-arm-scoring#c10",
+   "ok": true
+  },
+  {
+   "step": "臂 X 0.80、臂 Y 0.35、溫度 0.15 → 約 95% vs 將近 5%（說明用數值，旁白有「舉個例子，假設」）",
+   "card": "activesaddler-llm-arm-scoring#c6",
+   "ok": true
+  },
+  {
+   "step": "GAIA2 軌跡：第 2 輪 DRAW、第 7 輪 PULL、第 24 輪 DRAW、第 30 輪 PULL",
+   "card": "activesaddler-explore-pull-draw#c6",
+   "ok": true
+  }
+ ],
+ "figures": []
+}

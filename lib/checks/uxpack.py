@@ -68,6 +68,7 @@ else:
         sid = sc["id"]
         mp4 = next(
             (p for p in [
+                O / f"media/{sid}/videos/blender/1080p30/{sid}.mp4",      # engine=blender 的場景
                 O / f"media/{sid}/videos/scenes/1080p30/{sid}.mp4",
                 O / f"media/{sid}/videos/scenes/1080p60/{sid}.mp4",
                 O / f"media/{sid}/videos/scenes/480p30/{sid}.mp4",

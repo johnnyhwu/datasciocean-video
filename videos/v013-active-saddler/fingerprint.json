@@ -1,0 +1,32 @@
+{
+  "opening_mode": "3D 硬幣塔高度對撞＋單價反轉（便宜的一邊每個補丁反而更貴）",
+  "skeleton": [
+    "cost_towers_3d_hook",
+    "unit_price_twist_open_loop",
+    "repair_factory_line",
+    "stale_study_schedule",
+    "drawer_granularity",
+    "luck_vs_fix_dials",
+    "softmax_roulette_3d",
+    "railway_switch_explore",
+    "ledger_payoff_flyback",
+    "world_zoomout_recap"
+  ],
+  "visual_devices": [
+    "連續 2D 世界蛇形七站、鏡頭平移推近拉遠",
+    "Blender 3D 硬幣塔",
+    "Blender 3D Softmax 輪盤",
+    "補丁價籤翻面",
+    "題卡輸送帶＋修理臂焊補丁",
+    "硬幣罐當 rollout 預算",
+    "印好的複習表紙卷褪色",
+    "大抽屜／小抽屜／症狀抽屜",
+    "放大鏡＋四個儀表",
+    "鐵道轉轍器與小火車",
+    "兩座小秤比紅燈數",
+    "硬幣流路線飛回開場"
+  ],
+  "title_pattern": "單價貴 vs 總帳省的雙數字反差",
+  "mechanism_character": "青色選題調度員小調（夾子、放大鏡、轉轍桿）",
+  "fixed_lines": ["intro-1", "blog-1"]
+}
