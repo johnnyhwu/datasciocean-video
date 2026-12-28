@@ -1,7 +1,7 @@
 {
  "video": "out/v014-agent-skills/short/short-yt.mp4",
  "title": "寫 SKILL.md 真的有用嗎？治得好粗心，治不好判斷力 #Shorts",
- "description": "現在很多人用 AI 寫程式，流行寫一份叫 Skill（SKILL.md）的工作說明書，以為規則寫清楚，AI 就不會犯錯。\n論文《Demystifying Agent Skills》在終端機與工具操作任務上實測對照「什麼都不給」vs「給 Skill」，從失敗紀錄裡可以看到兩種完全不同的錯：\n・粗心失誤大幅下降：環境沒弄好 5.3% → 0.2%（幾乎消失）、輸出格式不符 7.4% → 3.2%（減半以上）。\n・當下判斷幾乎沒動：演算法邏輯寫錯 8.3% → 7.4%；就算 Skill 模板裡本來就有 Verify 段落，只做靜態檢查、沒實際跑過也只從 12.5% → 11.7%。\n背後原因：528 組對照紀錄（同一套 Codex 加 GPT-5.3-Codex、LLM 裁判標註）拆解顯示，靠「補新知識」幫忙的只有 4.5%，超過六成五（65.7%）靠的是「把固定步驟釘死」。所以 Skill 治得好粗心，治不好判斷力。\n\n▶ 完整 15 分鐘動畫（你的 SKILL.md 可能寫錯重點：拆開 528 組 AI 執行紀錄才發現）：\n（長片上傳後補連結）\n\n原始論文：Demystifying Agent Skills: Why They Work-Until They Don't（arXiv 2608.14036）\n\n#Shorts #AIAgent #AgentSkill #SKILLmd #LLM #DataSciOcean",
+ "description": "現在很多人用 AI 寫程式，流行寫一份叫 Skill（SKILL.md）的工作說明書，以為規則寫清楚，AI 就不會犯錯。\n論文《Demystifying Agent Skills》在終端機與工具操作任務上實測對照「什麼都不給」vs「給 Skill」，從失敗紀錄裡可以看到兩種完全不同的錯：\n・粗心失誤大幅下降：環境沒弄好 5.3% → 0.2%（幾乎消失）、輸出格式不符 7.4% → 3.2%（減半以上）。\n・當下判斷幾乎沒動：演算法邏輯寫錯 8.3% → 7.4%；就算 Skill 模板裡本來就有 Verify 段落，只做靜態檢查、沒實際跑過也只從 12.5% → 11.7%。\n背後原因：研究團隊把同一道題目、三種做法的執行紀錄湊成一組（共 528 組，同一套 Codex 加 GPT-5.3-Codex、LLM 裁判標註）逐組判讀顯示，靠「補上 AI 不會的新知識」幫忙的只有 4.5%，超過六成五（65.7%）靠的是「把先做什麼、再做什麼的固定步驟釘死」。所以 Skill 治得好粗心，治不好判斷力。\n\n▶ 完整 15 分鐘動畫（你的 SKILL.md 可能寫錯重點：拆開 528 組 AI 執行紀錄才發現）：\n（長片上傳後補連結）\n\n原始論文：Demystifying Agent Skills: Why They Work-Until They Don't（arXiv 2608.14036）\n\n#Shorts #AIAgent #AgentSkill #SKILLmd #LLM #DataSciOcean",
  "language": "zh-TW",
  "category_id": 28,
  "tags": [

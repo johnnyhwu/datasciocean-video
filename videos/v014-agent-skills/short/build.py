@@ -86,8 +86,8 @@ def cmd_timeline(a):
     for k, v in segs.items():
         print(f"{k:13} {v['duration']:6.2f}s  " + " ".join(f"{s['id']}@{s['start']:.2f}" for s in v["sentences"]))
     for k, v in out["totals"].items():
-        ok = 45 <= v <= 95
-        print(f"{FINAL[k]}: {v:.2f}s {'✓' if ok else '✗ 超出 45–95 秒'}{'（目標 75–88）' if ok and not 75 <= v <= 88 else ''}")
+        ok = 45 <= v <= 115
+        print(f"{FINAL[k]}: {v:.2f}s {'✓' if ok else '✗ 超出 45–115 秒'}{'（目標 75–110）' if ok and not 75 <= v <= 110 else ''}")
 
 
 # ---------------- 渲染 ----------------
@@ -192,7 +192,7 @@ def cmd_package(a):
         want = T["segments"]["main"]["frames"] + T["segments"][seg]["frames"]
         report[name] = {"path": str(final), "seconds": sd["video"], "frames": sd["frames"], "frames_expected": want,
                         "audio_seconds": sd.get("audio"), "lufs": lufs, "peak_dbfs": peak,
-                        "ok": sd["frames"] == want and abs(lufs + 14) <= 1 and peak <= -1.0 and 45 <= sd["video"] <= 95}
+                        "ok": sd["frames"] == want and abs(lufs + 14) <= 1 and peak <= -1.0 and 45 <= sd["video"] <= 115}
         print(name, json.dumps(report[name], ensure_ascii=False))
     (OUT / "checks.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
 
@@ -208,7 +208,7 @@ def cmd_keyframes(a):
     main = T["segments"]["main"]
     sents = main["sentences"]
     trans = [s["end"] + 0.14 + 0.09 for s in sents[:-1]
-             if s["id"] in ("k1", "k2", "k5", "k8", "k9", "k10")]          # 換場：淡出進行到一半（scenes.py 的 clear 點）
+             if s["id"] in ("k1", "k2", "k5", "k8", "k9a", "k9b", "k10")]          # 換場：淡出進行到一半（scenes.py 的 clear 點）
     n = 0
     for seg, name in FINAL.items():
         tot = main["duration"] + T["segments"][seg]["duration"]

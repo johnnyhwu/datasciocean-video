@@ -327,7 +327,9 @@ HL = {  # 字幕上色
     "粗心": C_GREEN, "當下判斷": C_RED, "判斷力": C_RED,
     "5.3% → 0.2%": C_GREEN, "幾乎消失": C_GREEN, "7.4% → 3.2%": C_GREEN, "少了一半以上": C_GREEN,
     "8.3%": C_RED, "7.4%": C_RED, "幾乎沒動": C_RED, "12.5%": C_RED, "11.7%": C_RED,
-    "528 組": C_AMBER, "4.5%": C_KNOW, "補新知識": C_KNOW, "超過六成五": C_SKILL, "65.7%": C_SKILL, "把固定步驟釘死": C_SKILL,
+    "528 組": C_AMBER, "三種做法": C_AMBER, "AI 模型": C_AMBER,
+    "4.5%": C_KNOW, "補新知識": C_KNOW, "補上 AI 不會的新知識": C_KNOW,
+    "超過六成五": C_SKILL, "65.7%": C_SKILL, "把固定步驟釘死": C_SKILL, "「先做什麼、再做什麼」釘死": C_SKILL,
     "治得好粗心": C_GREEN, "治不好判斷力": C_RED, "光靠說明書不夠": C_RED,
     "左下角": C_AMBER, "留言區": C_AMBER, "DataSci Ocean": C_AMBER,
 }
@@ -530,25 +532,60 @@ class Main(ShortScene):
         self.at(A("k8", 0.28), FadeIn(b2_h), GrowFromEdge(b2_r, LEFT), GrowFromEdge(b2_s, LEFT), run_time=0.60, sfx="thud", gain=0.45)
         self.clear(E("k8", 0.14), [h4, c_good, c_bad], run=0.18)
 
-        # ---------- 拍 5（k9）：背後原因——528 組對照（4.5% 補新知識 vs 65.7% 釘住固定步驟） ----------
-        h5 = hdr_of("為什麼會這樣？528 組拆解", {"528 組": C_AMBER}, 0.052)
-        c5 = card(6.6, ctop, label="tower_card")
-        note = lab(btxt("528 組配對・Codex (GPT-5.3-Codex)・LLM 標註", 0.028, C_SUB, max_w=IW), "note")
-        note.move_to([CX, c5.card_box.get_bottom()[1] + PADY + 0.12 + note.height / 2, 0])
+        # ---------- 拍 5a（k9a）：背景鋪陳——528 組同題三種做法 → AI 模型逐組判讀 ----------
+        h5a = hdr_of("為什麼會這樣？", {"為什麼": C_AMBER}, 0.056)
+        c5a = card(6.2, ctop, label="judge_setup_card", stroke=C_AMBER)
+        r_ttl = btxt("同一道題目・三種做法", 0.044, C_WHITE, max_w=IW)
+        r_p1 = pill_badge("Raw", GREY, .20, 0.036, C_WHITE)
+        r_p2 = pill_badge("Workflow", C_SUB, .20, 0.036, C_WHITE)
+        r_p3 = pill_badge("Skill", C_SKILL, .20, 0.036, C_WHITE)
+        r_pills = VGroup(r_p1, r_p2, r_p3).arrange(RIGHT, buff=0.22)
+        if r_pills.width > IW - 0.1:
+            r_pills.scale_to_fit_width(IW - 0.1)
+        grp_runs = lab(VGroup(r_ttl, r_pills).arrange(DOWN, buff=0.22), "grp_runs")
+
+        badge_528 = lab(pill_badge("湊成一組 × 528 組", C_AMBER, .24, 0.044, C_AMBER), "badge_528")
+        arr_down = lab(btxt("↓", 0.056, C_AMBER), "arr_down")
+
+        j_box = RoundedRectangle(corner_radius=0.18, width=IW - 0.16, height=1.55)\
+            .set_fill(CARD_BG2, 0.95).set_stroke(C_SKILL, 2.2)
+        j_t1 = btxt("AI 模型逐組判讀", 0.046, C_SKILL, max_w=IW - 0.6)
+        j_t2 = btxt("判斷 Skill 到底幫了什麼忙？", 0.038, C_WHITE, max_w=IW - 0.6)
+        j_txt = VGroup(j_t1, j_t2).arrange(DOWN, buff=0.16).move_to(j_box)
+        grp_judge = lab(VGroup(j_box, j_txt), "grp_judge")
+
+        note_a = lab(btxt("Codex (GPT-5.3-Codex)・LLM 輔助標註", 0.028, C_SUB, max_w=IW), "note_a")
+        VGroup(grp_runs, badge_528, arr_down, grp_judge, note_a).arrange(DOWN, buff=0.26).move_to(c5a.card_box)
+
+        c5a.add(grp_runs, note_a)
+        self.at(A("k9a", 0.0, 0.02), FadeIn(h5a), FadeIn(c5a), run_time=0.35, sfx="pop", gain=0.35)
+        self.at(A("k9a", 0.34))
+        c5a.add(badge_528)
+        self.at(A("k9a", 0.34), FadeIn(badge_528, scale=1.08), run_time=0.40, sfx="click", gain=0.38)
+        self.at(A("k9a", 0.62))
+        c5a.add(arr_down, grp_judge)
+        self.at(A("k9a", 0.62), FadeIn(arr_down), FadeIn(grp_judge, shift=DOWN * 0.12), run_time=0.45, sfx="ding", gain=0.40)
+        self.clear(E("k9a", 0.14), [h5a, c5a], run=0.18)
+
+        # ---------- 拍 5b（k9b）：揭曉數字——4.5% 補上新知識 vs 65.7% 釘死固定步驟 ----------
+        h5b = hdr_of("528 組判讀結果", {"528 組": C_AMBER}, 0.056)
+        c5b = card(6.6, ctop, label="tower_card")
+        note = lab(btxt("528 組配對・Codex (GPT-5.3-Codex)・LLM 輔助標註", 0.028, C_SUB, max_w=IW), "note")
+        note.move_to([CX, c5b.card_box.get_bottom()[1] + PADY + 0.12 + note.height / 2, 0])
         base = note.get_top()[1] + 0.88
         tall = lab(tower(P(rxx, base), 65.7, C_SKILL, 3.0, 2.3, unit=4), "tall")
         low = lab(tower(P(lxx, base), 4.5, C_KNOW, 3.0, 2.3, unit=1.5), "low")
         nb = lab(btxt("65.7%", 0.072, C_SKILL).move_to([rxx, tall.get_top()[1] + 0.45, 0]), "nb")
         na = lab(btxt("4.5%", 0.080, C_KNOW).move_to([lxx, low.get_top()[1] + 0.48, 0]), "na")
-        la = lab(B("補新知識", 0.044).move_to([lxx, base - 0.42, 0]), "la")
-        lb = lab(B("釘住固定步驟", 0.042).move_to([rxx, base - 0.42, 0]), "lb")
-        c5.add(low, na, la, note)
-        self.at(A("k9", 0.0, 0.02), FadeIn(h5), FadeIn(c5), run_time=0.35, sfx="pop", gain=0.35)
-        self.at(A("k9", 0.34), Indicate(na, scale_factor=1.15, color=C_KNOW), run_time=0.45, sfx="thud", gain=0.40)
-        self.at(A("k9", 0.52))
-        c5.add(tall, nb, lb)
-        self.at(A("k9", 0.52), GrowFromEdge(tall, DOWN), FadeIn(nb, scale=1.12), FadeIn(lb), run_time=0.65, sfx="ding", gain=0.45)
-        self.clear(E("k9", 0.14), [h5, c5], run=0.18)
+        la = lab(B("補上新知識", 0.044).move_to([lxx, base - 0.42, 0]), "la")
+        lb = lab(B("釘死固定步驟", 0.042).move_to([rxx, base - 0.42, 0]), "lb")
+        c5b.add(low, na, la, note)
+        self.at(A("k9b", 0.0, 0.02), FadeIn(h5b), FadeIn(c5b), run_time=0.35, sfx="pop", gain=0.35)
+        self.at(A("k9b", 0.28), Indicate(na, scale_factor=1.15, color=C_KNOW), run_time=0.45, sfx="thud", gain=0.40)
+        self.at(A("k9b", 0.48))
+        c5b.add(tall, nb, lb)
+        self.at(A("k9b", 0.48), GrowFromEdge(tall, DOWN), FadeIn(nb, scale=1.12), FadeIn(lb), run_time=0.65, sfx="ding", gain=0.45)
+        self.clear(E("k9b", 0.14), [h5b, c5b], run=0.18)
 
         # ---------- 拍 6（k10）：一句帶走總結卡 ----------
         h6 = hdr_of("一句話看懂 Skill 的邊界", {"邊界": C_AMBER}, 0.054)
