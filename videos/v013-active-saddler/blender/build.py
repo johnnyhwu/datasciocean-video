@@ -1,17 +1,18 @@
 """v013 Blender 高光鏡頭與 3D 縮圖的建置腳本（在 repo 根目錄用 uv run 執行，不在 Blender 裡）。
 
 用法：
-  uv run python videos/v013-active-saddler/blender/build.py sc01 [--stills 1,200,400]   # 只渲幾格預覽（960×540）
-  uv run python videos/v013-active-saddler/blender/build.py sc01                        # 全片段 → out/<id>/blender/sc01.mp4
+  uv run python videos/v013-active-saddler/blender/build.py sc03 [--stills 1,200,400]   # 只渲幾格預覽（960×540）
+  uv run python videos/v013-active-saddler/blender/build.py sc03                        # 全片段 → out/<id>/blender/sc03.mp4
   uv run python videos/v013-active-saddler/blender/build.py thumb                       # 3D 縮圖 → out/<id>/blender/thumb-a.png
   uv run python videos/v013-active-saddler/blender/build.py hook [--check] [--par 2]            # sc01＋sc02 一鏡到底（全 3D 修理廠）
                                                                                          # → 切成 out/<id>/blender/sc01.mp4、sc02.mp4
 - --range 916-1955,2010-2100：只補渲這幾段（前提：這些格以外的鏡頭與道具都沒變；用 BL_POSE 輸出的鏡頭軌跡比對）。
+  其餘的格從已壓好的 .mp4 拆回來；含淡入淡出的頭尾格一律重渲。
+- 每場壓完、格數驗證無誤，就立刻刪掉 _<場>_frames/ 的逐幀 PNG（lib/cleanup.py）。
 - hook：先跑 Safe-Frame 檢查（safeframe.py；報告 out/<id>/blender/safeframe-hook.json），有違規就不渲；--check 只檢查不渲。
 
 - 格數取 timeline.json 該場的 frames（再多渲 10 格，render.py 會截到剛好）。
-- PNG 序列 → FFmpeg：H.264、30fps、yuv420p；依 script.json 決定片頭／片尾是否淡入淡出到底色 #032027
-  （sc01 是全片第一場：第一格就是完整構圖、不淡入；結尾淡出 0.4 秒。sc07：開頭淡入、結尾淡出各 0.4 秒）。
+- PNG 序列 → FFmpeg：H.264、30fps、yuv420p；頭尾各 0.4 秒淡入淡出到底色 #032027（hook 的第一格就是完整構圖，不淡入）。
 - .blend、PNG、mp4 都在 out/<id>/blender/，不進 git。
 """
 import json
@@ -25,12 +26,13 @@ HERE = Path(__file__).resolve().parent
 VID = HERE.parent.name
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "lib"))
+from cleanup import drop_frames, restore_frames  # noqa: E402
 from paths import ffmpeg  # noqa: E402
 
 BLENDER = "/Applications/Blender.app/Contents/MacOS/Blender"
 OUT = ROOT / "out" / VID / "blender"
-FADES = {"sc01": (0.0, 0.4), "sc07": (0.4, 0.4)}
-SCRIPTS = {"sc01": "sc01_towers.py", "sc07": "sc07_roulette.py", "thumb": "thumb_towers.py", "hook": "hook3d.py",
+FADES = {}                                  # {場: (淡入秒, 淡出秒)}；沒列＝(0.4, 0.4)
+SCRIPTS = {"thumb": "thumb_towers.py", "hook": "hook3d.py",
            **{f"sc{i:02d}": f"sc{i:02d}.py" for i in range(3, 12)}}
 SPLIT = {"hook": ("sc01", "sc02")}
 
@@ -56,6 +58,8 @@ def join_tail(work, n, tail):
 
 def main():
     sid = sys.argv[1]
+    if sid in ("sc01", "sc02"):
+        sys.exit("sc01＋sc02 是一鏡到底，請用 build.py hook（--range 用合併後的格號）")
     stills = sys.argv[sys.argv.index("--stills") + 1] if "--stills" in sys.argv else ""
     tl = json.loads((ROOT / "videos" / VID / "timeline.json").read_text())
     fr = {s["id"]: s["frames"] for s in tl["scenes"]}
@@ -82,6 +86,15 @@ def main():
         if c.returncode or "SAFEFRAME 0\n" not in c.stdout:
             sys.exit(f"{sid}：Safe-Frame 沒過，不渲染\n" + c.stdout[-1500:])
         os.environ["BL_CHECKED"] = "1"
+    if rng and not check and not stills:       # 逐幀 PNG 壓完就刪了：先從 .mp4 拆回來，再重渲淡入淡出過的頭尾格
+        if sid in SPLIT:
+            (a, b), first = SPLIT[sid], 1 + fr[SPLIT[sid][0]]
+            restore_frames(OUT / f"{a}.mp4", work, fr[a])
+            restore_frames(OUT / f"{b}.mp4", work, fr[b] + 10, first=first)
+        else:
+            restore_frames(OUT / f"{sid}.mp4", work, frames - 10 + tail if sid == "sc11" else frames, n=frames - 10)
+            rng.append("1-13")
+        rng.append(f"{frames - 23}-{frames}")
     if rng:                                    # 只補渲改過的格（其餘沿用舊 PNG），再整場重組
         c = subprocess.run(cmd + ["--check"], capture_output=True, text=True)
         if c.returncode or "SAFEFRAME 0\n" not in c.stdout:
@@ -119,12 +132,14 @@ def main():
                             "-frames:v", str(n), "-vf", ",".join(vf + ["format=yuv420p"]), "-c:v", "libx264", "-crf", "16", "-r", "30", str(dst)],
                            check=True)
             print(dst)
+        drop_frames(work, {OUT / f"{a}.mp4": na, OUT / f"{b}.mp4": nb + 10})
         return
     got = len(list(work.glob("f_*.png")))
     if got < frames:
         sys.exit(f"{sid}：只渲出 {got}/{frames} 格，不合成")
     if sid == "sc11":
-        return join_tail(work, frames - 10, tail)
+        join_tail(work, frames - 10, tail)
+        return drop_frames(work, {OUT / "sc11.mp4": frames - 10 + tail})
     fi, fo = FADES.get(sid, (0.4, 0.4))
     n = frames - 10
     vf = []
@@ -135,6 +150,7 @@ def main():
     subprocess.run([ffmpeg(), "-v", "error", "-y", "-framerate", "30", "-start_number", "1", "-i", str(work / "f_%04d.png"),
                     "-vf", ",".join(vf + ["format=yuv420p"]), "-c:v", "libx264", "-crf", "16", "-r", "30", str(dst)], check=True)
     print(dst)
+    drop_frames(work, {dst: frames})
 
 
 if __name__ == "__main__":

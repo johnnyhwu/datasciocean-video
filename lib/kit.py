@@ -156,7 +156,7 @@ def pill(s, color, frac=0.04, fill=0.18, pad=0.24, txt=None, bold=False):
 
 
 def tag(s="示意", color=None, frac=0.038):
-    """示意標籤：自己補的數字、例子、重畫的估讀圖都要掛（規格 §5.5、§6.8）。
+    """畫面小字標籤，例如「代入公式計算」。舉例不掛「示意」，由旁白交代（使用者 2026-11-08）。
     v2 風格：小字＋細底線，不用膠囊框（2026-11-07 使用者嫌膠囊像小學生做的）。"""
     return note(s, color or MUTED, frac)
 

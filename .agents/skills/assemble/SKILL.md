@@ -85,7 +85,7 @@ uv run python lib/package.py <id> --nomusic # → 無音樂版（對照用）
 
 ## 關卡 3 審查包（`videos/<id>/review/gate3.md`）
 
-- 成片路徑：`out/<id>/deliver/<id>.mp4`，請使用者**用手機看完**。另外附無音樂版。
+- 成片完整路徑，請使用者**用手機看完**：音樂停用期間交 `out/<id>/deliver/<id>-nomusic.mp4`；恢復後交 `<id>.mp4`，另附無音樂版。
 - **被程式標記的項目**：
   - 疑似夾帶事實的包裝句（framing）；
   - 示意例子；

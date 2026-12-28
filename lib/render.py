@@ -6,7 +6,7 @@
 - -q l：480p30，檢查用；-q h：1080p30，成片用。只重渲改過的場景：--scenes。
 - 渲完印出每場的版面檢查（out/<id>/layout-<場>.txt）。同一場渲染失敗 3 次就停下回報（規格 §4.3）。
 - 串接只在所有場景都有 1080p 檔時做（-q h）。格數必須等於 timeline 的 frames。
-- v3 Blender 高光鏡頭（選用，見 animate skill「Blender MCP 混合管線」）：script.json 的場景寫 "engine": "blender"，
+- Blender 鏡頭（選用，見 .agents/skills/animate/references/3d.md）：script.json 的場景寫 "engine": "blender"，
   並把 Blender 輸出放在 out/<id>/blender/<場景 ID>.mp4（或 .mov）。有檔就用 FFmpeg 縮放成本片解析度、30fps，
   並補尾格／截尾到 timeline 的格數，當成這一場的成片；沒有檔（本機沒有 Blender 或還沒渲）就自動降級，
   照常用 Manim 渲同名的 ThreeDScene 類別。

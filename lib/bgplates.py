@@ -2,7 +2,7 @@
 
 用法：uv run python lib/bgplates.py   → out/_assets/bg/<名稱>.png（不進 git，kit.py 缺檔時自動產生）
 
-品牌哲學「深處的光」（rules/from-social-media/brand-and-layouts.md §2）：背景越往下越深，金光只是氛圍，
+品牌哲學「深處的光」（rules/from-social-media/brand.md §2）：背景越往下越深，金光只是氛圍，
 不能搶走畫面上唯一的金色重點，所以亮度壓得很低。每支影片可以換不同的背景板（反模板）。
 """
 from pathlib import Path

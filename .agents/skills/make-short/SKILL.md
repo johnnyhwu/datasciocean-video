@@ -5,7 +5,7 @@ description: 為已 review 通過的長影片製作 9:16 衍生 Short（45–55 
 
 # 製作衍生 Short（直式 9:16，45–55 秒）
 
-**觸發時機**：原始長影片已通過使用者 review（關卡 3 或關卡 4 核准）後，**由同一個 agent 在同一個影片目錄下接續執行**；Short 也通過使用者 review 後，整支影片任務才算完全結案。
+**觸發時機**：原始長影片已通過使用者 review（關卡 3 或關卡 4 核准）後，**由同一個 agent 在同一個影片目錄下接續執行**。整支影片的結案順序見 `make-video` 第 7 節。
 
 **核心定位（Presentation Layer）**：Short **不是**長片的縮時摘要，而是「**單一痛點／反直覺爆點的白話拆解**」——**事實正確是底線，但 0–3 秒抓眼球、拉高點閱率與完播率才是 Top Priority**。去論文縮寫化、直擊觀眾日常痛點，允許業界背景與生活類比（`framing`），用 45～55 秒讓完全沒讀過論文的陌生人停下來、**真正聽懂背後的因果機制（Aha!）**，再透過 Open Loop 把高意願觀眾導回完整長片。
 
@@ -20,8 +20,9 @@ videos/<id>/short/
 ├── plan.md             # 爆點選題、四段骨架、白話因果鏈、導流鉤子設計
 ├── script.json         # 逐句顯示稿、唸法稿與畫面事件（含雙片尾段 outro_yt / outro_social）
 ├── timeline.json       # 實測時間軸（含兩個片尾的時長）
-├── prose.md            # v3 第一階段口語散文（先寫散文、再切句，同長片 write-script）
-├── scenes.py           # 1080x1920（9:16）Manim 場景（v3：複用長片 ../world.py 的物理隱喻道具與語意色碼）
+├── prose.md            # 第一階段口語散文（先寫散文、再切句，同長片 write-script）
+├── build.py            # 這支 Short 的產線（2D 從 v012 的 short/ 複製；3D 才從 v013 複製）
+├── scenes.py           # 1080x1920（9:16）Manim 場景（複用長片 ../world.py 的道具與語意色碼）
 ├── upload.json         # YouTube Shorts 上傳設定（標題含 #Shorts、說明欄含長片連結）
 ├── upload-result.json  # lib/short_upload.py 上傳／排程後寫入
 └── handoff.json        # 給根目錄主控代理（distribute skill）發佈 IG Reels / Threads 的標準交接檔
@@ -52,6 +53,7 @@ out/<id>/short/         # 不進 git
 | 預設公開時間 | 主片 +1 天 09:00 | 主片 +3 天 09:00，且至少晚第 1 支 2 天 |
 | 成效總覽的名稱 | `<id> (short)` | `<id> (short-2)` |
 
+- **從前一支長片複製 `build.py` 時**，先 `grep -n "sc[0-9]\|v0" build.py`，把寫死的句子 id、文字與音效點改成這一支的。
 - **資料夾一定要同層**，不要放成 `short/2/`：`publish_reel.py` 用 `handoff.json` 往上數固定層數來找 `mp4_path`。
 - **`video_id` 一定要不同**：`publish_reel.py` 靠它判斷「已經發布過」，沿用 `<id>` 的話第 2 支會被擋下。`mp4_path` 要指向 `out/<id>/short-2/short-social.mp4`。
 - **從 `short/` 複製 `build.py`、`scenes.py` 時，先把裡面寫死的 `short` 路徑改掉再執行**，否則會蓋掉第 1 支的音檔與成片：`build.py` 的 `OUT` 結尾改成 `/ HERE.name`、`scenes.py` 的 `OUTD` 結尾改成 `/ SDIR.name`，TTS 花費紀錄的 `short/` 前綴也改成 `short-2/`。改完用 `grep -n '"short"\|short/' videos/<id>/short-2/*.py` 逐行確認。
@@ -63,7 +65,7 @@ out/<id>/short/         # 不進 git
 ## 2. 黃金 50 秒四段腳本公式（嚴控 45～55 秒，上限 58 秒）
 
 **長度與理解度鐵則**：
-- 控制在 **45～55 秒**（約 190～260 個中文字，絕對不可超過 58 秒），三平台（YouTube Shorts / IG Reels / Threads）通吃。
+- 控制在 **45～55 秒**（含一個片尾約 170～205 單位，單位定義見 `rules/speech-rate.md`；絕對不可超過 58 秒。實測 208 單位最長到 57.5 秒），三平台（YouTube Shorts / IG Reels / Threads）通吃。
 - **「聽得懂」優先於「字數少」（v006 Short 實測教訓）**：絕不要為了把時間硬壓到 40 秒，就把講稿砍成電報體短句或跳躍報數！陌生觀眾第一次滑到時沒有長片脈絡，如果只丟「工具砍掉 → 分數跳高 → 重複呼叫變低」卻沒把**中間的因果橋樑**講白話，觀眾看完只會覺得一頭霧水。
 - **必須講透一個完整的生活／操作因果鏈**：「原本的做法到底卡在哪裡（畫面感）→ 換了這個做法後 AI 實際怎麼做（一個具體動作）→ 所以結果為什麼差這麼多」。
 - **口語飽滿像真人工程師聊天**：有自然的鋪陳與轉折詞（「你可能會想說…」「結果反過來…」「關鍵差在這裡…」），句子自然連貫，不唸條列摘要。
@@ -94,23 +96,14 @@ out/<id>/short/         # 不進 git
    - 畫面：中央安全區顯示 DataSci Ocean YouTube 卡片＋長片縮圖預覽＋「完整動畫連結放留言區／主頁」。
    - 口播範例：「完整動畫去 YouTube 搜 DataSci Ocean，連結我也放在留言區了。」
 
-### v3 寫稿與去 AI 味（承襲 `write-script`「v3 兩階段寫稿」，2026-12-26）
+### 寫稿規則（和長片共用，只列差異）
 
-- **兩階段**：先在 `short/prose.md` 用工程師咖啡廳口語把 50 秒講一遍（不切句、不管字幕），唸順了再切成 `script.json` 句段；切句不刪口語過渡詞。
-- **四拍壓縮版**：16–38 秒的 Aha! 段照長片四拍走一次——直覺誤解（一句）→ 生活比喻（就是長片的物理隱喻道具）→ 技術本質 → 關鍵數字驗證。0–3 秒鉤子已經給了結果，驗證拍改成講「為什麼會差這麼多」，不重唸同一組數字。
-- **禁止連續兩句報表唸數字**；Open Loop 至少 1 個（38–52 秒那句就是）。
-- **Humanizer 閘門**：`uv run python lib/checks/humanizer.py <id> --short 1`（第 2 支 `--short 2`）要沒有 must；`short/script.json` 頂層寫 `"narrative": "v3"`、Aha! 段的 segment 標 `"core": true`、句子標 `"beat"`，Open Loop 至少 1 句。程式過了再出聲唸一遍。
-
-### 技術術語用社群慣用說法（承襲 `write-script`，v011 使用者 2026-12-23）
-
-- 先查台灣／中文工程師社群實際怎麼講（Google Search、Google Trends）。社群普遍直接講英文的術語（`Harness`、`Subagent`、`Prompt`、`Context`、`Agent`）在顯示稿、唸法稿、燒入字幕、畫面與 `upload.json`／`handoff.json` 文案一律保留英文，不硬翻成「外殼」這類生硬中文；首次出現時用一句白話交代意思。
-- 長片已經改過的術語，Short 跟著用同一個詞（長片與 Short 規範雙向同步）。
-- 英文名稱 TTS 容易唸錯的（例如 `Pi` 會被唸成「必」），唸法稿照 `rules/pronunciation.md` 改寫（`Pi` → 派），畫面與字幕維持原文。
-
-### TTS 自然語氣白名單（承襲 `narrate/SKILL.md` v007 硬規範）
-- 合成前掃描 `script.json` 的所有 `style`，**嚴禁出現** `放慢`、`拉長`、`模仿逐字`、`無奈`、`傷心`、`落寞`、`沉重`、`遺憾`、`可惜`、`冷靜`、`誇張`、`得意`、`溫和收尾` 等會讓 TTS 拖慢或突變低沉的詞。
-- **80% 句子省略 `style` 或用 `自然清楚、像跟朋友聊天`**，其餘只用白名單：`輕鬆好奇`、`順著接著講`、`語氣稍微提亮`、`自然收束`。
-- 連續子句用短 `hold`（0.15～0.25 秒）保持連貫，核心洞見或關鍵數字揭曉後才給 0.35～0.55 秒留白消化。
+- **兩階段寫稿**（`write-script`「兩階段寫稿」）：先在 `short/prose.md` 把 50 秒講順，再切成 `script.json` 句段。頂層寫 `"narrative": "v3"`，Aha! 段的 segment 標 `"core": true`、句子標 `"beat"`。
+- **四拍壓縮版**：16–38 秒照長片四拍走一次。0–3 秒已經給了結果，所以驗證拍改講「為什麼會差這麼多」，不重唸同一組數字。
+- **Open Loop 至少 1 個**（38–52 秒那句就是）。
+- **Humanizer 閘門**：`uv run python lib/checks/humanizer.py <id> --short 1`（第 2 支 `--short 2`）要沒有 must，再出聲唸一遍。
+- **語氣（`style`）、術語、發音**照 `write-script`「旁白語氣」「技術專有名詞先查社群慣用說法」與 `rules/pronunciation.md`。長片改過的術語，Short 用同一個詞；`upload.json`、`handoff.json` 的文案也一樣。
+- 連續子句用短 `hold`（0.15～0.25 秒），核心洞見或關鍵數字揭曉後給 0.35～0.55 秒。
 
 ---
 
@@ -118,25 +111,24 @@ out/<id>/short/         # 不進 git
 
 **嚴禁把 16:9 長片直接裁切縮放**——必須在 `scenes.py` 中以 `config.pixel_width = 1080; config.pixel_height = 1920; config.frame_width = 9.0; config.frame_height = 16.0` 重新構圖，複用長片 `world.py` 元件庫維持品牌一致性。
 
-**v3 視覺（v013 起，和長片 `animate`「v3 連續空間運鏡」同步）**：主角是長片的**物理隱喻道具**，不是 Bento 文字卡；鏡頭在直式畫面裡上下平移、推近道具內部；**同一時間畫面上字詞 ≤ 4～6 個**（直式更窄，燒入字幕另計）；語意色碼與長片一致。長片有 Blender／`ThreeDScene` 高光鏡頭時，可以用同一個 3D 場景**改成 1080×1920 構圖重渲**一段（不准裁切橫式成片），檔案放 `out/<id>/short/blender/`，沒有 Blender 就用 `ThreeDScene` 直式版或省略。下面「卡片」相關的規則，套在 v3 就是「每個道具＝一個頂層群組」。
-
-**長片是全片 Blender 3D 時**（範例 `videos/v013-active-saddler/short/`）：`scene3d.py` 共用長片的 `rig.py`、`props.py`，把 `Stage.ASPECT` 設成 16/9（高÷寬）重新構圖成 1080×1920；燒入字幕、頂部標題、片尾箭頭由 `build.py` 用 PIL 疊上，不用在 3D 裡做字。約 55 秒加雙片尾要渲約 1 小時。Safe-Frame 的盲點同 `animate`，全尺寸抽格一定要看。
+- **主角是長片的實體道具**，不是文字卡片；鏡頭在直式畫面裡上下平移、推近道具內部。預設 2D，語意色碼與長片一致。
+- **同一時間畫面字詞 ≤ 4～6 個**（燒入字幕另計）。
+- **3D 只在長片本來就有 3D 時才用**：同一個 3D 場景改成直式構圖重渲，做法見 `animate` 的 `references/3d.md` 第 4 節「直式 Short」。
 
 1. **三平台安全區（Hard Rule）**：
    - **頂部預留 12%**（狀態列／搜尋欄）。
    - **底部預留 22%**（標題、說明、音樂列與進度條）。
    - **右側預留 15%**（按讚、留言、分享按鈕柱）。
-   - 所有 Bento 卡片、核心數字、動態字幕必須嚴格鎖在安全區內（`x ∈ [-4.1, 3.15]`，`y ∈ [-4.4, 6.0]`）。
-2. **零重疊與零破版鐵則（v007 + v006 Short 實測教訓，嚴格執行）**：
-   - **單畫面焦點上限**：9:16 豎屏寬度只有橫屏一半，同一時間安全區內**最多只放 1～2 張主卡片**，絕不把 3–4 個元件擠在同一個畫面裡。
-   - **卡片容器化，嚴禁濫用 `overlap_ok`**：把每張 Bento 卡片的「底框＋文字／終端機／標籤／圖示」包成**同一個頂層 `VGroup`**，不要拆成散落頂層物件再用 `overlap_ok` 靜音。
-   - **強制容器內距與元件間距**：卡片內所有文字／子元素距四邊框線至少留 **左右 ≥ 0.30、上下 ≥ 0.25**（絕不貼邊或超框）；不同卡片／元件／標籤之間至少留 **≥ 0.35** 空白；**文字與字幕區上方至少留 ≥ 0.35 空白**。
-   - **換場必先清場（防過場重疊）**：每一拍切換新視覺區塊前，**務必先把上一拍功成身退的舊元件完整 `FadeOut`（或同步 `ReplacementTransform`）清乾淨**，絕不可讓新舊卡片、舊標籤、蓋章或動畫物件在過場或停留時互相重疊蓋字！
+   - 所有道具、核心數字、動態字幕必須嚴格鎖在安全區內（`x ∈ [-4.1, 3.15]`，`y ∈ [-4.4, 6.0]`）。
+2. **零重疊與零破版**（容器內距、間距、一個道具一個 `VGroup` 照 `animate`「版面與可讀性」，直式另外注意）：
+   - **單畫面焦點上限**：同一時間安全區內**最多 1～2 個主道具**。
+   - **字幕區上方至少留 0.35 空白**。
+   - **換場必先清場**：切換新視覺區塊前，先把功成身退的舊元件完整 `FadeOut`（或同步 `ReplacementTransform`），過場中也不可以新舊互相蓋字。
 3. **手機可讀的大字動態字幕**：
    - 手機端常靜音滑動，字幕必須加大加粗、高對比深底膠囊或粗描邊，鎖定在安全區中偏下（`y ≈ -3.6`）。
-   - 每行 **≤ 10–12 個中文字**、最多 2 行；關鍵數字／轉折詞用琥珀金或霓虹綠高亮。
+   - 每行 **≤ 10–12 個中文字**、最多 2 行；關鍵數字／轉折詞用強調色高亮。
    - **字幕防疊字**：切換下一句字幕前必須確保前一句完整移除，不可兩句字幕同時出現在畫面上。
-4. **忠實度（限定分級）**：只用長片已經過 `fact-checker` 核准的主張與數字，不得新增長片與觀念卡中沒有的比較或誇大說法；允許為了吸睛加入業界痛點與生活類比（`framing`）。影響核心數字可信度的「結論性限定」（如自編試算、理論公式、合成環境）旁白一句帶過（或融入 Open Loop），「細節規格型限定」放畫面小字並交給完整長片承接。
+4. **忠實度（限定分級）**：只用長片已經過 `fact-checker` 核准的主張與數字，不得新增長片與觀念卡中沒有的比較或誇大說法；允許為了吸睛加入業界痛點與生活類比（`framing`）。限定條件照 `write-script` 的分級，結論性限定可以融入 Open Loop。
 
 ### v006 Short 實戰避坑清單（必守）
 - **數字心算必須一致**：同一組對比只用同一種標記（如 `44.9% → 69.4%`），不要另寫四捨五入差值（如 `+24.6`），避免觀眾心算覺得對不上。
@@ -149,15 +141,15 @@ out/<id>/short/         # 不進 git
 
 ## 4. 製作、程式檢查與獨立 UX 自審流程
 
-1. **規劃與寫稿**：寫出 `videos/<id>/short/plan.md`（先畫出白話因果鏈）與 `script.json`（含 `outro_yt` 與 `outro_social`，掃描 `style` 符合白名單）。
-2. **TTS 合成與回聽**：用 Gemini TTS（Johnny 複製聲音，已獲長期授權）合成 `out/<id>/short/audio/`，跑 STT 回轉檢查確認零漏唸／零提示洩漏，量測實測時間軸寫入 `timeline.json`（確認總長落在 45～55 秒）。
+1. **規劃與寫稿**：寫出 `videos/<id>/short/plan.md`（先畫出白話因果鏈）與 `script.json`（含 `outro_yt` 與 `outro_social`）。
+2. **TTS 合成與回聽**：用 `narrate` 的同一個聲音合成 `out/<id>/short/audio/`，跑 STT 回轉檢查確認零漏唸／零提示洩漏，量測實測時間軸寫入 `timeline.json`（確認總長落在 45～55 秒）。
 3. **渲染與自動化版面／過場檢查**：
    - Manim 渲染 1080×1920 動畫（共用前段＋兩個片尾段）。
-   - **密集版面檢查（不只查靜止點）**：每 0.25 秒（約每 7–8 格）自動掃描全畫面所有可見物件，檢查：① 安全區出界、② 任意兩個獨立頂層物件邊界框重疊（含過場中與字幕區碰撞）、③ 卡片子元素貼邊／破框（內距 `< 0.14` 直接報錯）。**必須修到零違規才算過關**。
+   - **密集版面檢查（不只查靜止點）**：每 0.25 秒（約每 7–8 格）自動掃描全畫面所有可見物件，檢查：① 安全區出界、② 任意兩個獨立頂層物件邊界框重疊（含過場中與字幕區碰撞）、③ 容器子元素貼邊／破框（內距 `< 0.14` 直接報錯）。**必須修到零違規才算過關**。
    - 響度正規化（-14 LUFS、峰值 ≤ -1 dBFS）並混音輸出 `out/<id>/short/short-yt.mp4` 與 `out/<id>/short/short-social.mp4`。
 4. **全尺寸 1080×1920 關鍵影格＋獨立 `ux-reviewer` 自審（必做）**：
    - 從最終 `short-yt.mp4` 與 `short-social.mp4` 輸出每 1～2 秒及所有轉場／高潮點的全尺寸 `1080×1920` PNG 至 `out/<id>/short/keyframes/`。
-   - 派 **1 位全新獨立的 `ux-reviewer` 子代理**（讀 `.agents/agents/ux-reviewer.md`，只給逐字稿 `script.json` 與 `out/<id>/short/keyframes/*.png`，不給主代理辯解），重點審查三件事：
+   - 派 **1 位全新獨立的 `ux-reviewer` 子代理**（讀 `.agents/agents/ux-reviewer.md`，prompt 寫「Short 審」，只給逐字稿 `script.json` 與 `out/<id>/short/keyframes/*.png`，不給主代理辯解），重點審查三件事：
      1. **理解度**：第一次滑到的陌生人，聽完 50 秒能不能真的聽懂「為什麼會這樣」，還是太簡短／跳躍？
      2. **微觀版面零破版**：逐張看全尺寸 1080×1920 影格，凡發現任何元素重疊、貼邊、破框、蓋字或過場殘影，一律列為 `must`。
      3. **前 3 秒**：只看 t = 0～3 秒的影格與第一句，看得出反直覺的結果和在比什麼嗎？只有鋪陳、定義或空畫面，列為 `must`。
@@ -167,27 +159,15 @@ out/<id>/short/         # 不進 git
    - 同步準備好 `videos/<id>/short/upload.json` 與 `videos/<id>/short/handoff.json`。
 6. **使用者 review OK 後**：
    - YouTube 端：經使用者確認後執行 `uv run python lib/short_upload.py <id> --go` 上傳為私人，定版後執行 `--schedule --go`（預設排在主片公開後 **+1 天 09:00** 二次點火）。
-   - ⚠️ **必做人工步驟：綁定「相關影片（Related Video）」**。API 不能代設，漏綁就少了 Short 導回長片的主要入口。**長片在「私人」狀態下不會出現在 Studio「相關影片」選單裡**（使用者 2026-12-23 實測），所以要等長片定版、設好排程公開（或已公開／不公開 Unlisted）後，才把 `publish-prep` 第 6.6 節的 checklist 連同 Studio 連結交給使用者，**得到「綁好了」的回覆才算 Short 結案**。
+   - ⚠️ **綁定「相關影片」只能由使用者在 Studio 做**：長片排程完成後，把 `publish-prep` 第 6.6 節的 checklist 連同 Studio 連結交給使用者。
    - IG Reels / Threads 端：**本 repo 不碰 IG / Threads API**，只確保 `handoff.json` 欄位完整，交由根目錄主控代理（`distribute` skill）統一分發。
 
 ---
 
 ## 5. `handoff.json` 標準交接格式（給根目錄 `distribute` skill）
 
-Short 定版後，寫入 `videos/<id>/short/handoff.json`（第 2 支寫 `videos/<id>/short-2/handoff.json`，格式相同，`video_id` 用 `<id>-short2`，見第 1 節）：
+交使用者 review 前先寫草稿，上傳後補 `yt_short_url`、`long_video_url`，定版時確認。寫在 `videos/<id>/short/handoff.json`（第 2 支寫 `short-2/handoff.json`，`video_id` 用 `<id>-short2`）。**欄位以根目錄 `docs/contracts.md` 契約 2 為準**，範例見 `videos/v013-active-saddler/short/handoff.json`。本 repo 的約定：
 
-```json
-{
-  "schema_version": 1,
-  "video_id": "v006-bash-vs-typed-tools",
-  "title": "60 個工具全砍掉、只留 1 個 Bash，AI 分數反而從 44.9% 跳到 69.4%？",
-  "mp4_path": "out/v006-bash-vs-typed-tools/short/short-social.mp4",
-  "duration_sec": 49.5,
-  "long_video_url": "https://youtu.be/oA8rohE9e4E",
-  "yt_short_url": "",
-  "ig_caption": "...",
-  "threads_text": "...",
-  "threads_reply_text": "完整 7 分鐘動畫解說（...）：\nhttps://youtu.be/oA8rohE9e4E",
-  "created_at": "2026-12-04T10:00:00+08:00"
-}
-```
+- `mp4_path` 寫相對於 repo 根目錄的路徑，一定指向 `out/<id>/short/short-social.mp4`，不可以是 `short-yt.mp4`。不要寫 worktree 的絕對路徑，worktree 移除後就失效。
+- 另外多填 `title`、`yt_short_url`、`created_at`，方便核對。
+- 文案裡的長片連結用正式的 `https://youtu.be/…`。
