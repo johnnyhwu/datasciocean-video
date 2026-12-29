@@ -9,6 +9,7 @@
 
 影片狀態順序：選題 → 規劃 → 腳本 → 查核 → 旁白 → 動畫 → 合成 → 成片 → 發布準備 → 已發布
 關卡：1 選題（進入規劃前）、2 規劃（進入腳本前）、3 成片（進入發布準備前）、4 發布（標已發布前）。沒有核准紀錄就不能越過關卡。
+進入「旁白」前還要 TeachQuiz 理解度閘門通過，而且之後沒改過腳本（lib/checks/teachquiz.py）。
 """
 import argparse
 import datetime as dt
@@ -20,6 +21,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
 from cards import wiki_commit  # noqa: E402
+from checks import teachquiz  # noqa: E402
 from paths import ROOT, video_dir  # noqa: E402
 
 ORDER = ["選題", "規劃", "腳本", "查核", "旁白", "動畫", "合成", "成片", "發布準備", "已發布"]
@@ -74,6 +76,8 @@ def main():
         g = GATE_BEFORE.get(new)
         if not a.back and g and str(g) not in st["approvals"]:
             sys.exit(f"進入「{new}」前需要關卡 {g} 的核准紀錄（state.py approve）")
+        if not a.back and new == "旁白" and (why := teachquiz.gate(vid)):
+            sys.exit(f"不能進入「旁白」：{why}")
         st["status"] = new
         st["history"].append({"status": new, "at": now(), "note": a.note})
         if new == "成片" and not st.get("finished_at"):

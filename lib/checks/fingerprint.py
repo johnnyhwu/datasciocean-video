@@ -6,7 +6,8 @@
 {"opening_mode": "反直覺問題", "skeleton": ["hook","why","warmup","notice","name","real","limits","takeaway"],
  "visual_devices": ["蹺蹺板","百格圖","印章"], "music": ["curious_pluck","warm_outro"], "title_pattern": "疑問式",
  "mechanism_character": "機器人評審", "background": "glow_center",
- "fixed_lines": ["intro-2", "takeaway-1", "blog-1"]}
+ "fixed_lines": ["intro-2", "takeaway-1", "blog-1"],
+ "thumb_template": "A"}      ← 上傳採用的縮圖模板（publish-prep 第 2 節）；只印出來對照輪替，不算進相似度
 
 相似度＝各欄位的加權平均（集合欄位用 Jaccard，序列用最長共同子序列比例，單值欄位相等算 1）。
 > 0.6（暫定）就交給主流程判斷要不要調整，寫進關卡 3 審查包。
@@ -63,5 +64,8 @@ recent = sorted(others)[-5:]
 rows = [(n, round(sim(me, fp), 2)) for _, n, fp in recent]
 for n, v in rows:
     print(f"{n:30} {v:.2f} {'⚠ 太像' if v > THRESH else ''}")
+last = recent[-1][2].get("thumb_template") if recent else None
+if last and last == me.get("thumb_template"):
+    print(f"⚠ 縮圖模板 {last} 和上一支（{recent[-1][1]}）相同，要輪替")
 print("沒有可比較的影片" if not rows else f"最高相似度 {max(v for _, v in rows):.2f}（門檻 {THRESH}）")
 json.dump({"compared": rows, "threshold": THRESH}, open(video_dir(vid) / "fingerprint-compare.json", "w"), ensure_ascii=False)
