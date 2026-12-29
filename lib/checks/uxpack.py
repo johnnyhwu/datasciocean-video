@@ -134,6 +134,7 @@ for p in paths:
 desc = up.get("description", "").split("\n")
 (dst / "packaging.md").write_text(
     f"# 包裝\n\n- 標題：{title}\n- 縮圖候選：{', '.join(p.stem for p in paths)}（thumb-*.png；手機尺寸 *-phone.png；推薦列 feed-*.png，第一格是這支）\n"
+    f"- 縮圖左上角的「一個動畫看懂」是全頻道固定識別區，不算這支的大字，不用評\n"
     f"- 說明欄前三行：\n\n> " + "\n> ".join(desc[:3]) + "\n")
 n_img = len(list((dst / ("board" if a.board else "filmstrip")).glob("*.png")))
 print(f"→ {dst}（{'分鏡' if a.board else 'filmstrip'} {n_img} 張、縮圖 {len(paths)} 張）")

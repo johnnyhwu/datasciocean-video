@@ -231,4 +231,33 @@ uv run python lib/checks/humanizer.py <id>         # 去 AI 味閘門（見上�
    - **有沒有哪一格的主角是一張寫滿字的卡片？** 有就換成物理道具；任一格畫面字詞 > 6 也要減。
    - **開場的主角，到後面幾站還認得出來嗎？** 認不出來，就把它縮成小卡帶著走。
 5. **派審查員**：照 `make-video` 第 4a 節，`uxpack.py <id> --board`，派 2 個新的 `ux-reviewer`，結果寫進 `review/selfreview.md` 的「分鏡審」。
-6. 修到沒有 `must`。改了句子就只重查那幾句。然後 `state.py set <id> 旁白`，載入 `narrate`。
+6. 修到沒有 `must`。改了句子就只重查那幾句。
+7. **跑 TeachQuiz 理解度閘門**（下一節），通過後 `state.py set <id> 旁白`，載入 `narrate`。沒通過，或通過後又改了旁白、畫面，`state.py` 會擋。
+
+## TeachQuiz 理解度閘門（分鏡審的最後一關；長片與 Short 共用，本節是唯一出處）
+
+`ux-reviewer` 說「看得懂」是感覺，這一關用考的：**沒讀論文的人，看完答得出機制嗎？** 做法取自 Code2Video 的 TeachQuiz，用沒看過影片的對照組，扣掉本來就知道的部分。
+
+**通過**：看後正確率 **≥ 80%**，**而且**比對照組高 **≥ 30 個百分點**。不通過是分鏡審的阻擋項，和 `must` 一樣。
+
+放在 `must` 修完之後跑，因為改了旁白或畫面，結果就過期。四個角色都是**全新的子代理**，不能互相兼任，也不能由你代答：
+
+| 步 | 誰 | 只給它 | 做什麼 |
+|---|---|---|---|
+| 1 出題 | `quiz-maker` | 影片 ID、承諾句、來源卡與這支要講的主張 ID。**不給腳本、分鏡、`plan.md`** | 寫 `videos/<id>/teachquiz/quiz.json`（5 題，每題 2～4 個評分點） |
+| 2 對照組 | `quiz-taker` 甲 | `out/<id>/teachquiz/baseline/`（只有題目） | 回覆存成 `out/<id>/teachquiz/answers/baseline.json` |
+| 3 看後組 | `quiz-taker` 乙 | `out/<id>/teachquiz/watched/`（題目＋腳本＋分鏡） | 回覆存成 `answers/watched.json` |
+| 4 評分 | `quiz-grader` | `out/<id>/teachquiz/grading/sheet.json`（匿名的 X、Y） | 回覆存成 `grading/grades.json` |
+
+```bash
+uv run python lib/checks/teachquiz.py pack <id>     # 第 1 步之後：檢查題目、產生兩份作答素材
+uv run python lib/checks/teachquiz.py blind <id>    # 第 2、3 步之後：匿名
+uv run python lib/checks/teachquiz.py score <id>    # 第 4 步之後 → videos/<id>/teachquiz/result.json，沒過就 exit 1
+```
+
+- 子代理的回覆**原封不動**存檔。第 2、3 步可以同時派；prompt 只寫角色規格和資料夾路徑，不說有另一組，也不說門檻。
+- **看後組的答案要附依據的句 id**，沒附的題目算 0 分：那是模型自己的知識，不是影片教會的。
+- **不通過**：`score` 會列出哪個評分點沒教會。回去補那一步的因果（換比喻、加一格分鏡、拆句），**不要把評分點的字句直接塞進旁白**。改完重查改過的句子，再從 `pack` 重跑；題目沒換就沿用對照組，看後組和評分員都要換新的。最多 3 輪，還不過就停下來回報。
+- **題目無效**（對照組 > 70%，沒看就會）：不是腳本的錯，請新的 `quiz-maker` 重出，告訴它哪幾題太容易。其他情況**不能為了過關換題目**；真的是題目有錯才換，原因寫進 `selfreview.md`。
+- 結果一行寫進 `review/selfreview.md` 的「分鏡審」：對照幾 %、看後幾 %、幾輪、改了什麼。
+- **限制**：作答的是模型，比真的外行懂得多，也看不到動作。通過代表「材料裡有講清楚」，不保證觀眾一定懂；它不取代 `ux-reviewer`。
