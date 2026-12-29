@@ -7,8 +7,8 @@ from pathlib import Path
 
 H = Path(__file__).parent
 V = H.parent.name
-LONG = ""        # 例：https://youtu.be/xxxx（尚未上傳）
-YT = ""
+LONG = "https://youtu.be/54V3_7BUoug"
+YT = "https://youtube.com/shorts/vJ_ysqJgAlA"
 TL = json.loads((H / "timeline.json").read_text())
 MIN = round(json.loads((H.parent / "timeline.json").read_text())["duration"] / 60)
 TITLE = "寫 SKILL.md 真的有用嗎？治得好粗心，治不好判斷力"
@@ -34,7 +34,7 @@ up = {
     "related_video_note": "長片排程公開後，請在 YouTube Studio 把這支 Short 的「相關影片」設為 v014 長片（short-yt.mp4 片尾箭頭指向左下角這顆按鈕）；長片還是私人時選單裡找不到",
 }
 ho = {
-    "schema_version": 1, "video_id": V, "title": TITLE, "mp4_path": f"out/{V}/short/short-social.mp4",
+    "schema_version": 1, "video_id": V, "title": TITLE, "mp4_path": f"/Users/johnnyhwu/Desktop/datasciocean/repos/datasciocean-video/out/{V}/short/short-social.mp4",
     "duration_sec": round(TL["totals"]["outro_social"], 2), "long_video_url": LONG, "yt_short_url": YT,
     "ig_caption": f"""寫一份 SKILL.md 工作說明書給 AI，它就不會再犯錯嗎？
 
