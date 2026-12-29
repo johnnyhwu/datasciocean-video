@@ -1,0 +1,65 @@
+{
+ "video": "v014-agent-skills",
+ "status": "成片",
+ "cards": [
+  "agent-skill-procedural-anchor",
+  "agent-skill-fixes-slips-not-judgment",
+  "agent-skill-gain-vs-raw-uncertain",
+  "agent-skill-distill-from-successes",
+  "agent-skill-library-precision-vs-success"
+ ],
+ "wiki_commit": "47d0b33",
+ "approvals": {
+  "1": {
+   "at": "2026-12-28T14:07+08:00",
+   "note": "使用者 2026-12-28 直接指定 5 張卡與長片＋Short"
+  },
+  "2": {
+   "at": "2026-12-28T14:07+08:00",
+   "note": "使用者 2026-12-28 授權「無須在中途關卡停等，直接做到可審成片一次交付」；不是看過規劃後的核准，包裝選 A 為 Agent 建議"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-28T14:02+08:00",
+   "note": "關卡 1：使用者 2026-12-28 指定 5 張 Demystifying Agent Skills 觀念卡，端到端製作長片＋Short，中途關卡不停等，成片一次交付審片"
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-28T14:07+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-28T14:07+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-28T14:08+08:00",
+   "note": ""
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-28T15:42+08:00",
+   "note": ""
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-28T16:54+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-28T17:02+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-12-28T17:03+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-12-28T17:03+08:00"
+}

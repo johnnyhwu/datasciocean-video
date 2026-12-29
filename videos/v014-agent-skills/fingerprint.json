@@ -1,0 +1,8 @@
+{
+  "opening_mode": "否定動機：寫 Skill 是想教知識，結果只有 4.5% 靠補知識",
+  "skeleton": ["two_towers_hook", "three_ways_to_climb", "bolts_not_knowledge", "wrong_mountain", "failure_map", "tool_wall_100", "zero_line_verdict", "summit_recap"],
+  "visual_devices": ["岩壁世界跨站運鏡", "岩釘塔高矮對比", "三面岩壁（空手／錄影帶／路線卡）", "岩釘特寫", "結帳時間條撞線", "釘錯的山", "執行機吃指令卡", "叉叉地圖", "成敗票券配比色塊", "掛滿的工具牆", "籃子分母", "信賴區間橫桿越過零線"],
+  "title_pattern": "疑問否定動機＋雙百分比",
+  "mechanism_character": "戴頭燈的攀岩機器人小岩",
+  "fixed_lines": ["intro-2", "blog-2"]
+}
