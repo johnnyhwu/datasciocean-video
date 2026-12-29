@@ -164,6 +164,14 @@ out/<id>/short/         # 不進 git
 6. **使用者 review OK 後**：
    - YouTube 端：經使用者確認後執行 `uv run python lib/short_upload.py <id> --go` 上傳為私人，定版後執行 `--schedule --go`（預設排在主片公開後 **+1 天 09:00** 二次點火）。
    - ⚠️ **綁定「相關影片」只能由使用者在 Studio 做**：長片排程完成後，把 `publish-prep` 第 6.6 節的 checklist 連同 Studio 連結交給使用者。
+   - **置頂留言（雙重導流；實驗 E11）**：「相關影片」是一個沒有說明的按鈕，置頂留言負責講清楚**為什麼值得點**。在 `short/upload.json` 寫：
+     ```json
+     "pinned_comment": {"lead": "Verify 都寫進 SKILL.md 了，AI 為什麼還是會寫錯演算法？", "chapter": "治得好粗心，治不好判斷"}
+     ```
+     再跑 `uv run python lib/short_upload.py <id> --comment`（第 2 支加 `--n 2`）。程式會補上長片標題、那一章的時間與連結，並擋掉罐頭文案、章名不對、長片還沒公開。
+     - `lead` 寫**這支 Short 沒講完、長片那一章有回答**的具體問題，15～120 字。不寫「完整版看這裡」，不加片中沒有的事實。
+     - **Shorts 留言和說明欄裡的網址點不開**（YouTube 2023-08 起的防垃圾措施，`rules/external-rules.md`），所以文案先請觀眾點左下角的「相關影片」，網址只是備用。沒綁「相關影片」，這則留言就沒有作用。
+     - **由使用者貼上並置頂**：YouTube API 沒有置頂功能，留言又是公開發言，所以 `--comment` 只印文案、不連線，也沒有 `--go`。Short 和長片都公開後，把文案和印出的步驟連同「相關影片」checklist 一起交給使用者。
    - IG Reels / Threads 端：**本 repo 不碰 IG / Threads API**，只確保 `handoff.json` 欄位完整，交由根目錄主控代理（`distribute` skill）統一分發。
 
 ---
@@ -175,3 +183,23 @@ out/<id>/short/         # 不進 git
 - `mp4_path` 寫**主 clone 的絕對路徑**，例如 `/Users/johnnyhwu/Desktop/datasciocean/repos/datasciocean-video/out/<video-id>/short/short-social.mp4`（第 2 支是 `short-2/`）。一定指向 `short-social.mp4`，不可以是 `short-yt.mp4`。不要寫相對路徑，也不要寫 `.worktrees/` 底下的路徑（worktree 移除後就失效）；成片由 Root Main Agent 收尾時歸位到主 clone，在那之前這個路徑還沒有檔案是正常的。
 - 另外多填 `title`、`yt_short_url`、`created_at`，方便核對。
 - 文案裡的長片連結用正式的 `https://youtu.be/…`。
+
+---
+
+## 6. 探測 Short（還沒有長片）
+
+用來測題目有沒有人要看，再決定要不要做長片。什麼時候用、怎麼判讀見 `select-topic`「先用 Short 探測」。做法照本檔，只有這些不同：
+
+| 項目 | 探測 Short |
+|---|---|
+| ID 與資料夾 | `p<三位數>-<slug>`，檔案一樣放 `videos/<id>/short/`、`out/<id>/short/`，工具指令照常 |
+| 論文名 | **標題、第一句、第一幀都不放論文名**，用觀眾認得的大詞與怪現象；旁白說「有一份研究」。論文名與連結放說明欄。這一點取代第 2 節的「明確點名論文」 |
+| 查核 | 沒有長片腳本可以沿用，**要自己查核**：派 `fact-checker` 對 `short/script.json` 逐句標記，寫 `short/factcheck.json`，再跑 `claims.py <id> --short 1`。同樣只用卡上可用的主張 |
+| TeachQuiz、`ux-reviewer`、使用者 review | 照第 4 節，一項都不省 |
+| 片尾 | 兩個版本都**不指左下角、不說「看完整動畫」**（還沒有長片）。改成一句留言邀請，例如「想看我們把它整個拆開，留言告訴我」 |
+| 道具 | 沒有 `world.py`，直接在 `short/scenes.py` 畫，之後做長片時再搬 |
+| 排程 | `--schedule` 沒有主片可以對，預設是隔天 09:00；避開其他 Short 同一天，用 `--at` 指定 |
+| `handoff.json` | `long_video_url` 省略（契約的選填欄位）；`threads_reply_text` 放文章連結 |
+| 紀錄 | 公開後在 `state/short-probes.md` 補一列 |
+
+**升級成長片之後**：長片公開後，在探測 Short 的 `upload.json` 加 `"long_video": "<長片 ID>"` 與 `pinned_comment`，跑 `--comment`，並請使用者把這支的「相關影片」綁到新長片。新長片照常再做自己的衍生 Short，爆點要和探測那支不同。

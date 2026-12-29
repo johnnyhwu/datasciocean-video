@@ -8,6 +8,8 @@
     uv run python lib/analytics.py <影片 ID> d7      # 抓發布後第 1～7 天的數據（d28：第 1～28 天）
     uv run python lib/analytics.py <影片 ID> d7 --show   # 只印已經存好的結果
     uv run python lib/analytics.py --overview       # 頻道總覽：最近 28 天哪些影片帶來觀看與訂閱＋我們每支影片的累計
+    uv run python lib/analytics.py --triage-48h     # 48 小時包裝急診：公開 36～72 小時（沒診斷過的補到 120 小時）的長片，判換包裝還是檢討開頭
+    uv run python lib/analytics.py --triage-48h <影片 ID>… [--show]   # 指定影片，不管時數；--show 只印存好的結果
     uv run python lib/analytics.py --ctr <影片 ID>… --since 2026-12-29 --until 2027-01-25   # 跨片合併點閱率＋95% 區間＋樣本數閘門（判讀實驗用）
 
 只讀取（範圍 yt-analytics.readonly），授權存在 secrets/youtube_analytics_token.json（不進 git）。設定見 docs/youtube-upload.md。
@@ -21,6 +23,7 @@ import re
 import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import ROOT, SHORT_DIRS, video_dir  # noqa: E402
@@ -33,9 +36,17 @@ LAG = 3   # 數據延遲的天數
 # 樣本數閘門（YT-P0-4，2026-12-28；規則見 state/experiments.md「樣本數閘門」）
 MIN_IMPRESSIONS = 2000   # 合併曝光不到這個數，點閱率只記「樣本不足」
 MIN_VIEWS = 100          # 觀看不到這個數，留存（看完比例、流失位置）不判
+# 48 小時包裝急診（YT-P1-10；規則見 retrospective skill 第 1.2 節）。這是「要不要動手」的門檻，不是實驗判讀
+TRIAGE_HOURS = (36, 72)      # 正常診斷的時段
+TRIAGE_LATE = 120            # reach 報表晚 1～2 天，沒診斷過的補到這個時數
+TRIAGE_IMPRESSIONS = 100     # 「高曝光」：兩三天就拿到以往長片 28 天的平均曝光（v002～v004 平均 99）
+BASE_CTR = 0.0223            # 長片合併點閱率基準（state/experiments.md 的 E1，v001～v010）
+HOOK_DROP = 0.30             # 前 30 秒流失到這個比例算急跌（和 E4 的門檻相同）
+YT_DAY = ZoneInfo("America/Los_Angeles")   # YouTube 報表的「一天」是太平洋時間：台北 09:00 公開，算在前一天
 
 
-def published():
+def releases():
+    """[(影片 ID, 公開時間 datetime, YouTube ID)]"""
     out = []
     for d in sorted((ROOT / "videos").iterdir()):
         st, up = d / "state.json", d / "upload-result.json"
@@ -43,12 +54,16 @@ def published():
             continue
         s, r = json.loads(st.read_text()), json.loads(up.read_text())
         if s.get("status") == "已發布" and s.get("published_at"):
-            out.append((d.name, datetime.fromisoformat(s["published_at"]).date(), r["video_id"]))
+            out.append((d.name, datetime.fromisoformat(s["published_at"]).astimezone(), r["video_id"]))
         elif r.get("scheduled_at") and datetime.fromisoformat(r["scheduled_at"]) <= datetime.now().astimezone():
             # 排程時間已過、狀態還沒改：照排程時間算（提醒：跑 state.py set <id> 已發布）
             print(f"提醒：{d.name} 已在 {r['scheduled_at']} 排程公開，請跑 state.py set {d.name} 已發布", file=sys.stderr)
-            out.append((d.name, datetime.fromisoformat(r["scheduled_at"]).date(), r["video_id"]))
+            out.append((d.name, datetime.fromisoformat(r["scheduled_at"]).astimezone(), r["video_id"]))
     return out
+
+
+def published():
+    return [(n, at.date(), v) for n, at, v in releases()]
 
 
 def _short_ids(short):
@@ -121,6 +136,96 @@ def due(today=None):
             have = (video_dir(vid) / f"{w}.json").exists()
             rows.append((vid, w, "已抓" if have else ("到期" if today >= ready else f"{ready.isoformat()} 到期")))
     return rows
+
+
+# ---- 48 小時包裝急診 ----
+
+def triage_due(now=None):
+    """該急診的長片：[(影片 ID, 公開幾小時, 是不是補診)]。已經存過 triage48.json 的不列。"""
+    now = now or datetime.now().astimezone()
+    out = []
+    for vid, at, _ in releases():
+        h = (now - at).total_seconds() / 3600
+        if TRIAGE_HOURS[0] <= h <= TRIAGE_LATE and not (video_dir(vid) / "triage48.json").exists():
+            out.append((vid, h, h > TRIAGE_HOURS[1]))
+    return out
+
+
+def diagnose(impressions, clicks, views=0, lost30=None):
+    """急診判別（純計算）→ {"verdict", "reasons"}。impressions 是 None 代表報表還沒到。
+
+    點閱率低：95% 區間上限低於基準才算（和 state/experiments.md「樣本數閘門」的判法相同），100 次曝光 0 點擊還不算低。
+    點閱率不低：點估計 ≥ 基準就看開頭，因為「檢討開頭」不改線上的東西，誤判成本低。"""
+    if impressions is None:
+        return {"verdict": "wait", "reasons": ["reach 報表還沒涵蓋到公開後第一個完整的一天"]}
+    if impressions < TRIAGE_IMPRESSIONS:
+        return {"verdict": "low_exposure", "reasons": [f"曝光 {impressions} < {TRIAGE_IMPRESSIONS}：YouTube 還沒推，看不出包裝好壞"]}
+    ctr, (lo, hi) = clicks / impressions, wilson(clicks, impressions)
+    rate = f"曝光 {impressions}、點閱率 {ctr * 100:.2f}%（95% 區間 {lo * 100:.2f}%～{hi * 100:.2f}%），基準 {BASE_CTR * 100:.2f}%"
+    if hi < BASE_CTR:
+        return {"verdict": "repackage", "reasons": [rate + "：區間上限低於基準"]}
+    if ctr < BASE_CTR:
+        return {"verdict": "unclear", "reasons": [rate + "：偏低，但區間還包含基準"]}
+    if lost30 is None:
+        return {"verdict": "no_retention", "reasons": [rate, "沒有留存曲線（觀看太少時 YouTube 不提供），開頭無法判斷"]}
+    drop = f"前 30 秒流失 {lost30 * 100:.0f} 個百分點（門檻 {HOOK_DROP * 100:.0f}）"
+    if lost30 < HOOK_DROP:
+        return {"verdict": "ok", "reasons": [rate, drop]}
+    if views < MIN_VIEWS:
+        return {"verdict": "hook_hint", "reasons": [rate, drop, f"觀看 {views} < {MIN_VIEWS}，只當線索"]}
+    return {"verdict": "hook", "reasons": [rate, drop]}
+
+
+TRIAGE_ACTION = {
+    "wait": "數據還沒到，沒有存檔。明天再跑一次。",
+    "low_exposure": "不要換包裝。檢查題目有沒有掛到大詞（select-topic 需求四題）、Short 的「相關影片」有沒有綁。",
+    "repackage": "【高曝光低點閱率】建議立刻換備用縮圖／標題：先把下面的備用包裝給使用者看，同意後用 lib/repackage.py（先 --backup，可還原）。",
+    "unclear": "先不換，等 d7 再看。",
+    "no_retention": "包裝沒問題，先不動。d7 再看留存。",
+    "ok": "包裝和開頭都沒有警訊，不動。",
+    "hook_hint": "【點閱率不低、開頭可能急跌】樣本太少，先記成線索，d7 再確認。",
+    "hook": "【點閱率不低、前 30 秒急跌】檢討開頭：對照 write-script「前 30 秒」逐條看哪一格沒做到。影片不能換檔，改的是下一支；也檢查標題承諾有沒有在前 15 秒接住。",
+}
+
+
+def triage(vid):
+    """抓公開至今的曝光、點閱率、觀看與前 30 秒流失並診斷。數據夠才存 videos/<id>/triage48.json。"""
+    at, video_id = next((a, v) for n, a, v in releases() if n == vid)
+    start, today = at.astimezone(YT_DAY).date(), datetime.now(YT_DAY).date()
+    _, rows = reach_rows()
+    newest = max((d for d, _ in rows), default="")
+    imp = clicks = None
+    if newest >= (start + timedelta(days=1)).strftime("%Y%m%d"):     # 公開當天只有幾小時，至少要多一個完整的一天
+        r = reach_window(rows, start).get(video_id, {"impressions": 0, "clicks": 0})
+        imp, clicks = r["impressions"], r["clicks"]
+    views, lost30 = 0, None
+    if imp is not None:
+        ya = service()
+        q = lambda **kw: ya.reports().query(ids="channel==MINE", startDate=start.isoformat(), endDate=today.isoformat(),
+                                            filters=f"video=={video_id}", **kw).execute().get("rows") or []
+        views = (q(metrics="views") or [[0]])[0][0]
+        curve = [(r[0], r[1]) for r in q(metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio", sort="elapsedVideoTimeRatio")]
+        if curve:
+            lost30 = by_scene(curve, json.loads((video_dir(vid) / "timeline.json").read_text()))[2]
+    out = {"video": vid, "video_id": video_id, "published_at": at.isoformat(timespec="minutes"),
+           "fetched_at": datetime.now().astimezone().isoformat(timespec="minutes"),
+           "hours": round((datetime.now().astimezone() - at).total_seconds() / 3600, 1), "reach_until": newest,
+           "impressions": imp, "clicks": clicks, "views": views, "lost_first_30s": lost30, **diagnose(imp, clicks, views, lost30)}
+    if out["verdict"] != "wait":
+        (video_dir(vid) / "triage48.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    return out
+
+
+def show_triage(o):
+    print(f"{o['video']} 48 小時急診（公開 {o['hours']:.0f} 小時，reach 報表到 {o['reach_until'] or '—'}，抓取 {o['fetched_at']}）")
+    for r in o["reasons"]:
+        print(f"  {r}")
+    print(f"  → {TRIAGE_ACTION[o['verdict']]}")
+    if o["verdict"] == "repackage":
+        up = video_dir(o["video"]) / "upload.json"
+        b = json.loads(up.read_text()).get("backup_package") if up.exists() else None
+        print(f"  備用包裝：標題「{b.get('title', '—')}」、縮圖 {b.get('thumbnail', '—')}" if b
+              else "  備用包裝：upload.json 沒有 backup_package，從 review/gate4.md 的標題候選與 thumbs/ 通過盲測的另一張挑")
 
 
 def service(api="youtubeAnalytics", version="v2"):
@@ -401,9 +506,24 @@ def main():
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--overview", action="store_true", help="頻道總覽＋每支已發布影片的累計（每支影片做完、選下一題之前跑）")
     ap.add_argument("--ctr", nargs="+", metavar="ID", help="跨片合併點閱率（影片 ID 或 YouTube ID）")
+    ap.add_argument("--triage-48h", dest="triage", nargs="*", metavar="ID", help="48 小時包裝急診（不給 ID 就診斷所有到時間的長片）")
     ap.add_argument("--since", type=date.fromisoformat, help="和 --ctr 一起用：起日（含）")
     ap.add_argument("--until", type=date.fromisoformat, help="和 --ctr 一起用：迄日（含）")
     a = ap.parse_args()
+    if a.triage is not None:
+        unknown = set(a.triage) - {n for n, _, _ in releases()}
+        if unknown:
+            sys.exit(f"不是已公開的長片：{'、'.join(sorted(unknown))}")
+        ids = a.triage or [v for v, _, _ in triage_due()]
+        if not ids:
+            print(f"沒有要急診的影片（公開 {TRIAGE_HOURS[0]}～{TRIAGE_HOURS[1]} 小時，沒診斷過的補到 {TRIAGE_LATE} 小時）")
+        for vid in ids:
+            p = video_dir(vid) / "triage48.json"
+            if a.show and not p.exists():
+                print(f"{vid}：還沒有診斷結果")
+                continue
+            show_triage(json.loads(p.read_text()) if a.show else triage(vid))
+        return
     if a.ctr:
         by_name = {n: v for v, n in ours_by_id().items()}
         ids = [by_name.get(i, i) for i in a.ctr]
@@ -425,6 +545,8 @@ def main():
             print("沒有已發布的影片")
         for vid, w, st in rows:
             print(f"{'→' if st == '到期' else ' '} {vid}  {w}  {st}")
+        for vid, h, late in triage_due():
+            print(f"→ {vid}  48 小時急診{'（補診）' if late else ''}  已公開 {h:.0f} 小時：跑 `uv run python lib/analytics.py --triage-48h`")
         if any(st == "到期" for _, _, st in rows):
             print("有到期的：跑 `uv run python lib/analytics.py <id> <d7|d28>`，把結果講給使用者聽（見 retrospective skill）。")
         return
