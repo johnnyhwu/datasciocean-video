@@ -5,7 +5,7 @@ import json
 import sys
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -182,6 +182,65 @@ class ReachTest(unittest.TestCase):
         self.assertEqual(lo, 0)
         self.assertAlmostEqual(hi, .037, places=3)
         self.assertIsNone(analytics.wilson(0, 0))
+
+
+class TriageTest(Base):
+    def published(self, hours):
+        self.write("v001-a/state.json", {"status": "已發布", "published_at": (datetime.now().astimezone() - timedelta(hours=hours)).isoformat()})
+
+    def test_window(self):
+        for hours, want in ((35, None), (37, False), (71, False), (73, True), (119, True), (121, None)):
+            with self.subTest(hours):
+                self.published(hours)
+                got = analytics.triage_due()
+                self.assertEqual([x[2] for x in got], [] if want is None else [want])
+        self.published(48)
+        self.write("v001-a/triage48.json", {})
+        self.assertEqual(analytics.triage_due(), [])          # 診斷過就不再列
+
+    def test_verdicts(self):
+        for args, want in (((None, None), "wait"),
+                           ((99, 0), "low_exposure"),
+                           ((100, 0), "unclear"),              # 100 次 0 點擊：區間上限 3.7%，還不能說低
+                           ((400, 1), "repackage"),
+                           ((400, 1, 500, .9), "repackage"),   # 兩種都有時先處理包裝
+                           ((400, 20), "no_retention"),
+                           ((400, 20, 150, .29), "ok"),
+                           ((400, 20, 150, .30), "hook"),
+                           ((400, 20, 99, .53), "hook_hint")):  # 觀看沒過閘門只當線索
+            with self.subTest(args):
+                self.assertEqual(analytics.diagnose(*args)["verdict"], want)
+                self.assertIn(want, analytics.TRIAGE_ACTION)
+
+    def run_triage(self, reach_days, curve):
+        """公開 48 小時；reach_days：{公開後第幾個太平洋日: (曝光, 點閱率)}"""
+        self.published(48)
+        self.write("v001-a/timeline.json", {"duration": 100, "scenes": [
+            {"id": "s", "start": 0, "duration": 100, "sentences": [{"id": "a", "start": 0, "display": "x"}]}]})
+        start = analytics.releases()[0][1].astimezone(analytics.YT_DAY).date()
+        rows = {((start + timedelta(days=d)).strftime("%Y%m%d"), LONG): v for d, v in reach_days.items()}
+        ya = mock.Mock()
+        ya.reports.return_value.query.side_effect = lambda **kw: mock.Mock(
+            execute=lambda: {"rows": curve if kw.get("dimensions") else [[200]]})
+        with mock.patch.object(analytics, "reach_rows", return_value=(1, rows)), mock.patch.object(analytics, "service", return_value=ya):
+            return analytics.triage("v001-a"), (self.root / "videos/v001-a/triage48.json").exists()
+
+    def test_waits_until_first_full_day(self):
+        o, saved = self.run_triage({0: (500, 0)}, [])
+        self.assertEqual((o["verdict"], saved), ("wait", False))       # 沒存檔，下次還會提醒
+
+    def test_triage_end_to_end(self):
+        o, saved = self.run_triage({0: (100, .05), 1: (300, .05)}, [[.01, 1.0], [.3, .5], [1.0, .2]])
+        self.assertEqual((o["impressions"], o["clicks"], o["lost_first_30s"], o["verdict"], saved), (400, 20, .5, "hook", True))
+
+    def test_repackage_prints_backup(self):
+        self.write("v001-a/upload.json", {"backup_package": {"title": "備用標題", "thumbnail": "thumbs/B.png"}})
+        o, _ = self.run_triage({0: (100, 0), 1: (300, 0)}, [])
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            analytics.show_triage(o)
+        self.assertIn("備用標題", buf.getvalue())
+        self.assertIn("同意後", buf.getvalue())
 
 
 if __name__ == "__main__":

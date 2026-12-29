@@ -10,6 +10,7 @@
     uv run python lib/short_upload.py <影片 ID> --schedule --go     # 真的排程
     uv run python lib/short_upload.py <影片 ID> --schedule --at 2026-12-06T09:00 --go
     uv run python lib/short_upload.py <影片 ID> --status            # 同步線上隱私與排程時間
+    uv run python lib/short_upload.py <影片 ID> --comment           # 產生置頂留言文案與貼上步驟（永遠不連線、不發文）
 
 一長片拆 2 支 Short 時，第 2 支（videos/<id>/short-2/）的每個指令都加 `--n 2`；不加就是第 1 支（short/）。
 第 2 支預設排在主片公開後 +3 天 09:00，而且至少晚第 1 支 2 天。
@@ -18,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -114,6 +116,73 @@ def plan(vid: str, n: int = 1) -> tuple[Path, dict, dict, list[str]]:
     return video, spec, body, problems
 
 
+def chapters(vid: str) -> list[tuple[str, int, str]]:
+    """長片 chapters.txt → [(時間文字, 秒, 章名)]"""
+    p = video_dir(vid) / "chapters.txt"
+    out = []
+    for line in p.read_text().splitlines() if p.exists() else []:
+        m = re.match(r"((?:\d+:)?\d+:\d\d)\s+(.+)", line.strip())
+        if m:
+            sec = 0
+            for x in m.group(1).split(":"):
+                sec = sec * 60 + int(x)
+            out.append((m.group(1), sec, m.group(2)))
+    return out
+
+
+GENERIC = re.compile(r"記得訂閱|按讚|完整版(看|在)這|^更多(內容|細節)|觀念卡|卡上")
+
+
+def pinned_comment(vid: str, n: int = 1) -> tuple[str, list[str]]:
+    """置頂留言文案與問題清單。設定在 short/upload.json：
+    "pinned_comment": {"lead": "這支沒講完的那個問題", "chapter": "長片章名"}
+    探測 Short 升級成長片後，另外加 "long_video": "<長片的影片 ID>"（預設就是同資料夾的長片）。"""
+    spec = json.loads((short_dir(vid, n) / "upload.json").read_text())
+    long_vid = spec.get("long_video") or vid
+    res_path, up_path = video_dir(long_vid) / "upload-result.json", video_dir(long_vid) / "upload.json"
+    if not res_path.exists() or not up_path.exists():
+        return "", [f"{long_vid} 沒有已上傳的長片。探測 Short 等升級的長片上傳後，在 upload.json 填 long_video 再產生"]
+    res, title = json.loads(res_path.read_text()), json.loads(up_path.read_text()).get("title", "")
+    problems = []
+    c = spec.get("pinned_comment") or {}
+    lead, name, chaps = c.get("lead", "").strip(), c.get("chapter", ""), chapters(long_vid)
+    if len(lead) < 15:
+        problems.append("pinned_comment.lead 沒寫或太短：寫出這支 Short 沒講完、長片有回答的那個具體問題")
+    if len(lead) > 120:
+        problems.append("lead 超過 120 字，手機上會被收起來")
+    if GENERIC.search(lead):
+        problems.append("lead 是罐頭文案或有內部用語，改成只有這支 Short 才會寫的內容")
+    if re.search(r"https?://", lead):
+        problems.append("lead 不要放連結，程式會自動帶長片連結")
+    hit = next((x for x in chaps if x[2] == name), None)
+    if not hit:
+        problems.append("pinned_comment.chapter 要是長片的章名：" + "／".join(x[2] for x in chaps))
+    at = datetime.fromisoformat(res["scheduled_at"]) if res.get("scheduled_at") else None
+    if res.get("privacy") != "public" and (at is None or at > datetime.now(ZoneInfo(TZ))):
+        problems.append(f"長片還沒公開（{res.get('scheduled_at', '未排程')}），先不要貼：觀眾會打不開")
+    where = f"從 {hit[0]}「{hit[2]}」開始看" if hit else ""
+    url = f"https://youtu.be/{res['video_id']}" + (f"?t={hit[1]}" if hit and hit[1] else "")
+    return f"{lead}\n\n▶ 點影片左下角的「相關影片」看完整動畫，{where}\n《{title}》\n{url}", problems
+
+
+def do_comment(a: argparse.Namespace) -> None:
+    if a.go:
+        sys.exit("--comment 沒有 --go：API 不能置頂，留言也是公開發言，所以一律由使用者在 YouTube 貼上並置頂。")
+    if not (short_dir(a.vid, a.n) / "upload.json").exists():
+        sys.exit(f"找不到 {SHORT_DIRS[a.n]}/upload.json")
+    text, problems = pinned_comment(a.vid, a.n)
+    if text:
+        print(f"置頂留言文案（預演，沒有連線）：\n{'-' * 30}\n{text}\n{'-' * 30}")
+    if problems:
+        sys.exit("問題：\n" + "\n".join(f"  - {p}" for p in problems))
+    res_path = short_dir(a.vid, a.n) / "upload-result.json"
+    url = json.loads(res_path.read_text()).get("url", "") if res_path.exists() else "（Short 還沒上傳）"
+    print(f"請使用者手動做（Short 和長片都公開之後）：\n"
+          f"  1. 確認「相關影片」已綁好：Shorts 留言裡的網址點不開，真正能點的是左下角那顆\n"
+          f"  2. 用 DataSci Ocean 頻道身分打開 {url}，貼上文案\n"
+          f"  3. 留言右邊的選單 → 置頂；用另一個帳號或無痕視窗確認看得到")
+
+
 def do_schedule(a: argparse.Namespace) -> None:
     res_path = short_dir(a.vid, a.n) / "upload-result.json"
     res = json.loads(res_path.read_text()) if res_path.exists() else {}
@@ -163,8 +232,12 @@ def main() -> None:
     ap.add_argument("--schedule", action="store_true")
     ap.add_argument("--at", default="")
     ap.add_argument("--status", action="store_true")
+    ap.add_argument("--comment", action="store_true", help="產生置頂留言文案（只印出，不發文）")
     a = ap.parse_args()
 
+    if a.comment:
+        do_comment(a)
+        return
     if a.schedule or a.status:
         do_schedule(a)
         return

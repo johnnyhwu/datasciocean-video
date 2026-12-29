@@ -14,6 +14,7 @@ uv run python lib/state.py list
 ```
 
 - 有影片停在某個狀態：照下表載入那一步的 skill，從那裡接續。已完成的產物（音檔、場景）有快取，不要重做。
+- `p` 開頭、狀態顯示「探測Short」的不是長片：進度看 `state/short-probes.md`，做法見 `make-short` 第 6 節。
 - 沒有進行中的影片：先讀 `state/performance.md`（過去影片的成效和「下一支要改的事」；上一支做完後還沒跑頻道總覽的話，先照 `retrospective` 第 1 節跑），再從第 1 步「選題」開始。目標是增加訂閱數和觀看數。
 
 ## 2. 步驟
@@ -29,8 +30,8 @@ uv run python lib/state.py list
 | 7 | 合成 | `assemble` | 混入品牌音樂與音效、打包 | 響度、長度、格數檢查通過 | — |
 | 8 | 成片 | `assemble`（後半）＋本檔第 4 節 | 成片自檢；先做標題與縮圖草案（`publish-prep` 1、2 節）與**縮圖九宮格盲測**；**觀眾體驗自審最多 2 輪**；審查包 | 所有程式檢查通過；自審沒有 `must`；至少一張縮圖通過盲測（或註明暫定） | **關卡 3** |
 | 9 | 發布準備 | `publish-prep` | 標題、縮圖、三語說明 | 使用者定稿標題與縮圖 | **關卡 4** → 同意後上傳私人 → 使用者說定版 → 排程 → 寫回執（第 7 節） |
-| 10 | （無獨立狀態，維持「發布準備」；進度看 `short/` 裡的檔案） | `make-short` | 針對本長片製作 45–55 秒（上限 58 秒）9:16 衍生 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）、上傳 YT Short 成私人、產出 `short/handoff.json`；有 2 個獨立爆點時可選拆 2 支（第 2 支在 `short-2/`） | 使用者 review Short OK；`handoff.json` 就緒 | Short 定版排程（主片後 +1 天 09:00；第 2 支 +3 天）→ 第 7 節結案 |
-| — | 已發布 | `retrospective` | 第 7、28 天抓成效；回顧 | — | — |
+| 10 | （無獨立狀態，維持「發布準備」；進度看 `short/` 裡的檔案） | `make-short` | 針對本長片製作 60–95 秒 9:16 衍生 Short（雙片尾：`short-yt.mp4` + `short-social.mp4`）、上傳 YT Short 成私人、產出 `short/handoff.json`；有 2 個獨立爆點時可選拆 2 支（第 2 支在 `short-2/`） | 使用者 review Short OK；`handoff.json` 就緒 | Short 定版排程（主片後 +1 天 09:00；第 2 支 +3 天）→ 第 7 節結案 |
+| — | 已發布 | `retrospective` | 公開 36～72 小時做包裝急診；第 7、28 天抓成效；回顧 | — | — |
 
 **順序不能跳。** 三個最貴的教訓：
 
@@ -134,7 +135,7 @@ v004 只做了成片審：四個審查員都指出「工具段像清單」「同
 1. 關卡 3 核准後就可以開始做 Short，不必等長片定版。長片過關卡 4、Short 經使用者 review 後，各自得到同意再上傳成私人，開 PR 或更新既有的 PR。
 2. 使用者看完說「定版」→ 先排程長片，再排程 Short；只說其中一支定版，就只排那一支（`publish-prep` 第 6 節、`make-short` 第 4 節）。
 3. 寫出 `publish-receipt.json` 與 `short/handoff.json`，連同 `upload.json`、`upload-result.json`、`state.json` 推上**同一個 PR**。同時在 `state/experiments.md` 的「影片套用對照表」補一列。PR 已經先合併的話，請 Root Main Agent 保留 worktree，另開一個小 PR 補上。
-4. 把「相關影片」綁定 checklist 交給使用者（`publish-prep` 第 6.6 節）。長片公開前可能還綁不到，就列為待辦。
+4. 把「相關影片」綁定 checklist 與置頂留言文案（`make-short` 第 4 節）交給使用者（`publish-prep` 第 6.6 節）。長片公開前可能還綁不到，就列為待辦。
 5. 跑 `uv run python lib/cleanup.py <id>`（只預演），把結果寫進 PR。**到這裡就停**：不 merge、不刪 worktree、不執行 `--go`。
 
 PR 說明要有：成片的完整絕對路徑、沒經過人眼人耳確認的部分、待辦。

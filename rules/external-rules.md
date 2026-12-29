@@ -21,6 +21,8 @@
 | 額度 | 上傳有自己的額度：每次 1 單位，每天 100 次。縮圖 `thumbnails.set` 50 單位、字幕 `captions.insert` 400 單位，算在一般的每天 10,000 單位 | 上傳：官方；縮圖與字幕：第三方引用官方計算器 |
 | 可以設定 | 標題、說明、多語標題與說明（localizations）、隱私狀態、排程（`publishAt`）、AI 揭露（`status.containsSyntheticMedia`）、為兒童製作、縮圖、字幕、加入播放清單 | 官方 |
 | 不能設定 | 片尾畫面、標題縮圖的 A/B 測試、自動配音。這些只能在 Studio 手動做 | 官方文件沒有對應的方法 |
+| 留言（查證 2026-12-29） | `commentThreads` 只有 `list`、`insert`，文件裡沒有置頂的方法，置頂只能手動 | 官方文件沒有對應的方法 |
+| Shorts 的連結（查證 2026-12-29） | Shorts 的留言與說明欄裡的網址不能點；導流到長片靠「相關影片」，只能在 Studio 綁 | 官方（support.google.com/youtube/answer/13748639） |
 | 授權 | OAuth，範圍 `youtube.upload`（上傳）加 `youtube.force-ssl`（字幕）。同意畫面留在「測試」狀態時，refresh token 7 天過期，每次發片可能要重新登入 | 官方；7 天是 Google OAuth 的一般規定 |
 
 ## 旁白 TTS：VoxCPM2（查證 2026-12-28）

@@ -1,6 +1,7 @@
 """查核紀錄的程式檢查（規格 §4.2「標記」、§5.5–5.7）。LLM 查核員做判斷，這支只做能用規則判斷的事。
 
-用法：uv run python lib/checks/claims.py <影片 ID>
+用法：uv run python lib/checks/claims.py <影片 ID> [--short 1]
+（--short 給沒有長片的探測 Short：改讀寫 videos/<id>/short/ 底下的 script.json 與 factcheck*.json）
 
 讀 videos/<id>/factcheck.json（查核員產出）：
 {"sentences": {"a1": {"tag": "card_claim", "refs": ["<卡 ID>#c3"], "verdict": "pass", "note": ""}, ...},
@@ -22,6 +23,7 @@ tag ∈ card_claim | prerequisite | illustration | framing | fixed_line
 9. 觀眾看得到的文字（旁白、字幕、畫面）不能出現內部用語（使用者 2026-11-08：「觀念卡」是我們內部的溝通方式，
    觀眾不知道也不應該知道）：觀念卡、卡上、這張卡、作者說、作者認為……（INTERNAL）。代入計算的畫面標註寫「代入公式計算」。
 """
+import argparse
 import json
 import re
 import sys
@@ -29,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import cards  # noqa: E402
-from paths import ROOT, load_script, video_dir  # noqa: E402
+from paths import ROOT, SHORT_DIRS, video_dir  # noqa: E402
 from textutil import units  # noqa: E402
 
 TAGS = {"card_claim", "prerequisite", "illustration", "framing", "fixed_line"}
@@ -120,9 +122,14 @@ def check_calc(calc, src_text, extra=None):
 
 
 def main():
-    vid = sys.argv[1]
-    spec = load_script(vid)
-    fc = json.loads((video_dir(vid) / "factcheck.json").read_text())
+    ap = argparse.ArgumentParser()
+    ap.add_argument("vid")
+    ap.add_argument("--short", type=int, choices=sorted(SHORT_DIRS))
+    a = ap.parse_args()
+    d = video_dir(a.vid) / SHORT_DIRS[a.short] if a.short else video_dir(a.vid)
+    spec = json.loads((d / "script.json").read_text())
+    spec.setdefault("scenes", spec.get("segments"))      # Short 的腳本用 segments
+    fc = json.loads((d / "factcheck.json").read_text())
     S, SCR = fc.get("sentences", {}), fc.get("screen", {})
     problems, flagged = [], []
     sents = [s for sc in spec["scenes"] for s in sc["sentences"]]
@@ -199,7 +206,7 @@ def main():
     if ratio > 1 / 3:
         problems.append(f"前置知識佔 {ratio:.0%}，超過 1/3")
     out = {"problems": problems, "flagged_for_gate3": flagged, "prerequisite_ratio": round(ratio, 3)}
-    (video_dir(vid) / "factcheck-program.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (d / "factcheck-program.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(json.dumps(out, ensure_ascii=False, indent=1))
     sys.exit(1 if problems else 0)
 

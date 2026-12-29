@@ -120,7 +120,7 @@ uv run python lib/checks/thumb_grid.py score <id>                # → videos/<i
 
 ## 5. 關卡 4
 
-審查包 `videos/<id>/review/gate4.md`：標題候選與建議、縮圖（三張各用哪個模板、九宮格盲測的名次與認對與否、是不是暫定）、說明欄有沒有要改、上傳設定。使用者定稿後記錄核准：
+審查包 `videos/<id>/review/gate4.md`：標題候選與建議、縮圖（三張各用哪個模板、九宮格盲測的名次與認對與否、是不是暫定）、說明欄有沒有要改、上傳設定。另外定好**備用包裝**，一起給使用者看：另一個標題，加另一張通過盲測的縮圖（和採用的那張不同模板），寫進 `upload.json`：`"backup_package": {"title": "…", "thumbnail": "videos/<id>/thumbs/B.png"}`。`upload.py` 不會用到它；48 小時急診（`retrospective` 第 1.2 節）判定要換時直接拿出來，不用臨時重做。使用者定稿後記錄核准：
 
 ```bash
 uv run python lib/state.py approve <id> 4 --note "定案的標題；使用者的原話"
@@ -178,6 +178,8 @@ API 做不到、要使用者在 Studio 手動做的：**Short 的「相關影片
 - [ ] 如果清單裡仍選不到長片，等長片實際公開後、Short 公開前再綁一次
 - [ ] Short 公開後，用手機打開它，確認左下角看得到長片連結、點了會到對的影片
 
+- [ ] 貼上置頂留言（文案由 `short_upload.py <id> --comment` 產生，步驟見 `make-short` 第 4 節）
+
 使用者明確回覆「綁好了」才算完成；還沒回覆就寫進交付摘要的待辦，不能當成已完成。之後 `lib/analytics.py` 會在長片的 Short 連結流量是 0 時印警告（`retrospective` 第 1 節）。
 
 ## 7. 公開之後（排程時間到了，或使用者自己按了公開）
@@ -189,6 +191,6 @@ uv run python lib/state.py set <id> 已發布      # 有排程時，發布時間
 uv run python lib/analytics.py --due            # 確認 d7、d28 的到期日有列出來
 ```
 
-告訴使用者 d7、d28 哪一天到期，以及到時候 Agent 會自己抓數據（`retrospective` 的「成效追蹤」）。
+告訴使用者 48 小時急診（`retrospective` 第 1.2 節）、d7、d28 哪一天到期，以及到時候 Agent 會自己抓數據（`retrospective` 的「成效追蹤」）。
 
 接著跑一次頻道總覽（`retrospective` 第 1 節的「每支影片做完之後」），把結果和下一支打算怎麼改講給使用者聽。這些更新推上影片的 PR（已合併就另開小 PR），commit 前先得到同意。

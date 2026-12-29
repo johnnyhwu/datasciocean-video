@@ -5,6 +5,7 @@
   uv run python lib/state.py new <影片 ID> --cards a,b,c         建立影片（記下 concept-wiki commit 與來源卡）
   uv run python lib/state.py set <影片 ID> <狀態> [--note "…"]    前進到下一個狀態（只能照順序；退回用 --back）
   uv run python lib/state.py approve <影片 ID> <關卡 1-4> --note "使用者原話摘要"
+  探測 Short（沒有長片）用 p<三位數>-<slug>，只借這裡記來源卡與核准，不走下面的狀態順序；進度看 state/short-probes.md
   uv run python lib/state.py card <卡 ID> waiting|unsuitable|candidate --note "原因"
 
 影片狀態順序：選題 → 規劃 → 腳本 → 查核 → 旁白 → 動畫 → 合成 → 成片 → 發布準備 → 已發布
@@ -14,6 +15,7 @@
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -53,7 +55,8 @@ def main():
         for d in sorted((ROOT / "videos").iterdir()):
             if (d / "state.json").exists() and not d.name.startswith("_"):
                 st = json.loads((d / "state.json").read_text())
-                print(f"{d.name:32} {st['status']:6} 卡：{','.join(st['cards'])}  關卡：{sorted(map(int, st['approvals']))}")
+                status = "探測Short" if re.match(r"p\d{3}-", d.name) else st["status"]
+                print(f"{d.name:32} {status:6} 卡：{','.join(st['cards'])}  關卡：{sorted(map(int, st['approvals']))}")
         return
     if a.cmd == "card":
         cid, status = a.args
