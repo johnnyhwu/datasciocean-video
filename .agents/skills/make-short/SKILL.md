@@ -54,8 +54,8 @@ out/<id>/short/         # 不進 git
 | 成效總覽的名稱 | `<id> (short)` | `<id> (short-2)` |
 
 - **從前一支長片複製 `build.py` 時**，先 `grep -n "sc[0-9]\|v0" build.py`，把寫死的句子 id、文字與音效點改成這一支的。
-- **資料夾一定要同層**，不要放成 `short/2/`：`publish_reel.py` 用 `handoff.json` 往上數固定層數來找 `mp4_path`。
-- **`video_id` 一定要不同**：`publish_reel.py` 靠它判斷「已經發布過」，沿用 `<id>` 的話第 2 支會被擋下。`mp4_path` 要指向 `out/<id>/short-2/short-social.mp4`。
+- **資料夾一定要同層**，不要放成 `short/2/`：各工具都照 `videos/<id>/short-2/` 這個層級找檔案。
+- **`video_id` 一定要不同**：`publish_reel.py` 靠它判斷「已經發布過」，沿用 `<id>` 的話第 2 支會被擋下。`mp4_path` 要指向第 2 支的 `short-2/short-social.mp4`（同樣寫主 clone 絕對路徑，見第 5 節）。
 - **從 `short/` 複製 `build.py`、`scenes.py` 時，先把裡面寫死的 `short` 路徑改掉再執行**，否則會蓋掉第 1 支的音檔與成片：`build.py` 的 `OUT` 結尾改成 `/ HERE.name`、`scenes.py` 的 `OUTD` 結尾改成 `/ SDIR.name`。改完用 `grep -n '"short"\|short/' videos/<id>/short-2/*.py` 逐行確認。
 - 第 4 節的檢查、`ux-reviewer` 自審、使用者 review、「相關影片」綁定，**兩支各做一次**。
 - 交付時把兩個 `handoff.json` 的完整路徑都列出來，提醒根目錄主控代理有 2 支要發（`distribute` 的範例指令只寫了 `short/`）。
@@ -168,8 +168,8 @@ out/<id>/short/         # 不進 git
 
 ## 5. `handoff.json` 標準交接格式（給根目錄 `distribute` skill）
 
-交使用者 review 前先寫草稿，上傳後補 `yt_short_url`、`long_video_url`，定版時確認。寫在 `videos/<id>/short/handoff.json`（第 2 支寫 `short-2/handoff.json`，`video_id` 用 `<id>-short2`）。**欄位以根目錄 `docs/contracts.md` 契約 2 為準**，範例見 `videos/v013-active-saddler/short/handoff.json`。本 repo 的約定：
+交使用者 review 前先寫草稿，上傳後補 `yt_short_url`、`long_video_url`，定版時確認。寫在 `videos/<id>/short/handoff.json`（第 2 支寫 `short-2/handoff.json`，`video_id` 用 `<id>-short2`）。**欄位以根目錄 `docs/contracts.md` 契約 2 為準**，範例見 `videos/v014-agent-skills/short/handoff.json`。本 repo 的約定：
 
-- `mp4_path` 寫相對於 repo 根目錄的路徑，一定指向 `out/<id>/short/short-social.mp4`，不可以是 `short-yt.mp4`。不要寫 worktree 的絕對路徑，worktree 移除後就失效。
+- `mp4_path` 寫**主 clone 的絕對路徑**，例如 `/Users/johnnyhwu/Desktop/datasciocean/repos/datasciocean-video/out/<video-id>/short/short-social.mp4`（第 2 支是 `short-2/`）。一定指向 `short-social.mp4`，不可以是 `short-yt.mp4`。不要寫相對路徑，也不要寫 `.worktrees/` 底下的路徑（worktree 移除後就失效）；成片由 Root Main Agent 收尾時歸位到主 clone，在那之前這個路徑還沒有檔案是正常的。
 - 另外多填 `title`、`yt_short_url`、`created_at`，方便核對。
 - 文案裡的長片連結用正式的 `https://youtu.be/…`。
