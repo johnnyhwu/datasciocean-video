@@ -23,8 +23,26 @@ from paths import ffmpeg  # noqa: E402
 
 OUT = ROOT / "out" / VID / "short"
 FPS = 30
+DEFAULT_TEMPO = 1.25
 SEG_SCENE = {"main": "Main", "outro_yt": "OutroYT", "outro_social": "OutroSocial"}
 FINAL = {"outro_yt": "short-yt.mp4", "outro_social": "short-social.mp4"}
+
+
+def audio_dir(tempo):
+    return OUT / ("audio" if abs(tempo - 1.0) < 1e-6 else f"audio-x{int(round(tempo * 100))}")
+
+
+def atempo_chain(tempo):
+    """將任意正數倍速拆成 ffmpeg atempo 允許範圍 [0.5, 2.0] 的保音高濾鏡鏈。"""
+    parts, t = [], float(tempo)
+    while t > 2.0:
+        parts.append("atempo=2.0")
+        t /= 2.0
+    while t < 0.5:
+        parts.append("atempo=0.5")
+        t /= 0.5
+    parts.append(f"atempo={t:.6g}")
+    return ",".join(parts)
 
 
 def spec():
@@ -43,6 +61,10 @@ def cmd_tts(a):
 # ---------------- 時間軸 ----------------
 def cmd_timeline(a):
     sp = spec()
+    tempo = round(float(a.tempo), 4)
+    if tempo <= 0:
+        sys.exit("--tempo 必須大於 0")
+    adir = audio_dir(tempo)
     rp = OUT / "audio/report.json"
     rep = json.loads(rp.read_text()) if rp.exists() else {}
     import tts as V
@@ -60,8 +82,15 @@ def cmd_timeline(a):
             if rep.get(s["id"], {}).get("key") != k:
                 if not a.estimate:
                     sys.exit(f"{s['id']} 沒有對應的實測音檔；先跑 tts，或加 --estimate。")
-                rep[s["id"]] = {"dur": round(units(s["say"]) / 4.1, 3)}
+                rep[s["id"]] = {"dur": round(units(s["say"]) / 4.1 / tempo, 3)}
                 est.append(s["id"])
+            elif abs(tempo - 1.0) >= 1e-6:
+                adir.mkdir(parents=True, exist_ok=True)
+                src = OUT / "audio" / f"{s['id']}.wav"
+                dst = adir / f"{s['id']}.wav"
+                subprocess.run([ffmpeg(), "-v", "error", "-y", "-i", str(src), "-af", atempo_chain(tempo), str(dst)], check=True)
+                with wave.open(str(dst)) as w:
+                    rep[s["id"]] = {**rep[s["id"]], "dur": round(w.getnframes() / w.getframerate(), 3)}
     gap = sp.get("gap", 0.2)
     segs = {}
     for g in sp["segments"]:
@@ -80,14 +109,16 @@ def cmd_timeline(a):
         t += g.get("tail", 0.0) - gap
         frames = round(t * FPS)
         segs[g["id"]] = {"scene": SEG_SCENE[g["id"]], "duration": round(frames / FPS, 3), "frames": frames, "sentences": sents}
-    out = {"video": VID, "kind": "short", "estimated": est, "fps": FPS, "width": 1080, "height": 1920, "segments": segs,
+    out = {"video": VID, "kind": "short", "tempo": tempo, "audio_dir": adir.name, "estimated": est,
+           "fps": FPS, "width": 1080, "height": 1920, "segments": segs,
            "totals": {k: round(segs["main"]["duration"] + segs[k]["duration"], 3) for k in FINAL}}
     (HERE / "timeline.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    print(f"tempo={tempo}x  audio_dir={adir.name}")
     for k, v in segs.items():
         print(f"{k:13} {v['duration']:6.2f}s  " + " ".join(f"{s['id']}@{s['start']:.2f}" for s in v["sentences"]))
     for k, v in out["totals"].items():
         ok = 45 <= v <= 115
-        print(f"{FINAL[k]}: {v:.2f}s {'✓' if ok else '✗ 超出 45–115 秒'}{'（目標 75–110）' if ok and not 75 <= v <= 110 else ''}")
+        print(f"{FINAL[k]}: {v:.2f}s {'✓' if ok else '✗ 超出 45–115 秒'}{'（目標 60–95）' if ok and not 60 <= v <= 95 else ''}")
 
 
 # ---------------- 渲染 ----------------
@@ -141,12 +172,14 @@ def cmd_package(a):
     bank = MX.sfx_bank()
     cache = {}
 
+    adir = OUT / T.get("audio_dir", "audio")
+
     def seg_audio(seg):
         S = T["segments"][seg]
         n = round(S["frames"] / FPS * SR)
         voice = np.zeros(n)
         for s in S["sentences"]:
-            x = MX.load_mono(OUT / f"audio/{s['id']}.wav")
+            x = MX.load_mono(adir / f"{s['id']}.wav")
             x = x * MX.db(-20) / MX.rms_active(x)
             pk = np.abs(x).max()
             if pk > 0.95:
@@ -243,6 +276,7 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--estimate", action="store_true")
+    ap.add_argument("--tempo", type=float, default=DEFAULT_TEMPO)
     ap.add_argument("-q", default="l", choices=["l", "h"])
     ap.add_argument("--scenes", default="")
     a = ap.parse_args()
