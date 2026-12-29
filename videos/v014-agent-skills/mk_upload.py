@@ -86,7 +86,7 @@ up = {
 }
 (H / "upload.json").write_text(json.dumps(up, ensure_ascii=False, indent=1) + "\n")
 (H / "chapters.txt").write_text("\n".join(f"{a} {b}" for a, b in zip(stamp, CH["zh-TW"])) + "\n")
-(H / "upload.md").write_text(f"""# v014 上傳草稿（尚未上傳，等審片）
+(H / "upload.md").write_text(f"""# v014 上傳清單（已上傳並排程，見 upload-result.json）
 
 ## 標題候選
 1. **{T['zh-TW']}**（建議；配縮圖 A：具體工具＋雙數字＋反直覺）
