@@ -1,6 +1,6 @@
 {
  "video": "v013-active-saddler",
- "status": "發布準備",
+ "status": "已發布",
  "cards": [
   "activesaddler-curriculum-overview-results",
   "activesaddler-failure-pattern-arms",
@@ -72,7 +72,14 @@
    "status": "發布準備",
    "at": "2026-12-28T10:21+08:00",
    "note": ""
+  },
+  {
+   "status": "已發布",
+   "at": "2027-01-01T11:55+08:00",
+   "note": "2027-01-01 以 --status 確認線上為 public"
   }
  ],
- "finished_at": "2026-12-27T20:04+08:00"
+ "finished_at": "2026-12-27T20:04+08:00",
+ "published_at": "2027-01-01T09:00+08:00",
+ "url": "https://youtu.be/bB8npnCwCiI"
 }

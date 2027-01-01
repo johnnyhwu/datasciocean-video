@@ -1,0 +1,17 @@
+{
+ "video": "v012-harness-design",
+ "video_id": "OW1DicePsw4",
+ "published_at": "2026-12-29T09:00+08:00",
+ "fetched_at": "2027-01-01T11:55+08:00",
+ "hours": 74.9,
+ "reach_until": "20261230",
+ "impressions": 1532,
+ "clicks": 82,
+ "views": 302,
+ "lost_first_30s": 0.515,
+ "verdict": "hook",
+ "reasons": [
+  "曝光 1532、點閱率 5.35%（95% 區間 4.33%～6.60%），基準 2.23%",
+  "前 30 秒流失 52 個百分點（門檻 30）"
+ ]
+}
