@@ -5,7 +5,7 @@
 
 用法：
     uv run python lib/analytics.py --due            # 列出每支已發布影片的 d7、d28 狀態（不連線）
-    uv run python lib/analytics.py <影片 ID> d7      # 抓發布後第 1～7 天的數據（d28：第 1～28 天）
+    uv run python lib/analytics.py <影片 ID> d7      # 抓公開當天＋之後 7 個完整日的數據（d28：28 個）
     uv run python lib/analytics.py <影片 ID> d7 --show   # 只印已經存好的結果
     uv run python lib/analytics.py --overview       # 頻道總覽：最近 28 天哪些影片帶來觀看與訂閱＋我們每支影片的累計
     uv run python lib/analytics.py --triage-48h     # 48 小時包裝急診：公開 36～72 小時（沒診斷過的補到 120 小時）的長片，判換包裝還是檢討開頭
@@ -16,6 +16,7 @@
 曝光次數與點閱率：Analytics API 沒有，改用 Reporting API 的 reach 報表（`reach()`，`--overview` 會一起抓）。
 GCP 專案要啟用兩個 API：YouTube Analytics API、YouTube Reporting API。
 數據大約延遲 2～3 天，所以發布後第 N+3 天才算到期。
+「一天」以 YouTube 報表的太平洋時間為準（`yt_day()`）：台北 09:00 公開，公開當天是太平洋的前一天。
 """
 import argparse
 import json
@@ -63,7 +64,21 @@ def releases():
 
 
 def published():
+    """公開日期是台北日期，只用來顯示；查 YouTube 報表的起日要用 yt_day()。"""
     return [(n, at.date(), v) for n, at, v in releases()]
+
+
+def yt_day(at):
+    """公開時間（有時區的 datetime）落在 YouTube 報表的哪一天。用台北日期當起日會漏掉公開當天的觀看（v012 少算 120 多次）。"""
+    return at.astimezone(YT_DAY).date()
+
+
+def window_days(at, window):
+    """d7／d28 的 (起日, 迄日, 到期日)。起迄是太平洋日期：公開當天（通常不滿一天）＋之後 N 個完整日。
+    到期日是台北日期：太平洋的迄日在台北的隔天下午才結束，所以多加 1 天，再加數據延遲。"""
+    start = yt_day(at)
+    end = start + timedelta(days=WINDOWS[window])
+    return start, end, end + timedelta(days=1 + LAG)
 
 
 def _short_ids(short):
@@ -130,9 +145,9 @@ def related_video_warnings(sources, to, fetched_at, short_views=None):
 def due(today=None):
     today = today or date.today()
     rows = []
-    for vid, pub, _ in published():
-        for w, n in WINDOWS.items():
-            ready = pub + timedelta(days=n + LAG)
+    for vid, at, _ in releases():
+        for w in WINDOWS:
+            ready = window_days(at, w)[2]
             have = (video_dir(vid) / f"{w}.json").exists()
             rows.append((vid, w, "已抓" if have else ("到期" if today >= ready else f"{ready.isoformat()} 到期")))
     return rows
@@ -191,7 +206,7 @@ TRIAGE_ACTION = {
 def triage(vid):
     """抓公開至今的曝光、點閱率、觀看與前 30 秒流失並診斷。數據夠才存 videos/<id>/triage48.json。"""
     at, video_id = next((a, v) for n, a, v in releases() if n == vid)
-    start, today = at.astimezone(YT_DAY).date(), datetime.now(YT_DAY).date()
+    start, today = yt_day(at), datetime.now(YT_DAY).date()
     _, rows = reach_rows()
     newest = max((d for d, _ in rows), default="")
     imp = clicks = None
@@ -367,10 +382,10 @@ def by_scene(curve, timeline):
 
 
 def fetch(vid, window):
-    pub, video_id = next((p, v) for n, p, v in published() if n == vid)
-    start, end = pub, pub + timedelta(days=WINDOWS[window] - 1)
-    if date.today() < end + timedelta(days=LAG):
-        print(f"提醒：{window} 的數據要到 {(end + timedelta(days=LAG)).isoformat()} 才完整，現在抓到的是部分數據。")
+    at, video_id = next((a, v) for n, a, v in releases() if n == vid)
+    start, end, ready = window_days(at, window)
+    if date.today() < ready:
+        print(f"提醒：{window} 的數據要到 {ready.isoformat()} 才完整，現在抓到的是部分數據。")
     ya = service()
     q = lambda **kw: ya.reports().query(ids="channel==MINE", startDate=start.isoformat(), endDate=end.isoformat(),
                                         filters=f"video=={video_id}", **kw).execute()
@@ -413,12 +428,14 @@ def overview(days=28):
     by_video = [dict(zip(["video_id", "views", "minutes", "avg_pct", "subs"], r), ours=ours.get(r[0])) for r in top.get("rows", [])]
     src = q(start, end, metrics="views", dimensions="insightTrafficSourceType", sort="-views")
     mine = []
-    for vid, pub, video_id in published():
-        t = row(q(pub, max(pub, end), metrics="views,estimatedMinutesWatched,averageViewPercentage,subscribersGained", filters=f"video=={video_id}"))
+    for vid, at, video_id in releases():
+        first = yt_day(at)
+        t = row(q(first, max(first, end), metrics="views,estimatedMinutesWatched,averageViewPercentage,subscribersGained", filters=f"video=={video_id}"))
         title = json.loads((video_dir(vid) / "upload.json").read_text()).get("title", "") if (video_dir(vid) / "upload.json").exists() else ""
-        mine.append({"video": vid, "title": title, "published": pub.isoformat(), "days": (end - pub).days + 1, **t})
+        mine.append({"video": vid, "title": title, "published": at.date().isoformat(), "from": first.isoformat(), "days": (end - first).days + 1, **t})
     for m, (_, _, video_id) in zip(mine, published()):
-        s = q(date.fromisoformat(m["published"]), max(date.fromisoformat(m["published"]), end), metrics="views",
+        first = date.fromisoformat(m["from"])
+        s = q(first, max(first, end), metrics="views",
               dimensions="insightTrafficSourceType", filters=f"video=={video_id}", sort="-views")
         m["traffic_sources"] = dict(s.get("rows", []))
         v = m.get("views") or 0
@@ -435,7 +452,7 @@ def overview(days=28):
     out = {"fetched_at": datetime.now().astimezone().isoformat(timespec="minutes"), "from": start.isoformat(), "to": end.isoformat(),
            "channel": chan, "traffic_sources": [dict(zip(["source", "views"], r)) for r in src.get("rows", [])],
            "top_videos": by_video, "ours_lifetime": mine, "reach_note": reach_note,
-           "_note": "top_videos 的 ours：長片是影片 ID，衍生 Short 是「影片 ID (short)」（第 2 支是 (short-2)），為空的是頻道轉型前的舊影片（程式教學）。ours_lifetime 只含長片。曝光與點閱率來自 Reporting API 的 reach 報表（每天一份，累計）。"}
+           "_note": "top_videos 的 ours：長片是影片 ID，衍生 Short 是「影片 ID (short)」（第 2 支是 (short-2)），為空的是頻道轉型前的舊影片（程式教學）。ours_lifetime 只含長片；published 是台北日期，from 是累計的起日（太平洋日期，YouTube 的公開當天）。曝光與點閱率來自 Reporting API 的 reach 報表（每天一份，累計）。"}
     (ROOT / "state/performance.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     with open(ROOT / "state/performance.jsonl", "a") as f:
         f.write(json.dumps(out, ensure_ascii=False) + "\n")

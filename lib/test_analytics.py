@@ -83,6 +83,68 @@ class OursTest(Base):
         self.assertEqual({r[0] for r in analytics.due(date(2026, 3, 1))}, {"v001-a"})
 
 
+class PublishDayTest(Base):
+    """YouTube 以太平洋時間分日：查詢的起日要是公開當下的太平洋日期，不是台北日期。"""
+
+    def publish(self, at):
+        self.write("v001-a/state.json", {"status": "已發布", "published_at": at})
+
+    def queries(self, fn):
+        """跑 fn，回傳它對這支長片發出的所有 (startDate, endDate)。"""
+        seen = []
+
+        def query(**kw):
+            if "filters" in kw:
+                seen.append((kw["startDate"], kw["endDate"]))
+            return mock.Mock(execute=lambda: {"columnHeaders": [], "rows": []})
+
+        ya = mock.Mock()
+        ya.reports.return_value.query.side_effect = query
+        with mock.patch.object(analytics, "service", return_value=ya), \
+                mock.patch.object(analytics, "reach", return_value={"reports": 0, "videos": {}}), \
+                contextlib.redirect_stdout(io.StringIO()):
+            return fn(), seen
+
+    def test_yt_day_boundaries(self):
+        for at, want in (("2026-12-29T09:00+08:00", date(2026, 12, 28)),     # v012：太平洋 12-28 17:00
+                         ("2026-12-29T15:59+08:00", date(2026, 12, 28)),     # 冬令換日是台北 16:00
+                         ("2026-12-29T16:00+08:00", date(2026, 12, 29)),
+                         ("2026-07-10T14:59+08:00", date(2026, 7, 9)),       # 夏令換日是台北 15:00
+                         ("2026-07-10T15:00+08:00", date(2026, 7, 10)),
+                         ("2027-01-01T09:00+08:00", date(2026, 12, 31)),     # v013：跨年
+                         ("2027-01-01T01:00+00:00", date(2026, 12, 31))):    # 同一刻用 UTC 寫也一樣
+            with self.subTest(at):
+                self.assertEqual(analytics.yt_day(datetime.fromisoformat(at)), want)
+
+    def test_fetch_includes_publish_day(self):
+        self.publish("2026-12-29T09:00+08:00")
+        for w, end in (("d7", "2027-01-04"), ("d28", "2027-01-25")):
+            with self.subTest(w):
+                o, seen = self.queries(lambda: analytics.fetch("v001-a", w))
+                self.assertEqual((o["from"], o["to"]), ("2026-12-28", end))
+                self.assertEqual(set(seen), {("2026-12-28", end)})           # 總計、留存、來源、每日都用同一段
+
+    def test_overview_lifetime_includes_publish_day(self):
+        self.publish("2026-12-29T09:00+08:00")
+        o, seen = self.queries(analytics.overview)
+        m = o["ours_lifetime"][0]
+        self.assertEqual((m["published"], m["from"]), ("2026-12-29", "2026-12-28"))
+        self.assertEqual(len(seen), 2)                                       # 累計和流量來源兩次查詢都要對
+        self.assertEqual({s for s, _ in seen}, {"2026-12-28"})
+
+    def test_overview_just_published_has_valid_range(self):
+        self.publish(datetime.now().astimezone().isoformat())
+        _, seen = self.queries(analytics.overview)
+        self.assertTrue(seen and all(s <= e for s, e in seen))
+
+    def test_due_date(self):
+        """迄日在太平洋過完、再加 3 天延遲才到期；台北 09:00 公開的影片是第 N+3 天。"""
+        self.publish("2026-12-29T09:00+08:00")
+        status = lambda d: dict(r[1:] for r in analytics.due(d))["d7"]
+        self.assertEqual(status(date(2027, 1, 7)), "2027-01-08 到期")
+        self.assertEqual(status(date(2027, 1, 8)), "到期")
+
+
 class RelatedVideoTest(Base):
     """Short 2026-01-02 公開；數據涵蓋到 2026-01-07。"""
     TO, FETCHED = "2026-01-07", "2026-01-11T10:00+08:00"

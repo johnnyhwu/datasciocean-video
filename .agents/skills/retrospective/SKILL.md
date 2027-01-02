@@ -43,7 +43,7 @@ uv run python lib/analytics.py --overview --show  # 之後再看一次，不連�
 uv run python lib/analytics.py --due
 ```
 
-列出每支已發布影片的 d7（發布後第 1～7 天）、d28（第 1～28 天）狀態。數據延遲約 3 天，所以發布後第 10 天、第 31 天才算到期。標「到期」的就抓：
+列出每支已發布影片的 d7（公開當天＋之後 7 個完整日）、d28（同樣算法，28 個）狀態。日期以 YouTube 報表的太平洋時間為準：台北 09:00 公開，起日是前一天。數據延遲約 3 天，所以發布後第 10 天、第 31 天才算到期。標「到期」的就抓：
 
 ```bash
 uv run python lib/analytics.py <id> d7        # 存成 videos/<id>/d7.json 並印出摘要
