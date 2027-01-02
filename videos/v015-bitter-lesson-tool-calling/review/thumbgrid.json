@@ -1,0 +1,50 @@
+{
+ "verdict": "provisional",
+ "topic": [
+  [
+   "JSON",
+   "Python",
+   "Code",
+   "程式"
+  ],
+  [
+   "換",
+   "取代",
+   "比較",
+   "vs",
+   "該不該",
+   "還是",
+   "摔",
+   "變差",
+   "不會",
+   "下降",
+   "掉",
+   "錯",
+   "失敗"
+  ]
+ ],
+ "seed": 1624114123,
+ "results": {
+  "A": {
+   "cell": 5,
+   "rank": 2,
+   "said": "Agent 呼叫工具該不該從 JSON 換成寫 Python",
+   "topic_ok": true,
+   "pass": true
+  },
+  "B": {
+   "cell": 7,
+   "rank": 7,
+   "said": "讓模型改寫 Code 就摔,成績掉 26.9 個百分點",
+   "topic_ok": true,
+   "pass": false
+  },
+  "C": {
+   "cell": 5,
+   "rank": 4,
+   "said": "用廚師和菜刀比喻，解釋 AI 其實不會自己寫 Code、要靠工具",
+   "topic_ok": true,
+   "pass": false
+  }
+ }
+}

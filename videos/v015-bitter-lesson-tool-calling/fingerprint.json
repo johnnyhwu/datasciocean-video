@@ -1,0 +1,9 @@
+{
+  "opening_mode": "業界路線大戰：JSON 與寫程式對撞，問該不該換",
+  "skeleton": ["route_war_hook", "sheathed_knife_bug", "order_slip_cliff", "interview_four_traps", "fork_in_the_road_choice", "three_stations_recap"],
+  "visual_devices": ["終端機廚房跨站運鏡", "JSON 呼叫單與 Python 腳本對撞", "沒拆刀套的菜刀", "點菜單寫到紙外", "隊伍撞上長度牆", "斷崖折線", "代幣交叉樁", "回音洞", "鐵捲門擋結果", "灰團卡在是非門"],
+  "title_pattern": "否定疑問＋路線對決",
+  "mechanism_character": "終端機頭機器人小端",
+  "thumb_template": "A",
+  "fixed_lines": ["blog-2"]
+}

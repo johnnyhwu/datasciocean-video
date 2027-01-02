@@ -1,0 +1,93 @@
+{
+ "verdict": "pass",
+ "baseline": 0.167,
+ "watched": 1.0,
+ "gap": 0.833,
+ "uncited": [],
+ "detail": {
+  "watched": {
+   "q1": {
+    "score": 1.0,
+    "missed": []
+   },
+   "q2": {
+    "score": 1.0,
+    "missed": []
+   },
+   "q3": {
+    "score": 1.0,
+    "missed": []
+   },
+   "q4": {
+    "score": 1.0,
+    "missed": []
+   },
+   "q5": {
+    "score": 1.0,
+    "missed": []
+   }
+  },
+  "baseline": {
+   "q1": {
+    "score": 0.0,
+    "missed": [
+     "p1",
+     "p2"
+    ]
+   },
+   "q2": {
+    "score": 0.333,
+    "missed": [
+     "p2",
+     "p3"
+    ]
+   },
+   "q3": {
+    "score": 0.5,
+    "missed": [
+     "p1"
+    ]
+   },
+   "q4": {
+    "score": 0.0,
+    "missed": [
+     "p1",
+     "p2"
+    ]
+   },
+   "q5": {
+    "score": 0.0,
+    "missed": [
+     "p1",
+     "p2",
+     "p3"
+    ]
+   }
+  }
+ },
+ "quiz": "bcc7edbcf6a8",
+ "script": "bec724c47aee",
+ "rounds": [
+  {
+   "verdict": "pass",
+   "baseline": 0.167,
+   "watched": 1.0,
+   "quiz": "bcc7edbcf6a8",
+   "script": "bec724c47aee"
+  },
+  {
+   "verdict": "pass",
+   "baseline": 0.167,
+   "watched": 1.0,
+   "quiz": "bcc7edbcf6a8",
+   "script": "bec724c47aee"
+  },
+  {
+   "verdict": "pass",
+   "baseline": 0.167,
+   "watched": 1.0,
+   "quiz": "bcc7edbcf6a8",
+   "script": "bec724c47aee"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "video": "out/v015-bitter-lesson-tool-calling/short/short-yt.mp4",
+ "title": "GPT-4o 改用寫 Code 叫工具，分數反而掉 26.9？真兇是一個換行 #Shorts",
+ "description": "同一份 309 題的考卷（BFCL v4 子集），叫工具的方法從填 JSON 單換成寫 Python：\n・GPT-4o −26.9、GPT-5.4-mini −24.3、GPT-4.1 −19.8 個百分點\n\n拆開來看，三款都栽在換行：多行程式的換行被寫成字面的「\\n」，整支腳本還沒跑就報語法錯誤，那題直接零分。\n\n先把這三款拿掉：\n・Anthropic 五款：跟 JSON 打平或小贏\n・最新三款 GPT-5.6：反超 4.2～10.6 個百分點\n\n所以看到「換個寫法，AI 就變笨」，先問一句：是真的不會，還是刀套沒拆？\n\n▶ 完整 10 分鐘動畫（別再用 JSON 呼叫工具了？讓 AI 直接寫 Code，真的比較強嗎）：\nhttps://youtu.be/MgA9CjeJ9kQ\n\n原始論文：The Bitter Lesson of Tool Calling https://arxiv.org/abs/2608.06370\n\n#Shorts #AIAgent #ToolCalling #Python #LLM #DataSciOcean",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "Shorts",
+  "AI Agent",
+  "Tool Calling",
+  "Programmatic Tool Calling",
+  "JSON",
+  "Python",
+  "LLM",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "long_video_url": "https://youtu.be/MgA9CjeJ9kQ",
+ "pinned_comment": {
+  "lead": "JSON 一次發太多呼叫，為什麼有的模型不是慢慢變差，而是突然垮掉？",
+  "chapter": "並行破 70 就斷崖？順便算清楚成本"
+ },
+ "related_video_note": "長片排程公開後，請在 YouTube Studio 把這支 Short 的「相關影片」設為 v015 長片；長片還是私人時選單裡找不到"
+}
