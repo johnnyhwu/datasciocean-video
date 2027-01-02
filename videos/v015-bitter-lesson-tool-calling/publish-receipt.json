@@ -1,0 +1,11 @@
+{
+ "schema_version": 1,
+ "type": "youtube_video",
+ "video_id": "v015-bitter-lesson-tool-calling",
+ "title": "別再用 JSON 呼叫工具了？讓 AI 直接寫 Code，真的比較強嗎",
+ "url": "https://youtu.be/MgA9CjeJ9kQ",
+ "duration": "10:00",
+ "blog_url": "https://datasciocean.com/paper-intro/bitter-lesson-tool-calling/",
+ "lang": "zh-tw",
+ "published_at": "2027-01-11T09:00:00+08:00"
+}

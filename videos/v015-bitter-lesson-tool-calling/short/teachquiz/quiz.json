@@ -1,0 +1,34 @@
+{"questions": [
+  {"id": "q1", "kind": "因果",
+   "q": "AI 要使用外部工具時，可以逐次填一張 JSON 格式的呼叫單，也可以寫一支 Python 腳本去呼叫。有份論文讓同一批模型用兩種方式考同一份考卷，GPT-4o 改寫腳本後分數大跌。追查下去，大跌的主因是什麼？請從源頭講起，一路講到分數為什麼會掉。",
+   "rubric": [
+     {"id": "p1", "point": "源頭是換行寫錯：該真的斷行的地方，輸出成字面的反斜線加 n 兩個字元", "ref": "ptc-vs-json-tool-calling-audit#c3"},
+     {"id": "p2", "point": "這讓腳本不符合 Python 語法，觸發語法錯誤而跑不起來，所以失分", "ref": "ptc-vs-json-tool-calling-audit#c3"}
+   ]},
+  {"id": "q2", "kind": "比較",
+   "q": "同一場測試裡，除了 GPT-4o，還有 Anthropic 的模型和 OpenAI 最新一代的模型。這兩群模型改寫腳本之後，成績和自己填 JSON 時相比，各是什麼情況？把它們和 GPT-4o 放在一起看，你會怎麼解釋 GPT-4o 的大跌？",
+   "rubric": [
+     {"id": "p1", "point": "Anthropic 的模型寫腳本與填 JSON 打平或小贏", "ref": "ptc-vs-json-tool-calling-audit#c4"},
+     {"id": "p2", "point": "OpenAI 最新一代的模型寫腳本明顯贏過填 JSON", "ref": "ptc-vs-json-tool-calling-audit#c4"},
+     {"id": "p3", "point": "大跌來自少數模型共有的換行錯誤，不代表寫腳本這種做法本身比較差", "ref": "tool-calling-eval-design-traps#c8"}
+   ]},
+  {"id": "q3", "kind": "步驟",
+   "q": "你拿到這場測試所有模型的成績單，要回答「寫腳本和填 JSON，哪一種做法比較好」。下結論之前，你會先對這份成績單做什麼處理？不做的話，結論會怎麼樣？",
+   "rubric": [
+     {"id": "p1", "point": "先找出犯了同一個換行錯誤的那幾款模型，把它們排除或分開看，再比較其餘模型", "ref": "tool-calling-eval-design-traps#c8"},
+     {"id": "p2", "point": "不處理的話，這少數幾款的低分會拉低寫腳本的整體平均，讓人誤以為寫腳本這種做法比較差", "ref": "tool-calling-eval-design-traps#c8"}
+   ]},
+  {"id": "q4", "kind": "預測",
+   "q": "把當時那款 GPT-4o 找來，用寫腳本的方式做兩個任務：甲只要呼叫一次查天氣的工具；乙要查行事曆、訂會議室，再發通知。哪一個比較容易重演它在那場測試裡的失分？造成兩者差別的關鍵是什麼？",
+   "rubric": [
+     {"id": "p1", "point": "乙比較容易，因為它要寫成多行腳本，必須用到換行，而錯就錯在換行", "ref": "ptc-vs-json-tool-calling-audit#c3"},
+     {"id": "p2", "point": "甲可以一行寫完，用不到換行，所以不會觸發這個錯誤", "ref": "ptc-vs-json-tool-calling-audit#c3"}
+   ]},
+  {"id": "q5", "kind": "預測",
+   "q": "當時那款 GPT-4o 用寫腳本的方式接下訂旅館任務，依序是查空房、比價、下訂、寄確認信，結果重演了它在那場測試裡的失分原因。這時候四個步驟實際做到哪裡？如果同一個任務改成填 JSON，同樣的失分原因還會出現嗎？理由各是什麼？",
+   "rubric": [
+     {"id": "p1", "point": "四個步驟一個都沒做到，連第一步查空房也沒有執行", "ref": "ptc-vs-json-tool-calling-audit#c3"},
+     {"id": "p2", "point": "因為四步寫在同一支腳本裡一次送出，語法錯誤讓整支腳本都無法執行，不是跑到一半才中斷", "ref": "ptc-vs-json-tool-calling-audit#c2"},
+     {"id": "p3", "point": "改填 JSON 就不會出現，因為是一次一個呼叫，不必交出多行 Python 腳本", "ref": "ptc-vs-json-tool-calling-audit#c2"}
+   ]}
+]}

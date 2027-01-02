@@ -1,0 +1,75 @@
+{
+ "video": "v015-bitter-lesson-tool-calling",
+ "status": "發布準備",
+ "cards": [
+  "ptc-vs-json-tool-calling-audit",
+  "tool-calling-eval-design-traps"
+ ],
+ "wiki_commit": "20e6f66",
+ "approvals": {
+  "1": {
+   "at": "2026-12-31T16:15+08:00",
+   "note": "使用者指定接續製作 Bitter-Lesson-of-Tool-Calling"
+  },
+  "2": {
+   "at": "2026-12-31T16:21+08:00",
+   "note": "核准方案 E：業界路線大戰／直接選型（別再用 JSON 呼叫工具了？讓 AI 直接寫 Code，真的比較強嗎）"
+  },
+  "3": {
+   "at": "2027-01-03T01:41+08:00",
+   "note": "使用者審片定版（2027-01-03 由 Root Main Agent 轉達）：長片 MgA9CjeJ9kQ 與 Short gdiGtNZFKmA 都沒問題"
+  },
+  "4": {
+   "at": "2027-01-03T01:41+08:00",
+   "note": "使用者審片定版（2027-01-03 由 Root Main Agent 轉達）：長片 MgA9CjeJ9kQ 與 Short gdiGtNZFKmA 都沒問題；維持原標題與縮圖 A，照預設時間排程公開"
+  }
+ },
+ "history": [
+  {
+   "status": "選題",
+   "at": "2026-12-31T16:15+08:00",
+   "note": ""
+  },
+  {
+   "status": "規劃",
+   "at": "2026-12-31T16:15+08:00",
+   "note": ""
+  },
+  {
+   "status": "腳本",
+   "at": "2026-12-31T16:21+08:00",
+   "note": ""
+  },
+  {
+   "status": "查核",
+   "at": "2026-12-31T16:27+08:00",
+   "note": ""
+  },
+  {
+   "status": "旁白",
+   "at": "2026-12-31T17:00+08:00",
+   "note": ""
+  },
+  {
+   "status": "動畫",
+   "at": "2026-12-31T21:24+08:00",
+   "note": ""
+  },
+  {
+   "status": "合成",
+   "at": "2026-12-31T21:30+08:00",
+   "note": ""
+  },
+  {
+   "status": "成片",
+   "at": "2026-12-31T21:30+08:00",
+   "note": ""
+  },
+  {
+   "status": "發布準備",
+   "at": "2027-01-03T01:42+08:00",
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-12-31T21:30+08:00"
+}

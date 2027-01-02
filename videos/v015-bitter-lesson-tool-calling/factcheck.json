@@ -1,0 +1,2577 @@
+{
+ "sentences": {
+  "h1": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "和 h1b 合成一句，比較對象 JSON 在 h1b 說出"
+  },
+  "h1b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "實際 19.8～26.9，旁白「將近」成立；Bug 原因在 b5～b7 回收"
+  },
+  "h2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "業界說法的反問，未說成論文結論"
+  },
+  "h3": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6",
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "14 個模型見 c6，兩種做法見 c2"
+  },
+  "h3b": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": "預告選型規則，由 sc05 回收"
+  },
+  "h4": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "預告，由 sc02、sc04 回收"
+  },
+  "h5": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "後一步要等前一步，對應依序呼叫"
+  },
+  "h6": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h7": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "「照順序」限定有說"
+  },
+  "h8": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "h9": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "「介面檔」＝typed Python stub，「提示詞」＝system prompt；「說明書」是比喻"
+  },
+  "h10": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "例子兩步都在同一支腳本內；「子程序」＝shell subprocess"
+  },
+  "h11": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "反問，後面推翻"
+  },
+  "h12": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b1": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": "誤解提問的前半；三款為 GPT-4o、GPT-4.1、GPT-5.4-mini"
+  },
+  "b2": {
+   "tag": "framing",
+   "refs": [
+    "tool-calling-eval-design-traps#c9"
+   ],
+   "verdict": "pass",
+   "note": "誤解提問，b12 回收"
+  },
+  "b3": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "旁白有「舉個例子」；刀套沒拆＝換行格式錯，不是能力差"
+  },
+  "b4": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "同 b3"
+  },
+  "b5": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b6": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b7": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "引文「直接報語法錯誤、整題算 0 分」；「踩到的那一題」範圍正確"
+  },
+  "b8": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2",
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "BFCL 量的是「呼叫格式正確性」；此句只說考會不會正確呼叫工具，未說成考解題"
+  },
+  "b8a": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "309 題子集、兩種寫法同題比較；「各考一次」指兩種寫法都考過，不是在講重複次數"
+  },
+  "b8b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "26.9 與模型對應正確，比較對象 JSON 有說；其餘兩個數字在畫面"
+  },
+  "b9": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c4",
+    "ptc-vs-json-tool-calling-audit#c6",
+    "tool-calling-eval-design-traps#c8"
+   ],
+   "verdict": "pass",
+   "note": "14 個模型見 c6；三個中 Bug 的異常值拉低聚合平均，對應 T#c8；沒有說出平均數值"
+  },
+  "b9a": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": "「翻盤」是口語渲染，由緊接的 b10、b11 交代實際結果"
+  },
+  "b10": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b11": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": "say 與 display 一致"
+  },
+  "b12": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c9",
+    "ptc-vs-json-tool-calling-audit#c4",
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "已保留「多半」「不太像」，對應引文「背後多半是…而不是某廠牌天生不適合」"
+  },
+  "c1": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": "GPT-5.6 其實贏 4.2～10.6 個百分點，「小贏」是偏保守的說法"
+  },
+  "c2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "誤解提問，c10b 回收"
+  },
+  "c2b": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c2c": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": "並行的白話定義"
+  },
+  "c3": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "旁白有「比方說」"
+  },
+  "c4": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "接 c3「比方說」；菜一直加、開始漏行，對應 72 次的 75%"
+  },
+  "c5": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "作廢對應 100 次的 0%"
+  },
+  "c6": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11",
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": "依據引文「迴圈不受單次回應長度上限限制」"
+  },
+  "c6b": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": "已改成「可能」「像是」，沒有超過引文「往往代表系統撞上某個硬上限」"
+  },
+  "c7": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11",
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c8": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8",
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "「代價只是」限 Token 語境；武斷的代價在 e7b 交代"
+  },
+  "c9": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c9b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c1",
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "引文「整篇論文最站得住腳的發現」；邊界由 c12、c13 口語交代"
+  },
+  "c10": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "say 與 display 一致"
+  },
+  "c10b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "say 與 display 一致"
+  },
+  "c11": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "say 與 display 一致"
+  },
+  "c12": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "結論性限定已口語說出"
+  },
+  "c13": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c14": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c15": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": "「這次實測」「大約」都有說；方向正確"
+  },
+  "c16": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": "5,097 對 3,535 在畫面，「明顯高出一大截」成立"
+  },
+  "c17": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問式轉場；查訂單、查物流是舉例"
+  },
+  "c17b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "c18": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": "後半「別盲信單一結論」是口語提醒"
+  },
+  "d1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d1a": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5",
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "連鎖呼叫：後一步需要前一步的結果；工具沒真的算出答案由 d6～d7 揭曉"
+  },
+  "d13b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "連鎖呼叫是另一個消融；只排除 GPT-4.1，與主張一致"
+  },
+  "d13c": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "6 勝 6 敗 1 平；「沒分出勝負」對應「看不出系統性準確率優勢」，信賴區間重疊在畫面小字"
+  },
+  "d1b": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d2": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": "旁白有「打個比方」"
+  },
+  "d3": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d3b": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2",
+    "tool-calling-eval-design-traps#c3",
+    "tool-calling-eval-design-traps#c4",
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": "前兩個（格式比對、echo-return）是考法限制；後兩個（stop middleware、enumeration accuracy）論文都有處理"
+  },
+  "d4": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2",
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "309 題是 BFCL v4 子集"
+  },
+  "d5": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d5b": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": "引文「量的都是呼叫格式正確性，不是端到端解題能力」"
+  },
+  "d6": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "對應「Echo-return stub 不做真實運算」；JSON 組是否相同的限定在 d8 畫面小字"
+  },
+  "d6a": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "自編例子，句首「比方說」已交代是舉例"
+  },
+  "d6b": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "對應「把傳入參數原封不動包回」；12＋7＝19 正確"
+  },
+  "d7": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "對應「自行心算中繼值再填入下個函式」；12＋7＝19 正確"
+  },
+  "d8": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "「論文沒明寫」的限定在畫面小字"
+  },
+  "d9": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": "成片審第 1 輪後改寫，複查通過"
+  },
+  "d9b": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d10": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d11": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": "「有些模型」限定保留"
+  },
+  "d12": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d12b": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "d13": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問式轉場；兩問由 d14b、d15、d16 支撐"
+  },
+  "d14": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "歸給論文摘要，比較對象與門檻都有說；say 與 display 一致"
+  },
+  "d14b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "對應「正文卻找不到按鏈長分組的支撐數據」"
+  },
+  "d15": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": "31～52 題在畫面；丟硬幣與畫面的硬幣堆是比喻（「就像」帶出），不是數據"
+  },
+  "d16": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": "複查通過；「範圍重疊」見 audit#c5"
+  },
+  "e1": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "前半回收 d13c（連鎖呼叫看不出系統性準確率優勢），後半提問"
+  },
+  "e2": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10",
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e3": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10",
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e4": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": "「只寫一次」限定有說"
+  },
+  "e5": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e6": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10",
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": "批次轉檔是「資料轉換」的例子"
+  },
+  "e7": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": "旁白有「比方說」"
+  },
+  "e7b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": "「容易」保留"
+  },
+  "e8": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e9": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "e9b": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11",
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": "多輪 PTC 的白話；「考試時不行」指 stop middleware 攔下再問一次模型"
+  },
+  "e10": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8",
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": "「這次實測」「大約」有說；「自己重算」是保守提醒，不是實驗結論"
+  },
+  "e11": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": "複查通過"
+  },
+  "z1": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "z2": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c8",
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c9"
+   ],
+   "verdict": "pass",
+   "note": "「能」是可能性說法，可接受"
+  },
+  "z3": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "z4": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "z5": {
+   "tag": "fixed_line",
+   "refs": [],
+   "verdict": "pass",
+   "note": "與模板一致"
+  }
+ },
+ "screen": {
+  "JSON": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "JSON → 寫 Code": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "低 20～27 個百分點": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "實際 19.8～26.9，旁白有「將近」"
+  },
+  "該換嗎？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "The Bitter Lesson": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c1"
+   ],
+   "verdict": "pass",
+   "note": "論文名稱"
+  },
+  "of Tool Calling": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c1"
+   ],
+   "verdict": "pass",
+   "note": "論文名稱"
+  },
+  "14 個模型一起考": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "該換": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": "預告"
+  },
+  "會踩雷": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "假訊號": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "DataSci Ocean": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "訂單": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "單號": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "物流": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "後一步，要等前一步": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "工具": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "JSON 呼叫": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "照順序叫，一步一趟": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "PTC": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Programmatic": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Tool Calling": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "def get_order(user)": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "介面檔的示範函式名"
+  },
+  "def get_shipping(no)": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "同上"
+  },
+  "def send_email(to)": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": "同上"
+  },
+  "Python 介面檔": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "寫一次，全部跑完": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "完勝？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "怎麼摔的？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "三款都是 OpenAI": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "天生不適合？": {
+   "tag": "framing",
+   "refs": [
+    "tool-calling-eval-design-traps#c9"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "刀套沒拆": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "不會切菜": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "同一個 Bug": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "a = f1(x)": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "示範程式片段"
+  },
+  "\\n": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "b = f2(a)": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "示範程式片段"
+  },
+  "print(b)": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "示範程式片段"
+  },
+  "字面的 \\n": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "真的斷行": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "SyntaxError": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0 分": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "來源引文「整題算 0 分」"
+  },
+  "BFCL v4": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "考會不會叫工具": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "寫 Code": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "309 題，各考一次": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "兩種寫法考同一份題目"
+  },
+  "GPT-4o": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "−26.9": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.4-mini": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "−24.3": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-4.1": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "−19.8": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "BFCL v4 子集・309 題・PTC 比 JSON（百分點）": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Anthropic 五款": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "打平或小贏": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+10.6": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "+4.2": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.6 三款": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "看世代和 Bug": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c9",
+    "ptc-vs-json-tool-calling-audit#c4",
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "廠牌": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c9"
+   ],
+   "verdict": "pass",
+   "note": "畫面劃掉；語氣由 b12 旁白的「多半」補上"
+  },
+  "PTC 打平或小贏": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "慢慢變差？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "一步接一步": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "並行＝一次全發": {
+   "tag": "prerequisite",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "10 道": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "一直加": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "點菜單比喻"
+  },
+  "作廢": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "一條一條全列出來": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11",
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "回應長度上限": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": "旁白保留「像是」，畫面是其中一種可能"
+  },
+  "一個迴圈": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "介面檔＝固定入場費": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Claude Sonnet 5": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "全部發齊了嗎？": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "100%": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "0%": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "並行次數": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "發齊率": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "enumeration accuracy 的白話"
+  },
+  "？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Claude Sonnet 5・有沒有把該發的呼叫發齊": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "70": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "72": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "100": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "75%": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "PTC 100%": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "只在 Sonnet 5 量到": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Sonnet 5": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5.6-Sol 沒崩": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "並行 100 次": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "幾次開始省？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "約 26 次": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "JSON 省": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "PTC 省": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "並行次數 →": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "5,097": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "3,535": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "並行 48 次": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Token 總用量": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "終點": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "連鎖任務，誰比較快？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "約一半": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "13／14": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "連鎖呼叫的完成時間": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "2.8 倍": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-5 反而變慢": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "1": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "2": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "3": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "4": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "5": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "？ : ？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "步驟一多，誰比較準？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "第 1 步": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "步驟鏈的示意標籤"
+  },
+  "答案 A": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "步驟鏈的示意標籤"
+  },
+  "第 2 步": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "步驟鏈的示意標籤"
+  },
+  "答案 B": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "步驟鏈的示意標籤"
+  },
+  "第 3 步": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "步驟鏈的示意標籤"
+  },
+  "前一步的答案，餵給下一步": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5",
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "GPT-4.1 異常值": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "JSON 贏 6": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "PTC 贏 6": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "平 1": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "連鎖呼叫・排除 GPT-4.1 後的 13 個模型・多數誤差範圍重疊": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "考卷": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "怎麼考的？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "訂機票表單": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "沒真的訂": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "考法的限制": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2",
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "論文補上的洞": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4",
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "四個陷阱": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "陷阱 1": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "309 題": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "f1(x)": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2",
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "標準答案": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "結果沒人看": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "格式對不對": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "事情做完沒": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "只能說明一半": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": "口語說法：只量到格式，沒量到解題"
+  },
+  "陷阱 2": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "不做真運算": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "對應「不做真實運算」"
+  },
+  "12 + 7": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "自編例子，d6a「比方說」已交代"
+  },
+  "沒有給答案": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "心算…是 19": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "對應「自行心算中繼值」；12＋7＝19 正確"
+  },
+  "19": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "對應「再填入下個函式」"
+  },
+  "填進下一步": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "考試科目": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "串接工具": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "心算": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "JSON 那組是否用同一套工具，論文沒明寫；圖說與附錄指向同一套": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "對應限定條件"
+  },
+  "陷阱 3": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "結果": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "PTC 偷看到結果": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": "是「沒攔住時」的假設情況，旁白有「要是」"
+  },
+  "改一下": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "第 1 次": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "第 2 次": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "免費多考一次": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "Stop Middleware": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "跑完就關門": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "陷阱 4": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": "編號"
+  },
+  "我記得": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "跳過工具": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "答案對不對": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "滿分？": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "真的叫了工具": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "另外算一個分數": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "論文摘要": {
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "只看格式？": {
+   "tag": "framing",
+   "refs": [
+    "tool-calling-eval-design-traps#c2"
+   ],
+   "verdict": "pass",
+   "note": "四把尺的提問"
+  },
+  "工具是假的？": {
+   "tag": "framing",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "四把尺的提問；指 stub 不做真運算"
+  },
+  "多考一次？": {
+   "tag": "framing",
+   "refs": [
+    "tool-calling-eval-design-traps#c4"
+   ],
+   "verdict": "pass",
+   "note": "四把尺的提問"
+  },
+  "真的叫了？": {
+   "tag": "framing",
+   "refs": [
+    "tool-calling-eval-design-traps#c6"
+   ],
+   "verdict": "pass",
+   "note": "四把尺的提問"
+  },
+  "摘要": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "12 步以上領先": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": "寫在「摘要」頁上"
+  },
+  "18.8%": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "PTC 大勝？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "正文": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "找不到": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "正面": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": "硬幣比喻"
+  },
+  "反面": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": "硬幣比喻"
+  },
+  "多幾枚，就算贏？": {
+   "tag": "illustration",
+   "refs": [
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": "硬幣比喻，不是數據"
+  },
+  "只有 31～52 題": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "最高 ±16.6 個百分點": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "自動化產線": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10",
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "邊做邊商量": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10",
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "結果？": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "先寫好": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "if": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "else": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "不能再改": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "規則明確": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "退": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "不退": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "這封要退款嗎？": {
+   "tag": "illustration",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "判得太武斷": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c10"
+   ],
+   "verdict": "pass",
+   "note": "旁白有「容易」"
+  },
+  "轉資料、串 API": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "看內容拿捏": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "看結果": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "改一版": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "PTC 多來幾輪": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "超過約 26 次": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c8",
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": "Token 成本交叉點"
+  },
+  "先找出懸崖": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "先拆異常值": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c8"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "平均": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c8",
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": "只有方向箭頭（b9a 拿掉三個後往上，其餘往下），沒有標數值；對應平均被少數共享 bug 的異常值拉動"
+  },
+  "先測斷崖": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "看任務選": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "完整文章在說明欄": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  },
+  "拿掉三個": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c4"
+   ],
+   "verdict": "pass",
+   "note": "指排除受換行 Bug 影響的三個模型"
+  },
+  "論文沒明寫 JSON 那組是否用同一套工具": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c3"
+   ],
+   "verdict": "pass",
+   "note": "成片審後縮短"
+  },
+  "數據在哪？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "題數夠嗎？": {
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "範圍重疊，多半分不出": {
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c5",
+    "tool-calling-eval-design-traps#c7"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "先找出斷崖": {
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c10"
+   ],
+   "verdict": "pass",
+   "note": ""
+  }
+ },
+ "scene_names": {
+  "sc01": {
+   "name": "該把 JSON 換成寫 Code 嗎？",
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "sc02": {
+   "name": "三個模型暴跌，竟是同一個換行 Bug",
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "sc03": {
+   "name": "並行破 70 就斷崖？順便算清楚成本",
+   "tag": "card_claim",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c7"
+   ],
+   "verdict": "pass",
+   "note": "問句；實測是 70 次以內 100%、72 次 75%，單一模型的邊界由 c12、c13 口語交代"
+  },
+  "sc04": {
+   "name": "四個評測陷阱：論文教我們怎麼測",
+   "tag": "card_claim",
+   "refs": [
+    "tool-calling-eval-design-traps#c1"
+   ],
+   "verdict": "pass",
+   "note": ""
+  },
+  "sc05": {
+   "name": "實戰選型：到底什麼時候該換成寫 Code？",
+   "tag": "framing",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c11"
+   ],
+   "verdict": "pass",
+   "note": "提問"
+  },
+  "sc06": {
+   "name": "三句帶走",
+   "tag": "framing",
+   "refs": [],
+   "verdict": "pass",
+   "note": ""
+  }
+ },
+ "warmup_map": [
+  {
+   "step": "查訂單→拿單號→查物流：JSON 一步一趟，PTC 一支腳本包完",
+   "card": "ptc-vs-json-tool-calling-audit#c2",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "廚師拿到沒拆刀套的刀",
+   "card": "ptc-vs-json-tool-calling-audit#c3",
+   "ok": true,
+   "note": "格式錯被當成能力差"
+  },
+  {
+   "step": "固定大小的點菜單：菜一直加就漏行、再多才作廢",
+   "card": "ptc-vs-json-tool-calling-audit#c7",
+   "ok": true,
+   "note": "對應 72 次 75%、100 次 0%"
+  },
+  {
+   "step": "面試特助只看訂機票表單",
+   "card": "tool-calling-eval-design-traps#c2",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "自動化產線 vs 邊做邊商量",
+   "card": "ptc-vs-json-tool-calling-audit#c11",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "step": "語氣曖昧的客訴信要不要退款",
+   "card": "ptc-vs-json-tool-calling-audit#c10",
+   "ok": true,
+   "note": "先寫死規則容易太武斷"
+  },
+  {
+   "step": "對山洞喊十二加七，原樣彈回，自己心算出十九再填下一步",
+   "card": "tool-calling-eval-design-traps#c3",
+   "ok": true,
+   "note": "機制正確；d6 已拆句，d6a 用「比方說」交代"
+  },
+  {
+   "step": "只丟幾十次硬幣，多中兩三次就像贏了",
+   "card": "tool-calling-eval-design-traps#c7",
+   "ok": true,
+   "note": "小樣本的小差距多半在誤差內"
+  }
+ ],
+ "figures": [
+  {
+   "figure": "sc01 h1b／sc02 b8b 跌幅長條",
+   "card": "ptc-vs-json-tool-calling-audit#c3",
+   "ok": true,
+   "note": "數值、模型對應與長度比例正確"
+  },
+  {
+   "figure": "sc02 b11 GPT-5.6 範圍帶",
+   "card": "ptc-vs-json-tool-calling-audit#c4",
+   "ok": true,
+   "note": "+4.2～+10.6，三台沒有標個別數值"
+  },
+  {
+   "figure": "sc03 c9b～c11 發齊率折線",
+   "card": "ptc-vs-json-tool-calling-audit#c7",
+   "ok": true,
+   "note": "只標 70、72、100 三個點；72 到 100 為虛線，沒有標中間值"
+  },
+  {
+   "figure": "sc03 c15 成本分界",
+   "card": "ptc-vs-json-tool-calling-audit#c8",
+   "ok": true,
+   "note": "約 26 次，左 JSON 省、右 PTC 省"
+  },
+  {
+   "figure": "sc03 c16 Token 長條",
+   "card": "ptc-vs-json-tool-calling-audit#c8",
+   "ok": true,
+   "note": "5,097 對 3,535，比例正確"
+  },
+  {
+   "figure": "sc03 c17b、c18 計時條",
+   "card": "ptc-vs-json-tool-calling-audit#c6",
+   "ok": true,
+   "note": "約一半、2.8 倍、13／14 正確"
+  },
+  {
+   "figure": "sc04 d16 誤差帶",
+   "card": "tool-calling-eval-design-traps#c7",
+   "ok": true,
+   "note": "兩條帶子等寬、互相重疊，沒有標個別模型數值"
+  },
+  {
+   "figure": "sc06 z1／z2 十四根長條與平均箭頭（z3、z4 沿用長條）",
+   "card": "ptc-vs-json-tool-calling-audit#c4",
+   "ok": true,
+   "note": "同一比例（26.9 → 1.5）：紫色三根等於 26.9／24.2／19.7，三根較高的藍色約 4.1／10.6／7.2，在 +4.2～+10.6 的範圍（捨入誤差內）；其餘八根約 +0.7～+1.8，貼近零線，是示意高度，來源沒有逐台數值，畫面也沒有標模型名或數值。平均只有往下的箭頭，沒有定位數值，方向和主張一致",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c4",
+    "tool-calling-eval-design-traps#c8"
+   ]
+  },
+  {
+   "figure": "sc02 b9／b9a 十四根長條與平均箭頭",
+   "card": "ptc-vs-json-tool-calling-audit#c4",
+   "ok": true,
+   "note": "同一比例（1 個百分點＝0.105）：紫色三根 26.9／24.3／19.8，藍色兩根 4.2、10.6；其餘九根是示意高度，沒有標模型名或數值（其中三款 OpenAI 模型的正負來源沒有逐台交代）。平均只有方向箭頭，b9 往下、b9a 往上，沒有數值",
+   "refs": [
+    "ptc-vs-json-tool-calling-audit#c3",
+    "ptc-vs-json-tool-calling-audit#c4",
+    "tool-calling-eval-design-traps#c8"
+   ]
+  }
+ ]
+}

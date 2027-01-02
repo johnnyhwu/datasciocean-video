@@ -1,0 +1,51 @@
+{
+ "title": "別再用 JSON 呼叫工具了？讓 AI 直接寫 Code，真的比較強嗎",
+ "description": "大家都在說別再用 JSON 呼叫工具，直接讓 AI 寫 Code。可是一篇論文找 14 個模型實測，有三個改寫 Code 之後，準確率反而比 JSON 低了 19.8 到 26.9 個百分點。拆開一看，三個都栽在同一個換行 Bug。\n這集講清楚：拿掉這個 Bug 之後誰比較準、為什麼 JSON 一次發太多呼叫會突然垮掉、哪四個評測陷阱會騙到你，以及什麼任務該寫 Code、什麼任務該留給 JSON。\n\n延伸閱讀\n完整文章：https://datasciocean.com/paper-intro/bitter-lesson-tool-calling/\n原始論文：The Bitter Lesson of Tool Calling（arXiv 2608.06370）https://arxiv.org/abs/2608.06370\n\n實驗條件\n・−26.9（GPT-4o）、−24.3（GPT-5.4-mini）、−19.8（GPT-4.1）：309 題 BFCL v4 子集，寫 Code（PTC）和 JSON 相比的百分點。\n・連鎖呼叫 6 勝 6 敗 1 平：排除受換行 Bug 影響的 GPT-4.1 後的 13 個模型，多數 95% 信賴區間重疊。\n・並行 70 次以內 100%、72 次 75%、100 次 0%：看的是有沒有把該發的呼叫發齊，只在 Claude Sonnet 5 上量到；GPT-5.6-Sol 在 100 次沒有崩潰。\n・約 26 次的 Token 成本交叉點是這次實測的結果，換成你的工具要重算。\n・連鎖考試的工具只把參數原樣包回；論文沒有用單一句話明寫 JSON 那組是否相同，但圖說與附錄都指向同一套工具。\n・±16.6 個百分點：31 到 52 題的小樣本實驗，95% Wilson 信賴區間半寬的最大值。\n\n章節\n0:00 該把 JSON 換成寫 Code 嗎？\n1:16 三個模型暴跌，竟是同一個換行 Bug\n2:52 並行破 70 就斷崖？順便算清楚成本\n5:18 四個評測陷阱：論文教我們怎麼測\n7:52 實戰選型：到底什麼時候該換成寫 Code？\n9:06 三句帶走",
+ "language": "zh-TW",
+ "category_id": 28,
+ "tags": [
+  "AI",
+  "AI Agent",
+  "Tool Calling",
+  "Function Calling",
+  "Programmatic Tool Calling",
+  "PTC",
+  "JSON",
+  "Python",
+  "BFCL",
+  "GPT-4o",
+  "GPT-5.6",
+  "Claude Sonnet 5",
+  "LLM",
+  "DataSci Ocean"
+ ],
+ "contains_synthetic_media": false,
+ "localizations": {
+  "en": {
+   "title": "Stop using JSON for tool calls? Is letting AI write code really better?",
+   "description": "Everyone says to stop using JSON for tool calls and just let AI write code. But when a paper tested 14 models, three of them scored 19.8 to 26.9 percentage points lower than JSON after switching to code. Look closer, and all three tripped on the same newline bug.\nThis episode explains who is more accurate once that bug is set aside, why JSON can suddenly collapse when it sends too many calls at once, which four evaluation traps can fool you, and which tasks suit code and which should stay with JSON.\n\nFurther reading\nFull article (in Chinese): https://datasciocean.com/paper-intro/bitter-lesson-tool-calling/\nPaper: The Bitter Lesson of Tool Calling (arXiv 2608.06370) https://arxiv.org/abs/2608.06370\n\nExperimental conditions\n・−26.9 (GPT-4o), −24.3 (GPT-5.4-mini), −19.8 (GPT-4.1): percentage points, writing code (PTC) versus JSON, on a 309-question subset of BFCL v4.\n・Chained calls, 6 wins, 6 losses, 1 tie: 13 models after excluding GPT-4.1, which was hit by the newline bug; most 95% confidence intervals overlap.\n・100% up to 70 parallel calls, 75% at 72, 0% at 100: whether all required calls were sent, measured only on Claude Sonnet 5; GPT-5.6-Sol did not collapse at 100.\n・The token cost crossover at about 26 calls is the result of this test; recalculate it for your own tools.\n・In the chained test, tools only echoed their arguments back; the paper does not state in a single sentence whether the JSON side was the same, but the figure caption and appendix point to the same set of tools.\n・±16.6 percentage points: the largest 95% Wilson confidence interval half-width in the small experiments of 31 to 52 questions.\n\nChapters\n0:00 Should you swap JSON for code?\n1:16 Three models crash, and it's the same newline bug\n2:52 A cliff past 70 parallel calls? And what it costs\n5:18 Four evaluation traps: what the paper teaches about testing\n7:52 In practice: when should you switch to code?\n9:06 Three takeaways"
+  },
+  "zh-CN": {
+   "title": "别再用 JSON 调用工具了？让 AI 直接写 Code，真的比较强吗",
+   "description": "大家都在说别再用 JSON 调用工具，直接让 AI 写 Code。可是一篇论文找 14 个模型实测，有三个改写 Code 之后，准确率反而比 JSON 低了 19.8 到 26.9 个百分点。拆开一看，三个都栽在同一个换行 Bug。\n这集讲清楚：拿掉这个 Bug 之后谁比较准、为什么 JSON 一次发太多调用会突然垮掉、哪四个评测陷阱会骗到你，以及什么任务该写 Code、什么任务该留给 JSON。\n\n延伸阅读\n完整文章：https://datasciocean.com/paper-intro/bitter-lesson-tool-calling/\n原始论文：The Bitter Lesson of Tool Calling（arXiv 2608.06370）https://arxiv.org/abs/2608.06370\n\n实验条件\n・−26.9（GPT-4o）、−24.3（GPT-5.4-mini）、−19.8（GPT-4.1）：309 题 BFCL v4 子集，写 Code（PTC）和 JSON 相比的百分点。\n・连锁调用 6 胜 6 败 1 平：排除受换行 Bug 影响的 GPT-4.1 后的 13 个模型，多数 95% 置信区间重叠。\n・并行 70 次以内 100%、72 次 75%、100 次 0%：看的是有没有把该发的调用发齐，只在 Claude Sonnet 5 上测到；GPT-5.6-Sol 在 100 次没有崩溃。\n・约 26 次的 Token 成本交叉点是这次实测的结果，换成你的工具要重算。\n・连锁考试的工具只把参数原样包回；论文没有用单一句话明写 JSON 那组是否相同，但图说与附录都指向同一套工具。\n・±16.6 个百分点：31 到 52 题的小样本实验，95% Wilson 置信区间半宽的最大值。\n\n章节\n0:00 该把 JSON 换成写 Code 吗？\n1:16 三个模型暴跌，竟是同一个换行 Bug\n2:52 并行破 70 就断崖？顺便算清楚成本\n5:18 四个评测陷阱：论文教我们怎么测\n7:52 实战选型：到底什么时候该换成写 Code？\n9:06 三句带走"
+  }
+ },
+ "video": "out/v015-bitter-lesson-tool-calling/deliver/v015-bitter-lesson-tool-calling-nomusic.mp4",
+ "thumbnail": "videos/v015-bitter-lesson-tool-calling/thumbs/A.png",
+ "backup_package": {
+  "title": "GPT-4o 改寫 Code 叫工具，準確率反而掉 26.9？",
+  "thumbnail": "videos/v015-bitter-lesson-tool-calling/thumbs/B.png"
+ },
+ "captions": [
+  {
+   "language": "zh-TW",
+   "name": "",
+   "file": "out/v015-bitter-lesson-tool-calling/deliver/subs.zh-TW.srt"
+  },
+  {
+   "language": "zh-CN",
+   "name": "",
+   "file": "out/v015-bitter-lesson-tool-calling/deliver/subs.zh-CN.srt"
+  }
+ ]
+}
